@@ -95,7 +95,7 @@ function loadPosts() {
       date,
       category,
       url: `/posts/${fm[2]}/`,
-      html: (data.series === "rashi-daily" ? rashiAnchors : (h) => h)(marked.parse(body.replace(/<!--[\s\S]*?-->/g, ""))),
+      html: (/^rashi-/.test(data.series || "") ? rashiAnchors : (h) => h)(marked.parse(body.replace(/<!--[\s\S]*?-->/g, ""))),
       minutes: readingTime(body),
       sources: Array.isArray(data.sources) ? data.sources : [],
       tags: Array.isArray(data.tags) ? data.tags : []
@@ -190,7 +190,7 @@ function pager(base, page, pages) {
 
 // ---------- daily rashi bhavishya ----------
 const RASHIS = ["ಮೇಷ", "ವೃಷಭ", "ಮಿಥುನ", "ಕರ್ಕಾಟಕ", "ಸಿಂಹ", "ಕನ್ಯಾ", "ತುಲಾ", "ವೃಶ್ಚಿಕ", "ಧನು", "ಮಕರ", "ಕುಂಭ", "ಮೀನ"];
-const isRashi = (p) => p.series === "rashi-daily";
+const isRashi = (p) => p.series === "rashi-weekly" || p.series === "rashi-daily";
 
 // Give each rashi heading an id so the home-page box can link straight to it.
 function rashiAnchors(html) {
@@ -202,9 +202,9 @@ function rashiAnchors(html) {
 
 function rashiBox(posts) {
   const p = posts.find(isRashi);
-  if (!p || Date.now() - p.date.getTime() > 2 * 86400000) return ""; // hide if older than 2 days
+  if (!p || Date.now() - p.date.getTime() > 7 * 86400000) return ""; // hide once the week is over
   return `<div class="rashi-box">
-  <a class="rb-head" href="${p.url}">${icon("astrology", "rb-ic")}<span><strong>ಇಂದಿನ ರಾಶಿ ಭವಿಷ್ಯ</strong><small>${knDate(p.date)}</small></span></a>
+  <a class="rb-head" href="${p.url}">${icon("astrology", "rb-ic")}<span><strong>ಈ ವಾರದ ರಾಶಿ ಭವಿಷ್ಯ</strong><small>${esc(p.week || knDate(p.date))}</small></span></a>
   <div class="rb-grid">${RASHIS.map((r, i) => `<a href="${p.url}#rashi-${i + 1}">${r}</a>`).join("")}</div>
 </div>`;
 }
