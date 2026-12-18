@@ -95,7 +95,7 @@ function loadPosts() {
       date,
       category,
       url: `/posts/${fm[2]}/`,
-      html: marked.parse(body.replace(/<!--[\s\S]*?-->/g, "")),
+      html: (data.series === "rashi-daily" ? rashiAnchors : (h) => h)(marked.parse(body.replace(/<!--[\s\S]*?-->/g, ""))),
       minutes: readingTime(body),
       sources: Array.isArray(data.sources) ? data.sources : [],
       tags: Array.isArray(data.tags) ? data.tags : []
@@ -186,6 +186,27 @@ function pager(base, page, pages) {
   return `<nav class="pager">${page > 1 ? `<a href="${href(page - 1)}">← ಹಿಂದಿನ</a>` : "<span></span>"}<span>ಪುಟ ${page} / ${pages}</span>${
     page < pages ? `<a href="${href(page + 1)}">ಮುಂದಿನ →</a>` : "<span></span>"
   }</nav>`;
+}
+
+// ---------- daily rashi bhavishya ----------
+const RASHIS = ["ಮೇಷ", "ವೃಷಭ", "ಮಿಥುನ", "ಕರ್ಕಾಟಕ", "ಸಿಂಹ", "ಕನ್ಯಾ", "ತುಲಾ", "ವೃಶ್ಚಿಕ", "ಧನು", "ಮಕರ", "ಕುಂಭ", "ಮೀನ"];
+const isRashi = (p) => p.series === "rashi-daily";
+
+// Give each rashi heading an id so the home-page box can link straight to it.
+function rashiAnchors(html) {
+  return html.replace(/<h([23])>([^<]*)<\/h\1>/g, (m, lvl, text) => {
+    const i = RASHIS.findIndex((r) => text.trim().startsWith(r));
+    return i === -1 ? m : `<h${lvl} id="rashi-${i + 1}" class="rashi-h">${text}</h${lvl}>`;
+  });
+}
+
+function rashiBox(posts) {
+  const p = posts.find(isRashi);
+  if (!p || Date.now() - p.date.getTime() > 2 * 86400000) return ""; // hide if older than 2 days
+  return `<div class="rashi-box">
+  <a class="rb-head" href="${p.url}">${icon("astrology", "rb-ic")}<span><strong>ಇಂದಿನ ರಾಶಿ ಭವಿಷ್ಯ</strong><small>${knDate(p.date)}</small></span></a>
+  <div class="rb-grid">${RASHIS.map((r, i) => `<a href="${p.url}#rashi-${i + 1}">${r}</a>`).join("")}</div>
+</div>`;
 }
 
 // ---------- layout ----------
@@ -287,7 +308,8 @@ function homePage(posts) {
     return;
   }
   // Lead with the newest story that has a photo (from the last 8), then prefer photo stories alongside it.
-  const recent = posts.slice(0, 8);
+  // Daily horoscope posts get their own box instead of competing for the lead.
+  const recent = posts.filter((p) => !isRashi(p)).slice(0, 8);
   const lead = recent.find((p) => p.image) || posts[0];
   const others = recent.filter((p) => p !== lead);
   const second = [...others.filter((p) => p.image), ...others.filter((p) => !p.image)].slice(0, 2);
@@ -296,6 +318,7 @@ function homePage(posts) {
   <div class="front-lead">${storyLead(lead)}</div>
   <div class="front-mid">${second.map((p) => storyCard(p)).join("")}</div>
   <aside class="front-side">
+    ${rashiBox(posts)}
     <div class="side-box">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((p, i) => storyRow(p, i + 1)).join("")}</ol></div>
   </aside>
 </section>`;
