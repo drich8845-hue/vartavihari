@@ -181,6 +181,8 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .hero figcaption a { color: var(--muted); font-size: 12px; }
 .hero figcaption a:hover { color: var(--brand); text-decoration: underline; }
 .media img { background: #e9ebef; }
+.ai-badge { position: absolute; right: 8px; bottom: 8px; z-index: 2; font: 600 11px/1 var(--sans); color: #fff; background: rgba(14,26,43,.72); padding: 5px 8px; border-radius: 4px; letter-spacing: .2px; }
+.ai-credit { font-style: normal; font-size: 12px; color: var(--muted); }
 .lead-story .media::after, .card .media:not(.cover)::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06); border-radius: inherit; pointer-events: none; }
 .prose { font-size: 18.5px; line-height: 2; color: #1f2530; }
 .article .prose > p:first-of-type { font-size: 1.08em; color: var(--ink); }
