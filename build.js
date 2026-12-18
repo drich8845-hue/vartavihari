@@ -60,6 +60,8 @@ const ICON = {
   tech: '<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/>',
   entertainment: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5l2 4M12 5l2 4M17 5l2 4"/><path d="m10.5 12.5 4 2-4 2z"/>',
   culture: '<path d="M12 3c1.6 2.2 2.4 3.8 2.4 5.1A2.4 2.4 0 0 1 12 10.5a2.4 2.4 0 0 1-2.4-2.4C9.6 6.8 10.4 5.2 12 3Z"/><path d="M4 13h16c-.8 3.6-4 6-8 6s-7.2-2.4-8-6Z"/><path d="M8 21h8"/>',
+  farming: '<path d="M12 21V11"/><path d="M12 11c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5Z"/><path d="M12 14c0-3-2.4-5-6-5 0 3 2.4 5 6 5Z"/><path d="M4 21h16"/>',
+  astrology: '<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   rss: '<path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.4"/>',

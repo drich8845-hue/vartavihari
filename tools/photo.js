@@ -27,7 +27,16 @@ async function api(params) {
       continue;
     }
     if (!res.ok) throw new Error(`Commons API ${res.status}`);
-    return res.json();
+    const data = await res.json();
+    if (data.error) {
+      // e.g. "cirrussearch-too-busy-error" or "maxlag": temporary, so wait and retry
+      if (attempt < 4) {
+        await sleep(8000 * (attempt + 1));
+        continue;
+      }
+      throw new Error(`Commons is busy (${data.error.code}). Wait a few minutes and try again.`);
+    }
+    return data;
   }
   throw new Error("Commons is busy (rate limited). Wait a minute and try again.");
 }
