@@ -455,8 +455,17 @@ function build() {
   write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(site.title)}</title><link>${site.url}</link><description>${esc(site.description)}</description><language>kn</language>${items}</channel></rss>`);
 
   // Sitemap
-  const urls = ["/", ...site.categories.map((c) => `/category/${c.slug}/`), ...pages.map((p) => p.url), ...posts.map((p) => p.url)];
-  write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${site.url}${u}</loc></url>`).join("")}</urlset>`);
+  const newest = posts.length ? posts[0].date.toISOString() : new Date().toISOString();
+  const urls = [
+    { u: "/", m: newest },
+    ...site.categories.map((c) => {
+      const p = posts.find((x) => x.category === c.slug);
+      return { u: `/category/${c.slug}/`, m: p ? p.date.toISOString() : newest };
+    }),
+    ...pages.map((p) => ({ u: p.url })),
+    ...posts.map((p) => ({ u: p.url, m: p.date.toISOString() }))
+  ];
+  write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(({ u, m }) => `<url><loc>${site.url}${u}</loc>${m ? `<lastmod>${m}</lastmod>` : ""}</url>`).join("")}</urlset>`);
   write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
   // Web server settings for Hostinger (Apache): HTTPS, 404 page, caching
   fs.copyFileSync(path.join(ROOT, "htaccess.txt"), path.join(OUT, ".htaccess"));
