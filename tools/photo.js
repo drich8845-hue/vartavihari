@@ -16,11 +16,20 @@ const OK_LICENSE = /^(public domain|pd|cc0|cc by(-sa)? \d(\.\d)?( [a-z]+)?|cc-by
 const strip = (html = "") =>
   html.replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
 async function api(params) {
-  const url = API + "?" + new URLSearchParams({ format: "json", ...params });
-  const res = await fetch(url, { headers: UA });
-  if (!res.ok) throw new Error(`Commons API ${res.status}`);
-  return res.json();
+  const url = API + "?" + new URLSearchParams({ format: "json", maxlag: "5", ...params });
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const res = await fetch(url, { headers: UA });
+    if (res.status === 429 || res.status === 503) {
+      await sleep(5000 * (attempt + 1)); // Commons asks clients to slow down
+      continue;
+    }
+    if (!res.ok) throw new Error(`Commons API ${res.status}`);
+    return res.json();
+  }
+  throw new Error("Commons is busy (rate limited). Wait a minute and try again.");
 }
 
 function describe(page) {
@@ -41,10 +50,10 @@ function describe(page) {
 }
 
 async function search(q) {
-  const r = await api({ action: "query", generator: "search", gsrsearch: `${q} filetype:bitmap`, gsrnamespace: 6, gsrlimit: 12, prop: "imageinfo", iiprop: "url|extmetadata|size", iiurlwidth: 1280 });
+  const r = await api({ action: "query", generator: "search", gsrsearch: `${q} filetype:bitmap`, gsrnamespace: 6, gsrlimit: 40, prop: "imageinfo", iiprop: "url|extmetadata|size", iiurlwidth: 1280 });
   const pages = Object.values((r.query && r.query.pages) || {}).map(describe).filter((p) => p.licenseOk && p.width >= 1000 && p.width > p.height);
   if (!pages.length) return console.log("No suitable landscape, free-licensed photos found. Try other words.");
-  for (const p of pages) console.log(`${p.title}\n   ${p.width}x${p.height} · ${p.license} · ${p.artist}\n   ${p.page}`);
+  for (const p of pages.slice(0, 10)) console.log(`${p.title}\n   ${p.width}x${p.height} · ${p.license} · ${p.artist}\n   ${p.page}`);
 }
 
 async function get(title, name) {

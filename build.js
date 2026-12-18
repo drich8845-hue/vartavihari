@@ -264,7 +264,7 @@ ${body}
       <p>${esc(site.description)}</p>
     </div>
     <div><h3>ವಿಭಾಗಗಳು</h3><ul>${site.categories.map((c) => `<li><a href="/category/${c.slug}/">${esc(c.name)}</a></li>`).join("")}</ul></div>
-    <div><h3>ವಾರ್ತಾ ವಿಹಾರಿ</h3><ul><li><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a></li><li><a href="/contact/">ಸಂಪರ್ಕ</a></li><li><a href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a></li><li><a href="/disclaimer/">ಹಕ್ಕು ನಿರಾಕರಣೆ</a></li></ul></div>
+    <div><h3>ವಾರ್ತಾ ವಿಹಾರಿ</h3><ul><li><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a></li><li><a href="/contact/">ಸಂಪರ್ಕ</a></li><li><a href="/editorial-policy/">ಸಂಪಾದಕೀಯ ನೀತಿ</a></li><li><a href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a></li><li><a href="/disclaimer/">ಹಕ್ಕು ನಿರಾಕರಣೆ</a></li></ul></div>
     <div><h3>ಇತ್ತೀಚಿನವು</h3><ul class="foot-latest">${LATEST.slice(0, 4).map((p) => `<li><a href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ul></div>
   </div>
   <div class="wrap foot-bottom"><span>© ${year} ${esc(site.title)}. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>${esc(site.domain)}</span></div>
@@ -280,8 +280,11 @@ function homePage(posts) {
     write("index.html", layout({ url: "/", active: "home", body: `<p class="empty">ಶೀಘ್ರದಲ್ಲೇ ಹೊಸ ಲೇಖನಗಳು ಬರಲಿವೆ.</p>` }));
     return;
   }
-  const [lead, ...rest] = posts;
-  const second = rest.slice(0, 2);
+  // Lead with the newest story that has a photo (from the last 8), then prefer photo stories alongside it.
+  const recent = posts.slice(0, 8);
+  const lead = recent.find((p) => p.image) || posts[0];
+  const others = recent.filter((p) => p !== lead);
+  const second = [...others.filter((p) => p.image), ...others.filter((p) => !p.image)].slice(0, 2);
   const latest = posts.slice(0, 6);
   let body = `<section class="front">
   <div class="front-lead">${storyLead(lead)}</div>
