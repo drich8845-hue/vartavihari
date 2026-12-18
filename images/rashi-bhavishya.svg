@@ -200,6 +200,6 @@
 <line x1="852.3" y1="417.7" x2="867.9" y2="402.1" stroke="#f2b84b" stroke-width="4" stroke-linecap="round"/>
 <line x1="868.4" y1="441.7" x2="879.5" y2="437.1" stroke="#f2b84b" stroke-width="4" stroke-linecap="round"/>
 <path d="M 1100 120 a 46 46 0 1 0 40 74 a 36 36 0 1 1 -40 -74 z" fill="#fdf3d8" opacity=".95"/>
-<text x="800" y="80" text-anchor="middle" font-family="Noto Serif Kannada, Nirmala UI, Tunga, serif" font-size="54" font-weight="800" fill="#fdf3d8">ದಿನ ಭವಿಷ್ಯ</text>
+<text x="800" y="80" text-anchor="middle" font-family="Noto Serif Kannada, Nirmala UI, Tunga, serif" font-size="54" font-weight="800" fill="#fdf3d8">ವಾರ ಭವಿಷ್ಯ</text>
 <text x="800" y="872" text-anchor="middle" font-family="Noto Sans Kannada, Nirmala UI, sans-serif" font-size="26" fill="#c9cff0" opacity=".85">ವಾರ್ತಾ ವಿಹಾರಿ · vaartavihari.in</text>
 </svg>
