@@ -134,6 +134,18 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .card .h-md { font-size: 18px; }
 .side-box .sec-title { border-top-color: var(--brand); }
 
+/* daily rashi bhavishya box */
+.rashi-box { margin-bottom: 26px; border-radius: 10px; overflow: hidden; color: #fdf3d8;
+  background: radial-gradient(120% 90% at 100% 0%, #3949ab 0%, transparent 60%), linear-gradient(160deg, #1a2260, #0b1030); }
+.rb-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px 10px; }
+.rb-head strong { display: block; font: 800 18px/1.4 var(--serif); color: #fff; }
+.rb-head small { color: #c9cff0; font-size: 12.5px; }
+.rb-ic { width: 38px; height: 38px; color: #e9c46a; flex: none; }
+.rb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 4px 14px 16px; }
+.rb-grid a { text-align: center; font-size: 13.5px; font-weight: 600; padding: 7px 2px; border-radius: 6px; background: rgba(255,255,255,.08); border: 1px solid rgba(233,196,106,.25); transition: all .15s; }
+.rb-grid a:hover { background: #e9c46a; color: #1a2260; }
+.prose .rashi-h { scroll-margin-top: 80px; border-left-color: #3949ab; }
+
 /* category blocks */
 .cat-block { margin-bottom: 40px; }
 .cat-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; }
