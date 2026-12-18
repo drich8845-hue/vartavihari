@@ -1,0 +1,49 @@
+# ವಾರ್ತಾ ವಿಹಾರಿ — vartavihari.in
+
+A Kannada news and blog site. Posts are Markdown files. GitHub builds and publishes the site for free on GitHub Pages.
+
+## Folders
+- `posts/` — live articles (`YYYY-MM-DD-slug.md`)
+- `drafts/` — articles waiting for your approval (kept private, not uploaded)
+- `pages/` — About, Contact, Privacy, Disclaimer
+- `images/` — put photos here and use `image: /images/photo.jpg` in a post
+- `site.config.js` — site name, tagline, categories
+
+## Daily routine
+1. Every morning at about 6:35, the scheduled task "ವಾರ್ತಾ ವಿಹಾರಿ – daily Kannada drafts" writes 3 drafts to `drafts/`, plus a `_REVIEW-<date>.txt` summary.
+2. Read each draft, fix anything wrong, and delete the `<!-- REVIEW NOTE -->` line.
+3. Publish:
+   ```
+   node publish.js              # list drafts
+   node publish.js films        # publish drafts whose name contains "films"
+   node publish.js --all        # publish all drafts
+   ```
+4. Upload to the live site:
+   ```
+   git add -A
+   git commit -m "New posts"
+   git push
+   ```
+   GitHub rebuilds the site within about a minute.
+
+Preview locally: `npm run preview`, then open http://localhost:4000
+
+## Going live (one time)
+1. Create a free account at github.com and a new **public** repository named `vartavihari`.
+2. In this folder:
+   ```
+   git remote add origin https://github.com/<your-username>/vartavihari.git
+   git push -u origin main
+   ```
+3. On GitHub: repository → Settings → Pages → Source: **GitHub Actions**.
+4. Settings → Pages → Custom domain: `vartavihari.in` → Save. Once it's verified, tick **Enforce HTTPS**.
+5. At your domain registrar's DNS settings for vartavihari.in, add:
+   - four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - a `CNAME` record for `www` pointing to `<your-username>.github.io`
+   - Delete any old A/CNAME records left over from your previous host.
+6. DNS can take a few hours to update.
+
+## After going live
+- Add the site to Google Search Console and submit `https://vartavihari.in/sitemap.xml`.
+- Change `contact@vartavihari.in` in `pages/contact.md` to an email you actually read.
+- Apply for AdSense once you have about 25–30 quality posts.
