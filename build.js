@@ -286,8 +286,8 @@ function build() {
   const urls = ["/", ...site.categories.map((c) => `/category/${c.slug}/`), ...pages.map((p) => p.url), ...posts.map((p) => p.url)];
   write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${site.url}${u}</loc></url>`).join("")}</urlset>`);
   write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
-  write("CNAME", site.domain + "\n");
-  write(".nojekyll", "");
+  // Web server settings for Hostinger (Apache): HTTPS, 404 page, caching
+  fs.copyFileSync(path.join(ROOT, "htaccess.txt"), path.join(OUT, ".htaccess"));
 
   console.log(`Built ${posts.length} posts, ${pages.length} pages into dist/`);
 }

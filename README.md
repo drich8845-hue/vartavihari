@@ -28,28 +28,19 @@ A Kannada news and blog site. Posts are Markdown files. GitHub builds and publis
 
 Preview locally: `npm run preview`, then open http://localhost:4000
 
-## Going live (one time)
-1. Create a free account at github.com and a new **public** repository named `vartavihari`.
-2. In this folder:
-   ```
-   git remote add origin https://github.com/<your-username>/vartavihari.git
-   git push -u origin main
-   ```
-3. On GitHub: repository → Settings → Pages → Source: **GitHub Actions**.
-4. Settings → Pages → Custom domain: `vaartavihari.in` → Save. Once it's verified, tick **Enforce HTTPS**.
-5. At your domain registrar's DNS settings for vaartavihari.in, add:
-   - four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-   - a `CNAME` record for `www` pointing to `<your-username>.github.io`
-   - Delete any old A/CNAME records left over from your previous host.
-6. DNS can take a few hours to update.
+## How it is hosted
+- Source code: https://github.com/drich8845-hue/vartavihari (branch `main`)
+- On every push, GitHub Actions builds the site and commits the finished files to the `deploy` branch.
+- Hostinger (Premium Web Hosting) pulls the `deploy` branch into `public_html` through hPanel → Advanced → **Git**, triggered by a webhook on the GitHub repository.
+- `htaccess.txt` becomes `.htaccess` on the server (HTTPS, no-www redirect, 404 page).
 
-### DNS at Hostinger (vaartavihari.in)
-hPanel → Domains → vaartavihari.in → DNS / Nameservers → DNS records.
-- The nameservers must be Hostinger's (`ns1.dns-parking.com`, `ns2.dns-parking.com`), or your changes here won't apply.
-- Delete the old `A` record for `@`, any `AAAA` records for `@`, and the old `CNAME` for `www`.
-- Add: `A` · `@` → 185.199.108.153 / .109.153 / .110.153 / .111.153 (4 records, TTL 3600)
-- Add: `CNAME` · `www` → `<your-username>.github.io`
-- Recommended: on GitHub, open your profile Settings → Pages → Add a domain. Add the `TXT` record it gives you in Hostinger. This stops anyone else from using your domain on GitHub.
+### One-time Hostinger setup
+1. hPanel → Websites → **Add website** → empty / custom website → domain `vaartavihari.in` → on the Premium Web Hosting plan (renews 2030).
+2. File Manager → `public_html` → delete the default files so the folder is empty.
+3. Website → Advanced → **Git** → Repository `https://github.com/drich8845-hue/vartavihari.git`, Branch `deploy`, Directory empty → Create → **Deploy**.
+4. On the same page turn on **Auto deployment** and copy the webhook URL. On GitHub: repository → Settings → Webhooks → Add webhook → paste it into Payload URL → Add.
+5. Security → **SSL** → install the free SSL for vaartavihari.in.
+6. DNS (Domains → vaartavihari.in → DNS records): the `A` record for `@` must point to the hosting plan's IP address (hPanel shows it), with `www` as a CNAME to `vaartavihari.in`. Remove any GitHub addresses (185.199.x.x).
 
 ## After going live
 - Add the site to Google Search Console and submit `https://vaartavihari.in/sitemap.xml`.
