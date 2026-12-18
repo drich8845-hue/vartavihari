@@ -1,4 +1,4 @@
-# ವಾರ್ತಾ ವಿಹಾರಿ — vartavihari.in
+# ವಾರ್ತಾ ವಿಹಾರಿ — vaartavihari.in
 
 A Kannada news and blog site. Posts are Markdown files. GitHub builds and publishes the site for free on GitHub Pages.
 
@@ -36,15 +36,15 @@ Preview locally: `npm run preview`, then open http://localhost:4000
    git push -u origin main
    ```
 3. On GitHub: repository → Settings → Pages → Source: **GitHub Actions**.
-4. Settings → Pages → Custom domain: `vartavihari.in` → Save. Once it's verified, tick **Enforce HTTPS**.
-5. At your domain registrar's DNS settings for vartavihari.in, add:
+4. Settings → Pages → Custom domain: `vaartavihari.in` → Save. Once it's verified, tick **Enforce HTTPS**.
+5. At your domain registrar's DNS settings for vaartavihari.in, add:
    - four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
    - a `CNAME` record for `www` pointing to `<your-username>.github.io`
    - Delete any old A/CNAME records left over from your previous host.
 6. DNS can take a few hours to update.
 
-### DNS at Hostinger (vartavihari.in)
-hPanel → Domains → vartavihari.in → DNS / Nameservers → DNS records.
+### DNS at Hostinger (vaartavihari.in)
+hPanel → Domains → vaartavihari.in → DNS / Nameservers → DNS records.
 - The nameservers must be Hostinger's (`ns1.dns-parking.com`, `ns2.dns-parking.com`), or your changes here won't apply.
 - Delete the old `A` record for `@`, any `AAAA` records for `@`, and the old `CNAME` for `www`.
 - Add: `A` · `@` → 185.199.108.153 / .109.153 / .110.153 / .111.153 (4 records, TTL 3600)
@@ -52,6 +52,6 @@ hPanel → Domains → vartavihari.in → DNS / Nameservers → DNS records.
 - Recommended: on GitHub, open your profile Settings → Pages → Add a domain. Add the `TXT` record it gives you in Hostinger. This stops anyone else from using your domain on GitHub.
 
 ## After going live
-- Add the site to Google Search Console and submit `https://vartavihari.in/sitemap.xml`.
-- Change `contact@vartavihari.in` in `pages/contact.md` to an email you actually read.
+- Add the site to Google Search Console and submit `https://vaartavihari.in/sitemap.xml`.
+- Change `contact@vaartavihari.in` in `pages/contact.md` to an email you actually read.
 - Apply for AdSense once you have about 25–30 quality posts.

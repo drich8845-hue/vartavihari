@@ -1,9 +1,9 @@
 // Site-wide settings. Edit these to change the name, tagline, or categories.
 module.exports = {
-  url: "https://vartavihari.in",
-  domain: "vartavihari.in",
+  url: "https://vaartavihari.in",
+  domain: "vaartavihari.in",
   title: "ವಾರ್ತಾ ವಿಹಾರಿ",
-  titleLatin: "Varta Vihari",
+  titleLatin: "Vaarta Vihari",
   tagline: "ಸುದ್ದಿ, ತಂತ್ರಜ್ಞಾನ, ಮನರಂಜನೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ — ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ",
   description:
     "ವಾರ್ತಾ ವಿಹಾರಿ: ಭಾರತ ಮತ್ತು ಜಗತ್ತಿನ ಸುದ್ದಿ, ತಂತ್ರಜ್ಞಾನ ಮತ್ತು AI, ಸಿನಿಮಾ-ಮನರಂಜನೆ, ಅಧ್ಯಾತ್ಮ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಕುರಿತ ಕನ್ನಡ ಲೇಖನಗಳು.",

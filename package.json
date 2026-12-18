@@ -2,7 +2,7 @@
   "name": "vartavihari",
   "version": "1.0.0",
   "private": true,
-  "description": "ವಾರ್ತಾ ವಿಹಾರಿ - Kannada news and blog site (vartavihari.in)",
+  "description": "ವಾರ್ತಾ ವಿಹಾರಿ - Kannada news and blog site (vaartavihari.in)",
   "scripts": {
     "build": "node build.js",
     "preview": "node build.js && node serve.js",
