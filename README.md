@@ -43,6 +43,14 @@ Preview locally: `npm run preview`, then open http://localhost:4000
    - Delete any old A/CNAME records left over from your previous host.
 6. DNS can take a few hours to update.
 
+### DNS at Hostinger (vartavihari.in)
+hPanel → Domains → vartavihari.in → DNS / Nameservers → DNS records.
+- The nameservers must be Hostinger's (`ns1.dns-parking.com`, `ns2.dns-parking.com`), or your changes here won't apply.
+- Delete the old `A` record for `@`, any `AAAA` records for `@`, and the old `CNAME` for `www`.
+- Add: `A` · `@` → 185.199.108.153 / .109.153 / .110.153 / .111.153 (4 records, TTL 3600)
+- Add: `CNAME` · `www` → `<your-username>.github.io`
+- Recommended: on GitHub, open your profile Settings → Pages → Add a domain. Add the `TXT` record it gives you in Hostinger. This stops anyone else from using your domain on GitHub.
+
 ## After going live
 - Add the site to Google Search Console and submit `https://vartavihari.in/sitemap.xml`.
 - Change `contact@vartavihari.in` in `pages/contact.md` to an email you actually read.
