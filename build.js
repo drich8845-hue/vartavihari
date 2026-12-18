@@ -38,8 +38,10 @@ function parseFrontMatter(raw) {
   return { data, body: m[2] };
 }
 
-const knDate = (d) =>
-  new Intl.DateTimeFormat("kn-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" }).format(d);
+const fmt = (opts) => new Intl.DateTimeFormat("kn-IN", { timeZone: "Asia/Kolkata", ...opts });
+const knDate = (d) => fmt({ day: "numeric", month: "long", year: "numeric" }).format(d);
+const knDay = (d) => fmt({ weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(d);
+const knTime = (d) => fmt({ hour: "numeric", minute: "2-digit" }).format(d);
 
 function write(rel, content) {
   const file = path.join(OUT, rel);
@@ -51,6 +53,24 @@ function readingTime(text) {
   const words = text.split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 90)); // Kannada words are long; ~90 words a minute
 }
+
+// ---------- icons ----------
+const ICON = {
+  news: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2V5Z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/>',
+  tech: '<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+  entertainment: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5l2 4M12 5l2 4M17 5l2 4"/><path d="m10.5 12.5 4 2-4 2z"/>',
+  culture: '<path d="M12 3c1.6 2.2 2.4 3.8 2.4 5.1A2.4 2.4 0 0 1 12 10.5a2.4 2.4 0 0 1-2.4-2.4C9.6 6.8 10.4 5.2 12 3Z"/><path d="M4 13h16c-.8 3.6-4 6-8 6s-7.2-2.4-8-6Z"/><path d="M8 21h8"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  rss: '<path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.4"/>',
+  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  wa: '<path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2Z"/>',
+  fb: '<path d="M14 8h2V5h-2a3 3 0 0 0-3 3v2H9v3h2v6h3v-6h2l.5-3H14V8.5c0-.3.2-.5.5-.5Z"/>',
+  x: '<path d="M5 5l14 14M19 5 5 19"/>',
+  link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'
+};
+const icon = (name, cls = "i") =>
+  `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[name]}</svg>`;
 
 // ---------- load content ----------
 function loadPosts() {
@@ -73,7 +93,7 @@ function loadPosts() {
       date,
       category,
       url: `/posts/${fm[2]}/`,
-      html: marked.parse(body),
+      html: marked.parse(body.replace(/<!--[\s\S]*?-->/g, "")),
       minutes: readingTime(body),
       sources: Array.isArray(data.sources) ? data.sources : [],
       tags: Array.isArray(data.tags) ? data.tags : []
@@ -95,14 +115,86 @@ function loadPages() {
     });
 }
 
-// ---------- templates ----------
-function layout({ title, description, url, image, body, type = "website", jsonld }) {
+// ---------- components ----------
+// Designed cover art used when a post has no photo.
+function cover(p, cls = "") {
+  const c = catBySlug[p.category];
+  if (p.image) return `<div class="media ${cls}"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></div>`;
+  return `<div class="media cover ${cls}" style="--c:${c.color}" aria-hidden="true">
+  ${icon(c.slug, "cover-bg")}
+  <span class="cover-tag">${icon(c.slug, "cover-ic")}${esc(c.name)}</span>
+  <span class="cover-mark">ವಾರ್ತಾ ವಿಹಾರಿ</span>
+</div>`;
+}
+
+const kicker = (p) => {
+  const c = catBySlug[p.category];
+  return `<a class="kicker" href="/category/${c.slug}/" style="--c:${c.color}">${esc(c.name)}</a>`;
+};
+const meta = (p) => `<span class="meta">${icon("clock")}${knDate(p.date)}<span class="dot"></span>${p.minutes} ನಿಮಿಷ ಓದು</span>`;
+
+function storyLead(p) {
+  return `<article class="lead-story">
+  <a href="${p.url}" class="lead-link">${cover(p, "r-16x9")}</a>
+  <div class="lead-body">
+    ${kicker(p)}
+    <h2 class="h-xl"><a href="${p.url}">${esc(p.title)}</a></h2>
+    ${p.summary ? `<p class="dek">${esc(p.summary)}</p>` : ""}
+    ${meta(p)}
+  </div>
+</article>`;
+}
+
+function storyCard(p, opts = {}) {
+  return `<article class="card${opts.flat ? " flat" : ""}">
+  <a href="${p.url}">${cover(p, "r-16x9")}</a>
+  <div class="card-body">
+    ${kicker(p)}
+    <h3 class="h-md"><a href="${p.url}">${esc(p.title)}</a></h3>
+    ${opts.sum && p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}
+    ${meta(p)}
+  </div>
+</article>`;
+}
+
+function storyRow(p, n) {
+  return `<li class="row">
+  ${n ? `<span class="num">${n}</span>` : ""}
+  <div>
+    ${kicker(p)}
+    <h4 class="h-sm"><a href="${p.url}">${esc(p.title)}</a></h4>
+    <span class="meta">${knDate(p.date)}</span>
+  </div>
+</li>`;
+}
+
+function sectionHead(title, color, href) {
+  return `<div class="sec-title" style="--c:${color || "var(--brand)"}"><h2>${esc(title)}</h2>${
+    href ? `<a href="${href}" class="more">ಎಲ್ಲಾ ನೋಡಿ ${icon("arrow")}</a>` : ""
+  }</div>`;
+}
+
+function pager(base, page, pages) {
+  if (pages <= 1) return "";
+  const href = (n) => (n === 1 ? base : `${base}page/${n}/`);
+  return `<nav class="pager">${page > 1 ? `<a href="${href(page - 1)}">← ಹಿಂದಿನ</a>` : "<span></span>"}<span>ಪುಟ ${page} / ${pages}</span>${
+    page < pages ? `<a href="${href(page + 1)}">ಮುಂದಿನ →</a>` : "<span></span>"
+  }</nav>`;
+}
+
+// ---------- layout ----------
+let LATEST = [];
+
+function layout({ title, description, url, image, body, type = "website", jsonld, active, bodyClass = "" }) {
   const fullTitle = title ? `${title} | ${site.title}` : `${site.title} — ${site.tagline}`;
   const canonical = site.url + url;
   const ogImage = image ? (image.startsWith("http") ? image : site.url + image) : `${site.url}/assets/og-default.svg`;
   const nav = site.categories
-    .map((c) => `<a href="/category/${c.slug}/" style="--c:${c.color}">${esc(c.name)}</a>`)
+    .map((c) => `<a href="/category/${c.slug}/" style="--c:${c.color}"${active === c.slug ? ' class="on"' : ""}>${esc(c.name)}</a>`)
     .join("");
+  const ticker = LATEST.slice(0, 8)
+    .map((p) => `<a href="${p.url}">${esc(p.title)}</a>`)
+    .join('<span class="sep">◆</span>');
   const year = new Date().getFullYear();
   return `<!DOCTYPE html>
 <html lang="${site.lang}">
@@ -111,7 +203,9 @@ function layout({ title, description, url, image, body, type = "website", jsonld
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description || site.description)}">
+<meta name="theme-color" content="#0e1a2b">
 <link rel="canonical" href="${canonical}">
+<meta property="og:site_name" content="${esc(site.title)}">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title || site.title)}">
 <meta property="og:description" content="${esc(description || site.description)}">
@@ -123,77 +217,122 @@ function layout({ title, description, url, image, body, type = "website", jsonld
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Serif+Kannada:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
-<body>
-<header class="masthead">
-  <div class="wrap top">
-    <span class="today">${knDate(new Date())}</span>
-    <a class="brand" href="/"><span class="brand-kn">${esc(site.title)}</span><span class="brand-en">${esc(site.titleLatin)}</span></a>
-    <a class="rss" href="/feed.xml">RSS</a>
+<body class="${bodyClass}">
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span class="today">${knDay(new Date())}</span>
+    <span class="topbar-links"><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a><a href="/contact/">ಸಂಪರ್ಕ</a><a href="/feed.xml" class="rss">${icon("rss")}RSS</a></span>
   </div>
-  <nav class="wrap nav"><a href="/">ಮುಖಪುಟ</a>${nav}</nav>
+</div>
+<header class="masthead">
+  <div class="wrap mast-in">
+    <a class="brand" href="/" aria-label="${esc(site.title)} ಮುಖಪುಟ">
+      <span class="logo-mark">ವಾ</span>
+      <span class="logo-text"><span class="logo-kn">${esc(site.title)}</span><span class="logo-en">${esc(site.titleLatin)} · ಕನ್ನಡ ಸುದ್ದಿ ಮತ್ತು ವಿಚಾರ</span></span>
+    </a>
+    <p class="mast-tag">${esc(site.tagline)}</p>
+  </div>
 </header>
-<main class="wrap">
+<nav class="navbar" aria-label="ವಿಭಾಗಗಳು">
+  <div class="wrap nav-in">
+    <a href="/" class="home${active === "home" ? " on" : ""}">ಮುಖಪುಟ</a>${nav}
+    <a href="/search/" class="search-btn${active === "search" ? " on" : ""}" aria-label="ಹುಡುಕಿ">${icon("search")}</a>
+  </div>
+</nav>
+${
+  ticker
+    ? `<div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move">${ticker}<span class="sep">◆</span>${ticker}</div></div></div></div>`
+    : ""
+}
+<main class="wrap main">
 ${body}
 </main>
-<footer class="footer">
-  <div class="wrap">
-    <p class="f-brand">${esc(site.title)}</p>
-    <p>${esc(site.tagline)}</p>
-    <p class="f-links"><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a> · <a href="/contact/">ಸಂಪರ್ಕ</a> · <a href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a> · <a href="/disclaimer/">ಹಕ್ಕು ನಿರಾಕರಣೆ</a></p>
-    <p class="copy">© ${year} ${esc(site.domain)}</p>
+<section class="follow">
+  <div class="wrap follow-in">
+    <div><h2>ಪ್ರತಿದಿನ ಹೊಸ ಸುದ್ದಿ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ</h2><p>ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳಿಂದ ಪರಿಶೀಲಿಸಿದ ಕನ್ನಡ ಲೇಖನಗಳು — ಸುದ್ದಿ, ತಂತ್ರಜ್ಞಾನ, ಮನರಂಜನೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ.</p></div>
+    <a class="btn" href="/feed.xml">${icon("rss")}RSS ಮೂಲಕ ಅನುಸರಿಸಿ</a>
   </div>
+</section>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand light" href="/"><span class="logo-mark">ವಾ</span><span class="logo-text"><span class="logo-kn">${esc(site.title)}</span><span class="logo-en">${esc(site.domain)}</span></span></a>
+      <p>${esc(site.description)}</p>
+    </div>
+    <div><h3>ವಿಭಾಗಗಳು</h3><ul>${site.categories.map((c) => `<li><a href="/category/${c.slug}/">${esc(c.name)}</a></li>`).join("")}</ul></div>
+    <div><h3>ವಾರ್ತಾ ವಿಹಾರಿ</h3><ul><li><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a></li><li><a href="/contact/">ಸಂಪರ್ಕ</a></li><li><a href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a></li><li><a href="/disclaimer/">ಹಕ್ಕು ನಿರಾಕರಣೆ</a></li></ul></div>
+    <div><h3>ಇತ್ತೀಚಿನವು</h3><ul class="foot-latest">${LATEST.slice(0, 4).map((p) => `<li><a href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ul></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© ${year} ${esc(site.title)}. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>${esc(site.domain)}</span></div>
 </footer>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>`;
 }
 
-function card(p, big = false) {
-  const c = catBySlug[p.category];
-  const thumb = p.image
-    ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">`
-    : `<div class="ph" style="--c:${c.color}"><span>${esc(c.name)}</span></div>`;
-  return `<article class="card${big ? " big" : ""}">
-  <a class="thumb" href="${p.url}">${thumb}</a>
-  <div class="card-body">
-    <a class="cat" href="/category/${c.slug}/" style="--c:${c.color}">${esc(c.name)}</a>
-    <h2><a href="${p.url}">${esc(p.title)}</a></h2>
-    ${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}
-    <p class="meta">${knDate(p.date)} · ${p.minutes} ನಿಮಿಷ ಓದು</p>
+// ---------- pages ----------
+function homePage(posts) {
+  if (!posts.length) {
+    write("index.html", layout({ url: "/", active: "home", body: `<p class="empty">ಶೀಘ್ರದಲ್ಲೇ ಹೊಸ ಲೇಖನಗಳು ಬರಲಿವೆ.</p>` }));
+    return;
+  }
+  const [lead, ...rest] = posts;
+  const second = rest.slice(0, 2);
+  const latest = posts.slice(0, 6);
+  let body = `<section class="front">
+  <div class="front-lead">${storyLead(lead)}</div>
+  <div class="front-mid">${second.map((p) => storyCard(p)).join("")}</div>
+  <aside class="front-side">
+    <div class="side-box">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((p, i) => storyRow(p, i + 1)).join("")}</ol></div>
+  </aside>
+</section>`;
+
+  for (const c of site.categories) {
+    const inCat = posts.filter((p) => p.category === c.slug).slice(0, 4);
+    if (!inCat.length) continue;
+    const [first, ...others] = inCat;
+    body += `<section class="cat-block">
+  ${sectionHead(c.name, c.color, `/category/${c.slug}/`)}
+  <div class="cat-grid${others.length ? "" : " solo"}">
+    ${storyCard(first, { sum: true, flat: true })}
+    ${others.length ? `<ul class="rows plain">${others.map((p) => storyRow(p)).join("")}</ul>` : ""}
   </div>
-</article>`;
+</section>`;
+  }
+
+  if (posts.length > 3) {
+    body += `<section>${sectionHead("ಇನ್ನಷ್ಟು ಓದಿ")}<div class="grid">${posts
+      .slice(3, 3 + site.postsPerPage)
+      .map((p) => storyCard(p, { sum: true }))
+      .join("")}</div></section>`;
+  }
+  write("index.html", layout({ url: "/", description: site.description, active: "home", body }));
 }
 
-function pager(base, page, pages) {
-  if (pages <= 1) return "";
-  const href = (n) => (n === 1 ? base : `${base}page/${n}/`);
-  return `<nav class="pager">${page > 1 ? `<a href="${href(page - 1)}">← ಹಿಂದಿನ</a>` : "<span></span>"}<span>ಪುಟ ${page} / ${pages}</span>${
-    page < pages ? `<a href="${href(page + 1)}">ಮುಂದಿನ →</a>` : "<span></span>"
-  }</nav>`;
-}
-
-function listPages(base, posts, heading, intro, featured) {
+function listPages(base, posts, cat) {
   const per = site.postsPerPage;
   const pages = Math.max(1, Math.ceil(posts.length / per));
   for (let i = 1; i <= pages; i++) {
     const slice = posts.slice((i - 1) * per, i * per);
-    let body = heading ? `<section class="sec-head"><h1>${esc(heading)}</h1>${intro ? `<p>${esc(intro)}</p>` : ""}</section>` : "";
-    if (!slice.length) body += `<p class="empty">ಶೀಘ್ರದಲ್ಲೇ ಹೊಸ ಲೇಖನಗಳು ಬರಲಿವೆ.</p>`;
-    else if (featured && i === 1) {
-      body += `<section class="lead">${card(slice[0], true)}<div class="lead-side">${slice
-        .slice(1, 4)
-        .map((p) => card(p))
-        .join("")}</div></section>`;
-      body += featured(slice.slice(4));
-    } else body += `<section class="grid">${slice.map((p) => card(p)).join("")}</section>`;
+    let body = `<header class="cat-hero" style="--c:${cat.color}">
+  <span class="cat-hero-ic">${icon(cat.slug)}</span>
+  <div><p class="crumbs"><a href="/">ಮುಖಪುಟ</a> / ${esc(cat.name)}</p><h1>${esc(cat.name)}</h1><p>${esc(cat.desc)}</p></div>
+</header>`;
+    if (!slice.length) body += `<p class="empty">ಈ ವಿಭಾಗದಲ್ಲಿ ಶೀಘ್ರದಲ್ಲೇ ಹೊಸ ಲೇಖನಗಳು ಬರಲಿವೆ.</p>`;
+    else if (i === 1) {
+      body += `<div class="cat-top">${storyLead(slice[0])}</div>`;
+      if (slice.length > 1) body += `<div class="grid">${slice.slice(1).map((p) => storyCard(p, { sum: true })).join("")}</div>`;
+    } else body += `<div class="grid">${slice.map((p) => storyCard(p, { sum: true })).join("")}</div>`;
     body += pager(base, i, pages);
     write(path.join(base, i === 1 ? "" : `page/${i}/`, "index.html"), layout({
-      title: heading && i === 1 ? heading : heading ? `${heading} — ಪುಟ ${i}` : i > 1 ? `ಪುಟ ${i}` : "",
-      description: intro,
+      title: i === 1 ? cat.name : `${cat.name} — ಪುಟ ${i}`,
+      description: cat.desc,
       url: i === 1 ? base : `${base}page/${i}/`,
+      active: cat.slug,
       body
     }));
   }
@@ -204,26 +343,47 @@ function postPage(p, all) {
   const shareUrl = encodeURIComponent(site.url + p.url);
   const shareText = encodeURIComponent(p.title);
   const related = all.filter((x) => x.category === p.category && x.slug !== p.slug).slice(0, 3);
+  const more = related.length ? related : all.filter((x) => x.slug !== p.slug).slice(0, 3);
+  const latest = all.filter((x) => x.slug !== p.slug).slice(0, 5);
+  const host = (s) => {
+    try { return new URL(s).hostname.replace(/^www\./, ""); } catch { return s; }
+  };
   const sources = p.sources.length
     ? `<aside class="sources"><h3>ಮೂಲಗಳು</h3><ul>${p.sources
-        .map((s) => `<li><a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(new URL(s).hostname.replace(/^www\./, ""))}</a></li>`)
+        .map((s) => `<li><a href="${esc(s)}" rel="nofollow noopener" target="_blank">${esc(host(s))}</a></li>`)
         .join("")}</ul></aside>`
     : "";
-  const body = `<article class="post">
-  <a class="cat" href="/category/${c.slug}/" style="--c:${c.color}">${esc(c.name)}</a>
-  <h1>${esc(p.title)}</h1>
-  ${p.summary ? `<p class="dek">${esc(p.summary)}</p>` : ""}
-  <p class="meta">${esc(p.author || "ವಾರ್ತಾ ವಿಹಾರಿ ಡೆಸ್ಕ್")} · ${knDate(p.date)} · ${p.minutes} ನಿಮಿಷ ಓದು</p>
-  ${p.image ? `<figure class="hero"><img src="${esc(p.image)}" alt="${esc(p.title)}">${p.image_credit ? `<figcaption>${esc(p.image_credit)}</figcaption>` : ""}</figure>` : ""}
-  <div class="content">${p.html}</div>
-  ${sources}
-  <div class="share">ಹಂಚಿಕೊಳ್ಳಿ:
-    <a href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener">WhatsApp</a>
-    <a href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}" target="_blank" rel="noopener">X</a>
+  const share = `<div class="share">
+  <span class="share-label">ಹಂಚಿಕೊಳ್ಳಿ</span>
+  <a class="s-wa" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener" aria-label="WhatsApp">${icon("wa")}</a>
+  <a class="s-fb" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener" aria-label="Facebook">${icon("fb")}</a>
+  <a class="s-x" href="https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}" target="_blank" rel="noopener" aria-label="X">${icon("x")}</a>
+  <button class="s-copy" type="button" data-copy="${site.url + p.url}" aria-label="ಲಿಂಕ್ ನಕಲಿಸಿ">${icon("link")}</button>
+</div>`;
+  const body = `<div class="progress" aria-hidden="true"><span></span></div>
+<div class="article-wrap">
+<article class="article">
+  <p class="crumbs"><a href="/">ಮುಖಪುಟ</a> / <a href="/category/${c.slug}/">${esc(c.name)}</a></p>
+  ${kicker(p)}
+  <h1 class="h-article">${esc(p.title)}</h1>
+  ${p.summary ? `<p class="standfirst">${esc(p.summary)}</p>` : ""}
+  <div class="byline">
+    <span class="avatar">ವಾ</span>
+    <div><strong>${esc(p.author || "ವಾರ್ತಾ ವಿಹಾರಿ ಡೆಸ್ಕ್")}</strong><span class="meta">${knDate(p.date)}, ${knTime(p.date)}<span class="dot"></span>${p.minutes} ನಿಮಿಷ ಓದು</span></div>
+    ${share}
   </div>
+  ${p.image ? `<figure class="hero">${cover(p, "r-16x9")}${p.image_credit ? `<figcaption>${esc(p.image_credit)}</figcaption>` : ""}</figure>` : ""}
+  <div class="prose">${p.html}</div>
+  ${p.tags.length ? `<div class="tags">${p.tags.map((t) => `<span>#${esc(t)}</span>`).join("")}</div>` : ""}
+  ${sources}
+  <div class="end-share">${share}</div>
 </article>
-${related.length ? `<section class="related"><h2>ಇನ್ನಷ್ಟು ${esc(c.name)}</h2><div class="grid">${related.map((r) => card(r)).join("")}</div></section>` : ""}`;
+<aside class="article-side">
+  <div class="side-box sticky">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((x, i) => storyRow(x, i + 1)).join("")}</ol>
+  <div class="side-cats">${site.categories.map((k) => `<a href="/category/${k.slug}/" style="--c:${k.color}">${icon(k.slug)}${esc(k.name)}</a>`).join("")}</div></div>
+</aside>
+</div>
+${more.length ? `<section class="related">${sectionHead(related.length ? `ಇನ್ನಷ್ಟು ${c.name}` : "ಇನ್ನಷ್ಟು ಓದಿ", c.color)}<div class="grid">${more.map((r) => storyCard(r)).join("")}</div></section>` : ""}`;
   const jsonld = {
     "@context": "https://schema.org",
     "@type": p.category === "news" ? "NewsArticle" : "BlogPosting",
@@ -232,11 +392,22 @@ ${related.length ? `<section class="related"><h2>ಇನ್ನಷ್ಟು ${esc(
     datePublished: p.date.toISOString(),
     inLanguage: "kn",
     author: { "@type": "Organization", name: p.author || site.title },
-    publisher: { "@type": "Organization", name: site.title, url: site.url },
+    publisher: { "@type": "Organization", name: site.title, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/assets/favicon.svg` } },
     mainEntityOfPage: site.url + p.url,
     ...(p.image ? { image: p.image.startsWith("http") ? p.image : site.url + p.image } : {})
   };
-  write(path.join(p.url, "index.html"), layout({ title: p.title, description: p.summary, url: p.url, image: p.image, body, type: "article", jsonld }));
+  write(path.join(p.url, "index.html"), layout({ title: p.title, description: p.summary, url: p.url, image: p.image, body, type: "article", jsonld, active: c.slug, bodyClass: "is-article" }));
+}
+
+function searchPage() {
+  const body = `<header class="cat-hero" style="--c:var(--brand)">
+  <span class="cat-hero-ic">${icon("search")}</span>
+  <div><p class="crumbs"><a href="/">ಮುಖಪುಟ</a> / ಹುಡುಕಿ</p><h1>ಹುಡುಕಿ</h1><p>ಶೀರ್ಷಿಕೆ ಅಥವಾ ವಿಷಯದ ಮೂಲಕ ಲೇಖನಗಳನ್ನು ಹುಡುಕಿ</p></div>
+</header>
+<div class="search-box">${icon("search")}<input id="q" type="search" placeholder="ಉದಾ: AI, ಸಿನಿಮಾ, ಹಬ್ಬ…" autocomplete="off" autofocus></div>
+<p id="search-count" class="meta"></p>
+<ul id="results" class="rows search-results"></ul>`;
+  write("search/index.html", layout({ title: "ಹುಡುಕಿ", url: "/search/", active: "search", body }));
 }
 
 // ---------- build ----------
@@ -257,26 +428,24 @@ function build() {
 
   const posts = loadPosts();
   const pages = loadPages();
+  LATEST = posts;
 
-  // Home: lead story + latest, then a strip per category
-  listPages("/", posts, "", site.description, (rest) => {
-    let html = rest.length ? `<section class="grid">${rest.map((p) => card(p)).join("")}</section>` : "";
-    for (const c of site.categories) {
-      const inCat = posts.filter((p) => p.category === c.slug).slice(0, 3);
-      if (!inCat.length) continue;
-      html += `<section class="strip"><h2 style="--c:${c.color}"><a href="/category/${c.slug}/">${esc(c.name)} →</a></h2><div class="grid">${inCat
-        .map((p) => card(p))
-        .join("")}</div></section>`;
-    }
-    return html;
-  });
-
-  for (const c of site.categories) listPages(`/category/${c.slug}/`, posts.filter((p) => p.category === c.slug), c.name, c.desc);
+  homePage(posts);
+  for (const c of site.categories) listPages(`/category/${c.slug}/`, posts.filter((p) => p.category === c.slug), c);
   for (const p of posts) postPage(p, posts);
   for (const pg of pages)
-    write(path.join(pg.url, "index.html"), layout({ title: pg.title, description: pg.summary, url: pg.url, body: `<article class="post page"><h1>${esc(pg.title)}</h1><div class="content">${pg.html}</div></article>` }));
+    write(path.join(pg.url, "index.html"), layout({
+      title: pg.title,
+      description: pg.summary,
+      url: pg.url,
+      body: `<div class="page"><p class="crumbs"><a href="/">ಮುಖಪುಟ</a> / ${esc(pg.title)}</p><h1 class="h-article">${esc(pg.title)}</h1><div class="prose">${pg.html}</div></div>`
+    }));
+  searchPage();
 
-  write("404.html", layout({ title: "ಪುಟ ಸಿಗಲಿಲ್ಲ", url: "/404.html", body: `<section class="sec-head"><h1>ಕ್ಷಮಿಸಿ, ಈ ಪುಟ ಸಿಗಲಿಲ್ಲ</h1><p><a href="/">ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ</a></p></section>` }));
+  write("404.html", layout({ title: "ಪುಟ ಸಿಗಲಿಲ್ಲ", url: "/404.html", body: `<div class="page notfound"><p class="big">404</p><h1 class="h-article">ಕ್ಷಮಿಸಿ, ಈ ಪುಟ ಸಿಗಲಿಲ್ಲ</h1><p><a class="btn" href="/">ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ</a></p></div>` }));
+
+  // Search index
+  write("search.json", JSON.stringify(posts.map((p) => ({ t: p.title, s: p.summary || "", u: p.url, c: catBySlug[p.category].name, d: knDate(p.date), g: p.tags.join(" ") }))));
 
   // RSS
   const items = posts.slice(0, 30).map((p) => `<item><title>${esc(p.title)}</title><link>${site.url}${p.url}</link><guid>${site.url}${p.url}</guid><pubDate>${p.date.toUTCString()}</pubDate><category>${esc(catBySlug[p.category].name)}</category><description>${esc(p.summary || "")}</description></item>`).join("");
