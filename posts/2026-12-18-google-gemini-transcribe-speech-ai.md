@@ -2,6 +2,9 @@
 title: 93 ಭಾಷೆಗಳಲ್ಲಿ ಮಾತನ್ನು ಅಕ್ಷರಕ್ಕೆ ಇಳಿಸುವ Google ನ ಹೊಸ AI: Gemini Transcribe ಏನು ಮಾಡುತ್ತದೆ?
 date: 2026-12-18T19:45:00+05:30
 category: tech
+image: /images/2026-12-18-google-gemini-transcribe-speech-ai.jpg
+image_credit: ಸಾಂಕೇತಿಕ ಚಿತ್ರಣ: ವಾರ್ತಾ ವಿಹಾರಿ
+image_alt: ಮೈಕ್ರೋಫೋನ್‌ನಿಂದ ಹೊರಡುವ ಧ್ವನಿ ತರಂಗಗಳು ಅಕ್ಷರಗಳಾಗಿ ಭೂಗೋಳವನ್ನು ಸುತ್ತುವರಿದಿರುವ ಸಾಂಕೇತಿಕ ಚಿತ್ರಣ
 summary: Google ಹೊಸ ಮಾತು-ಅಕ್ಷರ (speech-to-text) AI ಮಾದರಿಗಳಾದ Gemini Transcribe 1 ಮತ್ತು Transcribe Live 1 ಅನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದೆ. 8 ಗಂಟೆಗಳವರೆಗಿನ ರೆಕಾರ್ಡಿಂಗ್, ಹಲವು ಮಾತುಗಾರರ ಗುರುತು — ಇದರ ವೈಶಿಷ್ಟ್ಯಗಳು ಇಲ್ಲಿವೆ.
 tags:
   - Google
