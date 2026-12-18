@@ -2,6 +2,10 @@
 title: ಧನುರ್ಮಾಸ: ಮುಂಜಾನೆಯ ಪೂಜೆ, ಹುಗ್ಗಿ ನೈವೇದ್ಯ ಮತ್ತು ತಿರುಪ್ಪಾವೈ — ಈ ಮಾಸದ ವಿಶೇಷತೆ
 date: 2026-12-16T07:00:00+05:30
 category: culture
+image: /images/2026-12-16-dhanurmasa-significance.jpg
+image_credit: ಚಿತ್ರ: Sridhar Rao / Wikimedia Commons (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Mutt.jpg
+image_alt: ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣ ಮಠದ ಗೋಪುರ ಮತ್ತು ರಥಗಳು
 summary: ಸೂರ್ಯ ಧನು ರಾಶಿಯನ್ನು ಪ್ರವೇಶಿಸಿದಾಗಿನಿಂದ ಮಕರ ಸಂಕ್ರಾಂತಿಯವರೆಗಿನ ಅವಧಿಯೇ ಧನುರ್ಮಾಸ. ದೇವಾಲಯಗಳಲ್ಲಿ ಬ್ರಾಹ್ಮೀ ಮುಹೂರ್ತದ ಪೂಜೆ, ಹುಗ್ಗಿ ನೈವೇದ್ಯ ಮತ್ತು ಆಂಡಾಳ್‌ಳ ತಿರುಪ್ಪಾವೈ ಪಠಣ ಈ ಮಾಸದ ವೈಶಿಷ್ಟ್ಯ.
 tags:
   - ಹಬ್ಬ

@@ -119,7 +119,7 @@ function loadPages() {
 // Designed cover art used when a post has no photo.
 function cover(p, cls = "") {
   const c = catBySlug[p.category];
-  if (p.image) return `<div class="media ${cls}"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></div>`;
+  if (p.image) return `<div class="media ${cls}"><img src="${esc(p.image)}" alt="${esc(p.image_alt || p.title)}" loading="${cls.includes("eager") ? "eager" : "lazy"}" decoding="async"></div>`;
   return `<div class="media cover ${cls}" style="--c:${c.color}" aria-hidden="true">
   ${icon(c.slug, "cover-bg")}
   <span class="cover-tag">${icon(c.slug, "cover-ic")}${esc(c.name)}</span>
@@ -372,7 +372,7 @@ function postPage(p, all) {
     <div><strong>${esc(p.author || "ವಾರ್ತಾ ವಿಹಾರಿ ಡೆಸ್ಕ್")}</strong><span class="meta">${knDate(p.date)}, ${knTime(p.date)}<span class="dot"></span>${p.minutes} ನಿಮಿಷ ಓದು</span></div>
     ${share}
   </div>
-  ${p.image ? `<figure class="hero">${cover(p, "r-16x9")}${p.image_credit ? `<figcaption>${esc(p.image_credit)}</figcaption>` : ""}</figure>` : ""}
+  ${p.image ? `<figure class="hero">${cover(p, "r-16x9 eager")}${p.image_credit ? `<figcaption>${p.image_alt ? `<span>${esc(p.image_alt)}</span>` : ""}${p.image_source ? `<a href="${esc(p.image_source)}" target="_blank" rel="nofollow noopener">${esc(p.image_credit)}</a>` : esc(p.image_credit)}</figcaption>` : ""}</figure>` : ""}
   <div class="prose">${p.html}</div>
   ${p.tags.length ? `<div class="tags">${p.tags.map((t) => `<span>#${esc(t)}</span>`).join("")}</div>` : ""}
   ${sources}

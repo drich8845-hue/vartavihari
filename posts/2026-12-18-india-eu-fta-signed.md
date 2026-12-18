@@ -2,6 +2,10 @@
 title: ಭಾರತ–ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ: ಏನು ಬದಲಾಗಲಿದೆ?
 date: 2026-12-18T09:00:00+05:30
 category: news
+image: /images/2026-12-18-india-eu-fta-signed.jpg
+image_credit: ಚಿತ್ರ: KenSwe72 / Wikimedia Commons (CC BY 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg
+image_alt: ಬ್ರಸೆಲ್ಸ್‌ನಲ್ಲಿರುವ ಯುರೋಪಿಯನ್ ಆಯೋಗದ ಬೆರ್ಲೇಮಾಂಟ್ ಕಟ್ಟಡ ಮತ್ತು EU ಧ್ವಜಗಳು
 summary: ಬ್ರಸೆಲ್ಸ್‌ನಲ್ಲಿ ಡಿಸೆಂಬರ್ 16ರಂದು ಭಾರತ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಬಹುನಿರೀಕ್ಷಿತ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿವೆ. ಭಾರತದ ಬಹುಪಾಲು ರಫ್ತುಗಳಿಗೆ ಸುಂಕ ರಹಿತ ಪ್ರವೇಶ ಸಿಗಲಿದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ.
 tags:
   - ಭಾರತ

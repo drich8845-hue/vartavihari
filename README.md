@@ -6,7 +6,7 @@ A Kannada news and blog site. Posts are Markdown files. GitHub builds and publis
 - `posts/` — live articles (`YYYY-MM-DD-slug.md`)
 - `drafts/` — articles waiting for your approval (kept private, not uploaded)
 - `pages/` — About, Contact, Privacy, Disclaimer
-- `images/` — put photos here and use `image: /images/photo.jpg` in a post
+- `images/` — post photos. Add one with `node tools/photo.js search "words"`, then `node tools/photo.js get "File:Name.jpg" <post-file-name>`. Free-licensed Wikimedia Commons photos only, with the credit line it prints.
 - `site.config.js` — site name, tagline, categories
 
 ## Daily routine

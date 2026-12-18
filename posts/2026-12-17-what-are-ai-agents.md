@@ -2,6 +2,10 @@
 title: AI ಏಜೆಂಟ್ ಎಂದರೇನು? ಚಾಟ್‌ಬಾಟ್‌ಗಿಂತ ಹೇಗೆ ಭಿನ್ನ — ಸರಳ ವಿವರಣೆ
 date: 2026-12-17T10:00:00+05:30
 category: tech
+image: /images/2026-12-17-what-are-ai-agents.jpg
+image_credit: ಚಿತ್ರ: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg
+image_alt: ಡೇಟಾ ಸೆಂಟರ್‌ನಲ್ಲಿರುವ ಸರ್ವರ್‌ಗಳ ಸಾಲುಗಳು
 summary: ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಕೊಡುವ ಚಾಟ್‌ಬಾಟ್‌ನಿಂದ ಮುಂದೆ ಹೋಗಿ, ನಿಮ್ಮ ಪರವಾಗಿ ಕೆಲಸ ಮಾಡುವ "AI ಏಜೆಂಟ್"ಗಳು ಈಗ ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ದೊಡ್ಡ ಚರ್ಚೆ. ಅವು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ, ಎಚ್ಚರಿಕೆ ಏಕೆ ಬೇಕು ಎಂಬುದನ್ನು ತಿಳಿಯೋಣ.
 tags:
   - AI
