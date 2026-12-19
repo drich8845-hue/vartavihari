@@ -163,6 +163,17 @@ function storyCard(p, opts = {}) {
 </article>`;
 }
 
+// Small thumbnail + headline, used to fill the front block under the lead story.
+function storyMini(p) {
+  return `<article class="mini">
+  <a href="${p.url}" class="mini-thumb">${cover(p, "r-16x9")}</a>
+  <div>
+    ${kicker(p)}
+    <h4 class="h-sm"><a href="${p.url}">${esc(p.title)}</a></h4>
+  </div>
+</article>`;
+}
+
 function storyRow(p, n) {
   return `<li class="row">
   ${n ? `<span class="num">${n}</span>` : ""}
@@ -314,9 +325,17 @@ function homePage(posts) {
   const others = recent.filter((p) => p !== lead);
   const second = [...others.filter((p) => p.image), ...others.filter((p) => !p.image)].slice(0, 2);
   const latest = posts.slice(0, 6);
+  // Fill the space under the lead and the middle cards (the side list is taller) with more
+  // stories — preferring ones not already in the side list, so the front shows no repeats.
+  const used = new Set([lead, ...second]);
+  const pool = posts.filter((p) => !isRashi(p) && !used.has(p));
+  const fresh = pool.filter((p) => !latest.includes(p));
+  const more = [...fresh, ...pool.filter((p) => !fresh.includes(p))].slice(0, 8);
+  const leadMore = more.slice(0, 6);
+  const midMore = more.slice(6, 8);
   let body = `<section class="front">
-  <div class="front-lead">${storyLead(lead)}</div>
-  <div class="front-mid">${second.map((p) => storyCard(p)).join("")}</div>
+  <div class="front-lead">${storyLead(lead)}${leadMore.length ? `<div class="front-more">${leadMore.map((p) => storyMini(p)).join("")}</div>` : ""}</div>
+  <div class="front-mid">${second.map((p) => storyCard(p)).join("")}${midMore.length ? `<ul class="rows plain front-mid-more">${midMore.map((p) => storyRow(p)).join("")}</ul>` : ""}</div>
   <aside class="front-side">
     ${rashiBox(posts)}
     <div class="side-box">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((p, i) => storyRow(p, i + 1)).join("")}</ol></div>
