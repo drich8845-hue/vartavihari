@@ -342,17 +342,41 @@ function homePage(posts) {
   </aside>
 </section>`;
 
+  // Section blocks. A section with only one story is shown half-width, paired with the next
+  // one-story section, so no half of the page is left empty.
+  const blocks = [];
   for (const c of site.categories) {
     const inCat = posts.filter((p) => p.category === c.slug).slice(0, 4);
     if (!inCat.length) continue;
     const [first, ...others] = inCat;
-    body += `<section class="cat-block">
-  ${sectionHead(c.name, c.color, `/category/${c.slug}/`)}
-  <div class="cat-grid${others.length ? "" : " solo"}">
+    const head = sectionHead(c.name, c.color, `/category/${c.slug}/`);
+    if (inCat.length === 1) {
+      blocks.push({
+        half: true,
+        html: `<section class="cat-block half">${head}${storyCard(first, { sum: true })}</section>`,
+        // used when no other one-story section is left to pair with
+        alone: `<section class="cat-block">${head}<div class="cat-grid solo">${storyCard(first, { sum: true, flat: true })}</div></section>`,
+      });
+      continue;
+    }
+    // Two stories: both as picture cards side by side (a one-line list would leave a big gap).
+    const grid =
+      inCat.length === 2
+        ? `<div class="cat-grid duo">${inCat.map((p) => storyCard(p, { sum: true })).join("")}</div>`
+        : `<div class="cat-grid">
     ${storyCard(first, { sum: true, flat: true })}
-    ${others.length ? `<ul class="rows plain">${others.map((p) => storyRow(p)).join("")}</ul>` : ""}
-  </div>
-</section>`;
+    <ul class="rows plain">${others.map((p) => storyRow(p)).join("")}</ul>
+  </div>`;
+    blocks.push({ half: false, html: `<section class="cat-block">
+  ${head}
+  ${grid}
+</section>` });
+  }
+  const halves = blocks.filter((b) => b.half);
+  for (const b of blocks.filter((b) => !b.half)) body += b.html;
+  for (let i = 0; i < halves.length; i += 2) {
+    const pair = halves.slice(i, i + 2);
+    body += pair.length === 2 ? `<div class="cat-pair">${pair.map((b) => b.html).join("")}</div>` : pair[0].alone;
   }
 
   if (posts.length > 3) {

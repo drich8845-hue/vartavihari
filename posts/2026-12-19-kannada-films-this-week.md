@@ -2,6 +2,10 @@
 title: ಈ ವಾರ ತೆರೆಗೆ ಬರುತ್ತಿರುವ ಕನ್ನಡ ಸಿನಿಮಾಗಳು
 date: 2026-12-19T03:40:46.597Z
 category: entertainment
+image: /images/2026-12-19-kannada-films-this-week.jpg
+image_credit: ಚಿತ್ರ: Nagarjun Gururaj Char / Wikimedia Commons (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Veerabhadreshwara_talkies.png
+image_alt: ಕರ್ನಾಟಕದ ಏಕಪರದೆ ಚಿತ್ರಮಂದಿರ — ವೀರಭದ್ರೇಶ್ವರ ಟಾಕೀಸ್ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)
 summary: ಡಿಸೆಂಬರ್ ಮೂರನೇ ವಾರ ಸ್ಯಾಂಡಲ್‌ವುಡ್‌ನಲ್ಲಿ ಹಲವು ಸಿನಿಮಾಗಳು ಬಿಡುಗಡೆಯಾಗುತ್ತಿವೆ. ಹಾಸ್ಯ, ಪ್ರೇಮಕಥೆ, ಹಾರರ್ — ಎಲ್ಲ ಬಗೆಯ ಚಿತ್ರಗಳೂ ಪಟ್ಟಿಯಲ್ಲಿವೆ.
 sources:
   - https://www.sacnilk.com/movie/Navu_Tumba_Olleyavaru_2026

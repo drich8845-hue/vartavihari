@@ -159,14 +159,17 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .cat-block { margin-bottom: 40px; }
 .cat-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; }
 .cat-grid.solo { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+.cat-grid.duo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* two one-story sections side by side */
+.cat-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
 .cat-grid .card.flat { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 .cat-grid.solo .card.flat { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
 .cat-grid .card.flat .media { margin: 0; }
 /* desktop: the section's lead photo grows to the height of the headline list beside it, so no empty gap */
 @media (min-width: 1081px) {
-  .cat-grid:not(.solo) .card.flat { align-items: stretch; }
-  .cat-grid:not(.solo) .card.flat > a { display: block; height: 100%; }
-  .cat-grid:not(.solo) .card.flat > a > .media { height: 100%; min-height: 200px; aspect-ratio: auto; }
+  .cat-grid:not(.solo):not(.duo) .card.flat { align-items: stretch; }
+  .cat-grid:not(.solo):not(.duo) .card.flat > a { display: block; height: 100%; }
+  .cat-grid:not(.solo):not(.duo) .card.flat > a > .media { height: 100%; min-height: 200px; aspect-ratio: auto; }
 }
 .rows.plain .row { padding: 12px 0; }
 
@@ -300,7 +303,7 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
   .front-more { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .mini { grid-template-columns: 104px minmax(0, 1fr); }
   .h-xl { font-size: 26px; }
-  .cat-grid, .cat-grid .card.flat, .cat-grid.solo .card.flat, .cat-top .lead-story { grid-template-columns: minmax(0, 1fr); }
+  .cat-pair, .cat-grid, .cat-grid.duo, .cat-grid .card.flat, .cat-grid.solo .card.flat, .cat-top .lead-story { grid-template-columns: minmax(0, 1fr); }
   .cat-grid .card.flat .media { margin-bottom: 4px; }
   .cat-hero { padding: 22px; gap: 16px; }
   .cat-hero-ic { width: 54px; height: 54px; font-size: 28px; }
