@@ -231,6 +231,90 @@ def transcribe():
     svg("2026-12-18-google-gemini-transcribe-speech-ai", d, b)
 
 
-for f in (upi, cinema, school, whatsapp, transcribe):
-    f()
-print("drew 5 illustrations into", OUT)
+# 6) Identity card deactivation (generic ID card — no real logo/emblem), fingerprint, switch turned off
+def idcard():
+    d = lg("bg", "#0e2a47", "#1b4f7a", 1, 1) + rg("glow", "#ffb347", "#ffb347", r=0.5, o2=0) + lg("card", "#ffffff", "#eef3fb") + lg("band", "#f28c28", "#e2611b", 1, 0) + lg("band2", "#1f8a4c", "#156b3a", 1, 0) + SHADOW
+    b = f'<rect width="{W}" height="{H}" fill="url(#bg)"/>' + dots(110, "#a9c7ff", 6)
+    b += '<circle cx="760" cy="450" r="380" fill="url(#glow)" opacity=".28"/>'
+    # ID card (generic): top saffron band, bottom green band, photo box, text lines, QR-like block
+    cx, cy, cw, ch = 330, 230, 760, 470
+    b += f'<g filter="url(#sh)" transform="rotate(-6 {cx+cw/2} {cy+ch/2})">'
+    b += f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="34" fill="url(#card)"/>'
+    b += f'<path d="M{cx} {cy+34} a34 34 0 0 1 34 -34 h{cw-68} a34 34 0 0 1 34 34 v40 h-{cw} z" fill="url(#band)"/>'
+    b += f'<path d="M{cx} {cy+ch-56} h{cw} v22 a34 34 0 0 1 -34 34 h-{cw-68} a34 34 0 0 1 -34 -34 z" fill="url(#band2)"/>'
+    b += f'<rect x="{cx+50}" y="{cy+120}" width="170" height="210" rx="16" fill="#dbe4f3"/>'
+    b += f'<circle cx="{cx+135}" cy="{cy+195}" r="44" fill="#a9b8d3"/><path d="M{cx+65} {cy+320} a70 62 0 0 1 140 0 z" fill="#a9b8d3"/>'
+    for i, wl in enumerate((360, 300, 330, 240)):
+        b += f'<rect x="{cx+260}" y="{cy+135+i*48}" width="{wl}" height="20" rx="10" fill="#c9d4e8"/>'
+    random.seed(9)
+    qx, qy = cx + cw - 190, cy + 300
+    for i in range(7):
+        for j in range(5):
+            if random.random() > 0.45:
+                b += f'<rect x="{qx+i*20}" y="{qy+j*20}" width="16" height="16" rx="2" fill="#2b3a55"/>'
+    b += '</g>'
+    # fingerprint ring
+    fx, fy = 1220, 300
+    b += f'<g filter="url(#sh)"><circle cx="{fx}" cy="{fy}" r="120" fill="#ffffff"/>'
+    for k, r in enumerate((22, 40, 58, 76, 94)):
+        b += f'<path d="M{fx-r} {fy+12} a{r} {r} 0 0 1 {2*r} 0" stroke="#2f6fd0" stroke-width="9" fill="none" stroke-linecap="round" opacity="{1-k*0.12:.2f}"/>'
+        b += f'<path d="M{fx-r+8} {fy+30} v{18+k*6}" stroke="#2f6fd0" stroke-width="9" stroke-linecap="round" opacity="{1-k*0.12:.2f}"/>'
+    b += '</g>'
+    # big switch turned OFF (deactivated)
+    sx, sy = 1080, 560
+    b += f'<g filter="url(#sh)"><rect x="{sx}" y="{sy}" width="300" height="140" rx="70" fill="#5b6478"/>'
+    b += f'<circle cx="{sx+70}" cy="{sy+70}" r="54" fill="#ffffff"/>'
+    b += f'<circle cx="{sx+70}" cy="{sy+70}" r="22" fill="none" stroke="#c81d3a" stroke-width="8"/><path d="M{sx+70} {sy+38} v30" stroke="#c81d3a" stroke-width="8" stroke-linecap="round"/></g>'
+    svg("2026-12-19-aadhaar-deceased-deactivation", d, b)
+
+
+# 7) Provident fund: savings jar of coins, periodic payouts flowing to a calendar, 90/10 ring
+def pfsavings():
+    d = lg("bg", "#0d3b36", "#16695d", 1, 1) + rg("glow", "#ffe08a", "#ffe08a", r=0.5, o2=0) + lg("jar", "#e9fbf6", "#bfe9de") + lg("coin", "#ffd76a", "#e3a21a") + lg("cal", "#ffffff", "#eaf2f0") + SHADOW
+    b = f'<rect width="{W}" height="{H}" fill="url(#bg)"/>' + dots(110, "#b8f0e2", 7)
+    b += '<circle cx="520" cy="470" r="360" fill="url(#glow)" opacity=".25"/>'
+    # jar
+    jx, jy = 330, 250
+    b += f'<g filter="url(#sh)"><rect x="{jx+40}" y="{jy-40}" width="300" height="60" rx="18" fill="#8fd3c3"/>'
+    b += f'<path d="M{jx} {jy+40} q0 -40 40 -40 h300 q40 0 40 40 v380 q0 50 -50 50 h-280 q-50 0 -50 -50 z" fill="url(#jar)" opacity=".95"/>'
+    random.seed(4)
+    for row in range(6):
+        for k in range(5 - (row % 2)):
+            x = jx + 70 + k * 62 + (31 if row % 2 else 0)
+            y = jy + 420 - row * 44
+            b += f'<ellipse cx="{x}" cy="{y}" rx="30" ry="14" fill="url(#coin)" stroke="#c98a12" stroke-width="3"/>'
+    b += f'<text x="{jx+190}" y="{jy+120}" font-family="Arial" font-weight="700" font-size="110" text-anchor="middle" fill="#16695d" opacity=".85">₹</text></g>'
+    # coins flowing (periodic payouts)
+    for i, (x, y) in enumerate(((800, 360), (880, 330), (960, 315), (1040, 320))):
+        b += f'<g><circle cx="{x}" cy="{y+6}" r="30" fill="#000" opacity=".18"/><circle cx="{x}" cy="{y}" r="30" fill="url(#coin)" stroke="#c98a12" stroke-width="4"/><text x="{x}" y="{y+12}" font-family="Arial" font-weight="700" font-size="32" text-anchor="middle" fill="#8a5a00">₹</text></g>'
+    b += '<path d="M770 420 C880 300 1000 280 1110 330" stroke="#ffe08a" stroke-width="6" fill="none" stroke-dasharray="14 14" opacity=".8"/>'
+    # calendar with ticked months
+    kx, ky = 1100, 360
+    b += f'<g filter="url(#sh)"><rect x="{kx}" y="{ky}" width="340" height="300" rx="26" fill="url(#cal)"/>'
+    b += f'<path d="M{kx} {ky+26} a26 26 0 0 1 26 -26 h288 a26 26 0 0 1 26 26 v44 h-340 z" fill="#e2611b"/>'
+    b += f'<rect x="{kx+70}" y="{ky-24}" width="18" height="50" rx="9" fill="#2b3a55"/><rect x="{kx+252}" y="{ky-24}" width="18" height="50" rx="9" fill="#2b3a55"/>'
+    for r in range(3):
+        for c in range(4):
+            x, y = kx + 30 + c * 74, ky + 100 + r * 62
+            b += f'<rect x="{x}" y="{y}" width="60" height="46" rx="10" fill="#d8ebe6"/>'
+            if (r * 4 + c) % 3 == 0:
+                b += f'<path d="M{x+16} {y+24} l10 10 l20 -20" stroke="#16a34a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += '</g>'
+    # ring: 90% open, 10% kept
+    rx, ry, rr = 1270, 190, 90
+    import math as _m
+    a = 2 * _m.pi * 0.9
+    ex, ey = rx + rr * _m.sin(a), ry - rr * _m.cos(a)
+    b += f'<g filter="url(#sh)"><circle cx="{rx}" cy="{ry}" r="{rr}" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="34"/>'
+    b += f'<path d="M{rx} {ry-rr} A{rr} {rr} 0 1 1 {ex:.1f} {ey:.1f}" fill="none" stroke="#ffd76a" stroke-width="34"/>'
+    b += f'<path d="M{ex:.1f} {ey:.1f} A{rr} {rr} 0 0 1 {rx} {ry-rr}" fill="none" stroke="#ff8a5b" stroke-width="34"/></g>'
+    svg("2026-12-19-epfo-withdrawal-rules-swp", d, b)
+
+
+import sys
+
+ALL = {f.__name__: f for f in (upi, cinema, school, whatsapp, transcribe, idcard, pfsavings)}
+names = sys.argv[1:] or list(ALL)
+for n in names:
+    ALL[n]()
+print("drew", ", ".join(names), "into", OUT)
