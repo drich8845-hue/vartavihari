@@ -32,6 +32,8 @@ sources:
 - **ವಿಷ್ಣುವಿನ** ಶಂಖ ಮತ್ತು ಚಕ್ರ
 - **ಶಿವನ** ತ್ರಿಶೂಲ ಮತ್ತು ಡಮರು
 
+<figure class="inline-fig"><img src="/images/2026-12-20-datta-jayanti-ganagapura-7.jpg" alt="ಮಹಾರಾಷ್ಟ್ರದ ಕಾರಂಜಾದ ದತ್ತ ಮಂದಿರದ ಮುಖ್ಯ ದ್ವಾರ" loading="lazy" decoding="async"><figcaption>ಮಹಾರಾಷ್ಟ್ರದ ವಾಶಿಮ್ ಜಿಲ್ಲೆಯ ಕಾರಂಜಾದಲ್ಲಿರುವ ದತ್ತ ಮಂದಿರದ ಮುಖ್ಯ ದ್ವಾರ; ಮೇಲೆ 'ದಿಗಂಬರ ದಿಗಂಬರ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರಾ' ನಾಮಸ್ಮರಣೆ. <a href="https://commons.wikimedia.org/wiki/File:Datt_Mandir.JPG" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Satish-ansingkar / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಹಸು ಮತ್ತು ನಾಲ್ಕು ನಾಯಿಗಳ ಅರ್ಥ
 
 ದತ್ತಾತ್ರೇಯರ ಹಿಂದೆ ಒಂದು ಹಸು ಮತ್ತು ಸುತ್ತಲೂ ನಾಲ್ಕು ನಾಯಿಗಳು ಇರುವುದು ವಿಶೇಷ. ಸಂಪ್ರದಾಯದ ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ಹಸು ಭೂಮಿತಾಯಿಯ ಸಂಕೇತ; ನಾಲ್ಕು ನಾಯಿಗಳು ನಾಲ್ಕು ವೇದಗಳ ಸಂಕೇತ. ಆತ್ಮಜ್ಞಾನಿಯೊಬ್ಬನ ಹಿಂದೆ ಜ್ಞಾನ ತಾನಾಗಿಯೇ ಹಿಂಬಾಲಿಸುತ್ತದೆ ಎಂಬ ಅರ್ಥವನ್ನು ಇದಕ್ಕೆ ನೀಡಲಾಗುತ್ತದೆ.
@@ -44,17 +46,23 @@ sources:
 
 ದತ್ತ ಸಂಪ್ರದಾಯದಲ್ಲಿ ಕರ್ನಾಟಕಕ್ಕೆ ವಿಶೇಷ ಸ್ಥಾನವಿದೆ. ಕಲಬುರಗಿ ಜಿಲ್ಲೆಯ ಅಫಜಲಪುರ ತಾಲ್ಲೂಕಿನ **ದೇವಲ ಗಾಣಗಾಪುರ** ಪ್ರಮುಖ ದತ್ತ ಕ್ಷೇತ್ರ. ಕಲಬುರಗಿ ನಗರದಿಂದ ಸುಮಾರು 50 ಕಿ.ಮೀ ದೂರದಲ್ಲಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-20-datta-jayanti-ganagapura-2.jpg" alt="ಗಾಣಗಾಪುರದ ಶ್ರೀ ದತ್ತ ಮಹಾದ್ವಾರ ಕಮಾನು" loading="lazy" decoding="async"><figcaption>ಗಾಣಗಾಪುರಕ್ಕೆ ಸ್ವಾಗತಿಸುವ ಶ್ರೀ ದತ್ತ ಮಹಾದ್ವಾರ. <a href="https://commons.wikimedia.org/wiki/File:Shri_Dutta_Nirguna_Mutt,_Ganagapura,_Kalaburagi,_Karnataka_(2024)_01.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Gpkp / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 - ಭೀಮಾ ಮತ್ತು ಅಮರ್ಜಾ ನದಿಗಳು ಸೇರುವ **ಸಂಗಮ** ಇಲ್ಲಿನ ಪವಿತ್ರ ಸ್ಥಳ; ಅಲ್ಲಿ ಸಂಗಮೇಶ್ವರ ದೇವಾಲಯವಿದೆ.
 - ದತ್ತಾತ್ರೇಯರ ಅವತಾರವೆಂದು ಭಕ್ತರು ನಂಬುವ **ಶ್ರೀ ನರಸಿಂಹ ಸರಸ್ವತಿ** ಸ್ವಾಮಿಗಳು ಇಲ್ಲಿ ಸುಮಾರು 23 ವರ್ಷ ನೆಲೆಸಿದ್ದರು ಎಂದು ಜಿಲ್ಲಾಡಳಿತದ ಮಾಹಿತಿ ಹೇಳುತ್ತದೆ. ಸಂಗಮದ ಔದುಂಬರ (ಅತ್ತಿ) ಮರದಡಿ ಅವರು ತಪಸ್ಸು ಮಾಡಿದರು ಎಂಬ ಪ್ರತೀತಿ ಇದೆ.
 - ನಿರ್ಗುಣ ಮಠದಲ್ಲಿರುವ **ನಿರ್ಗುಣ ಪಾದುಕೆಗಳು** ಭಕ್ತರ ಆರಾಧನೆಯ ಕೇಂದ್ರ.
 - ಭಕ್ತರು ಇಲ್ಲಿ **ಗುರುಚರಿತ್ರೆ** ಪಾರಾಯಣ ಮಾಡುತ್ತಾರೆ. ಪ್ರತಿ ಗುರುವಾರ ರಾತ್ರಿ ಪಲ್ಲಕ್ಕಿ ಸೇವೆ ನಡೆಯುತ್ತದೆ.
 - ಕನಿಷ್ಠ ಐದು ಮನೆಗಳಿಂದ ಭಿಕ್ಷೆ ಸ್ವೀಕರಿಸುವ 'ಮಧುಕರಿ' ಪದ್ಧತಿಯನ್ನು ಅನೇಕ ಯಾತ್ರಿಕರು ಪಾಲಿಸುತ್ತಾರೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-20-datta-jayanti-ganagapura-4.jpg" alt="ಗಾಣಗಾಪುರದಲ್ಲಿ ಭೀಮಾ-ಅಮರ್ಜಾ ನದಿಗಳ ಸಂಗಮ" loading="lazy" decoding="async"><figcaption>ಗಾಣಗಾಪುರದ ಭೀಮಾ-ಅಮರ್ಜಾ ಸಂಗಮ ಕ್ಷೇತ್ರ; ಇಲ್ಲಿ ಭಕ್ತರು ಪವಿತ್ರ ಸ್ನಾನ ಮಾಡುತ್ತಾರೆ. <a href="https://commons.wikimedia.org/wiki/File:Sangam_Kshetra,_Ganagapura_(2024)_01.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Gpkp / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ಜಿಲ್ಲಾಡಳಿತದ ಮಾಹಿತಿಯಂತೆ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ನರಸಿಂಹ ಸರಸ್ವತಿಗಳ ಪುಣ್ಯತಿಥಿ ಇಲ್ಲಿನ ಎರಡು ಪ್ರಮುಖ ಉತ್ಸವಗಳು.
 
 ## ಆಚರಣೆ ಹೇಗೆ?
 
 ಸಂಪ್ರದಾಯದ ಪ್ರಕಾರ ದತ್ತ ಜಯಂತಿಗೆ ಏಳು ದಿನ ಮುಂಚೆ ಗುರುಚರಿತ್ರೆ ಪಾರಾಯಣ ಆರಂಭಿಸುವ ಪದ್ಧತಿ ಇದೆ. ಹಬ್ಬದ ದಿನ ದತ್ತ ಮಂದಿರಗಳಲ್ಲಿ ವಿಶೇಷ ಪೂಜೆ ಮತ್ತು ಭಜನೆಗಳು ನಡೆಯುತ್ತವೆ. ಆಚರಣೆಯ ವಿಧಾನ ಮನೆತನ ಮತ್ತು ಪ್ರದೇಶಕ್ಕೆ ತಕ್ಕಂತೆ ಬದಲಾಗುತ್ತದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-20-datta-jayanti-ganagapura-6.jpg" alt="ಶ್ರೀ ನರಸಿಂಹ ಸರಸ್ವತಿಗಳ ಜನ್ಮಸ್ಥಳದ ಗುಡಿ" loading="lazy" decoding="async"><figcaption>ಶ್ರೀ ನರಸಿಂಹ ಸರಸ್ವತಿಗಳು ಜನಿಸಿದ ಸ್ಥಳವೆಂದು ಪೂಜಿಸಲಾಗುವ ಗುಡಿ. <a href="https://commons.wikimedia.org/wiki/File:Birthplace_of_Nrusinh_Saraswati.JPG" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Satish-ansingkar / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ಗಾಣಗಾಪುರಕ್ಕೆ ಹೋಗುವವರು ಹಬ್ಬದ ದಿನಗಳ ಜನಸಂದಣಿ ಮತ್ತು ವ್ಯವಸ್ಥೆಗಳ ಬಗ್ಗೆ ಮುಂಚಿತವಾಗಿ ದೇವಸ್ಥಾನದ ಆಡಳಿತದಿಂದ ಮಾಹಿತಿ ಪಡೆಯುವುದು ಒಳಿತು.
 
