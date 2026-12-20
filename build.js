@@ -7,6 +7,13 @@ const site = require("./site.config.js");
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, "dist");
+// The site's design is inlined into every page, so a page can never show without its layout
+// (an external stylesheet can fail on slow mobile networks or be held by the host's security filter).
+const CSS = fs
+  .readFileSync(path.join(ROOT, "assets", "style.css"), "utf8")
+  .replace(/\/\*[\s\S]*?\*\//g, "")
+  .replace(/\s*\n\s*/g, "\n")
+  .trim();
 const catBySlug = Object.fromEntries(site.categories.map((c) => [c.slug, c]));
 
 // ---------- helpers ----------
@@ -72,7 +79,7 @@ const ICON = {
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'
 };
 const icon = (name, cls = "i") =>
-  `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[name]}</svg>`;
+  `<svg class="${cls}" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[name]}</svg>`;
 
 // ---------- load content ----------
 function loadPosts() {
@@ -256,7 +263,7 @@ function layout({ title, description, url, image, body, type = "website", jsonld
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<style>${CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
 <body class="${bodyClass}">
