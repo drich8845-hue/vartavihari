@@ -18,6 +18,8 @@ sources:
 ---
 "ಮನುಷ್ಯನಿಗೆ ರಕ್ತ ಪರೀಕ್ಷೆ ಹೇಗೋ, ಹೊಲಕ್ಕೆ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಹಾಗೆ" — ಕೃಷಿ ತಜ್ಞರು ಆಗಾಗ ಹೇಳುವ ಮಾತು ಇದು. ವೈದ್ಯರು ಪರೀಕ್ಷೆ ಮಾಡದೆ ಔಷಧಿ ಕೊಡುವುದಿಲ್ಲ; ಹಾಗೆಯೇ ಮಣ್ಣಿನಲ್ಲಿ ಏನು ಕಡಿಮೆ, ಏನು ಹೆಚ್ಚು ಎಂದು ತಿಳಿಯದೆ ಗೊಬ್ಬರ ಹಾಕಿದರೆ ಹಣವೂ ವ್ಯರ್ಥ, ಮಣ್ಣಿಗೂ ಹಾನಿ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-soil-testing-soil-health-card-2.jpg" alt="ಕರ್ನಾಟಕದ ಗ್ರಾಮೀಣ ಭಾಗದ ಸೂರ್ಯಕಾಂತಿ ಹೊಲ" loading="lazy" decoding="async"><figcaption>ಕರ್ನಾಟಕದ ಗ್ರಾಮೀಣ ಭಾಗದ ಸೂರ್ಯಕಾಂತಿ ಹೊಲ — ಸರಿಯಾದ ಗೊಬ್ಬರ ನಿರ್ಧಾರಕ್ಕೆ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಮುಖ್ಯ. <a href="https://commons.wikimedia.org/wiki/File:Farming_crops_rural_Karnataka_horticulture_in_India_2015.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ashwin Kumar from Bangalore, India / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
+
 ## ಮಣ್ಣು ಪರೀಕ್ಷೆಯಿಂದ ರೈತರಿಗೆ ಏನು ಲಾಭ?
 
 - **ಗೊಬ್ಬರದ ಖರ್ಚು ಉಳಿತಾಯ:** ಮಣ್ಣಿಗೆ ಬೇಕಾದಷ್ಟೇ ಗೊಬ್ಬರ ಹಾಕುವುದರಿಂದ ಅನಗತ್ಯ ಖರ್ಚು ತಪ್ಪುತ್ತದೆ.
@@ -39,6 +41,8 @@ sources:
 
 ಈ ವರದಿಯ ಆಧಾರದಲ್ಲಿ, ನಿಮ್ಮ ಬೆಳೆಗೆ ಯಾವ ಗೊಬ್ಬರ ಎಷ್ಟು ಹಾಕಬೇಕು ಎಂಬ ಶಿಫಾರಸನ್ನೂ ಕಾರ್ಡ್‌ನಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-soil-testing-soil-health-card-3.jpg" alt="ಹೊಲದಿಂದ ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹಿಸುತ್ತಿರುವುದು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಹೊಲದಿಂದ ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹಿಸುತ್ತಿರುವುದು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_209_Taking_a_Sample_of_Soil_From_a_Rice_Field.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Publishing, CSIRO / Wikimedia Commons (CC BY 3.0)</a></figcaption></figure>
+
 ## ಕಾರ್ಡ್ ಪಡೆಯುವುದು ಹೇಗೆ?
 
 1. **ಅರ್ಜಿ:** ನಿಮ್ಮ ತಾಲ್ಲೂಕಿನ **ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ** ಅಥವಾ **ಜಿಲ್ಲಾ ಕೃಷಿ ಇಲಾಖೆ ಕಚೇರಿ**ಯನ್ನು ಸಂಪರ್ಕಿಸಿ.
@@ -57,6 +61,8 @@ sources:
 - **ಆಳ:** "V" ಆಕಾರದ ಗುಂಡಿ ತೋಡಿ, ಸುಮಾರು 15 ಸೆಂ.ಮೀ (ಅರ್ಧ ಅಡಿ) ಆಳದವರೆಗಿನ ಮಣ್ಣಿನ ಪದರ ತೆಗೆಯಿರಿ.
 - **ಮಿಶ್ರಣ:** ಎಲ್ಲ ಮಣ್ಣನ್ನು ಸ್ವಚ್ಛ ಬಟ್ಟೆಯ ಮೇಲೆ ಚೆನ್ನಾಗಿ ಬೆರೆಸಿ, ನೆರಳಿನಲ್ಲಿ ಒಣಗಿಸಿ, ಸುಮಾರು ಅರ್ಧ ಕೆ.ಜಿ ಮಾದರಿ ತೆಗೆದುಕೊಳ್ಳಿ.
 - **ಚೀಟಿ:** ನಿಮ್ಮ ಹೆಸರು, ಸರ್ವೆ ನಂಬರ್, ಹಿಂದಿನ ಮತ್ತು ಮುಂದಿನ ಬೆಳೆ — ಎಲ್ಲವನ್ನೂ ಬರೆದು ಚೀಲಕ್ಕೆ ಕಟ್ಟಿ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-soil-testing-soil-health-card-4.jpg" alt="ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಪರೀಕ್ಷೆಗೆ ಸಿದ್ಧವಾದ ವಿವಿಧ ಮಣ್ಣಿನ ಮಾದರಿಗಳು" loading="lazy" decoding="async"><figcaption>ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಪರೀಕ್ಷೆಗೆ ಸಿದ್ಧವಾದ ವಿವಿಧ ಮಣ್ಣಿನ ಮಾದರಿಗಳು. <a href="https://commons.wikimedia.org/wiki/File:Soil_Samples_(10699533006).jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Oregon Department of Transportation / Wikimedia Commons (CC BY 2.0)</a></figcaption></figure>
 
 ## ವರದಿ ಬಂದ ಮೇಲೆ
 

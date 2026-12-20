@@ -13,6 +13,8 @@ tags:
 ---
 ಕಳೆದ ಎರಡು ವರ್ಷಗಳಲ್ಲಿ ನಾವು ChatGPT, Claude, Gemini ಮುಂತಾದ **AI ಚಾಟ್‌ಬಾಟ್‌**ಗಳ ಜೊತೆ ಮಾತನಾಡುವುದನ್ನು ಕಲಿತೆವು. ಈಗ ತಂತ್ರಜ್ಞಾನ ಕಂಪನಿಗಳು ಮಾತನಾಡುತ್ತಿರುವುದು ಮುಂದಿನ ಹಂತದ ಬಗ್ಗೆ — **AI ಏಜೆಂಟ್‌ಗಳು**.
 
+<figure class="inline-fig"><img src="/images/2026-12-17-what-are-ai-agents-2.jpg" alt="ಮೈಸೂರು ರೈಲು ನಿಲ್ದಾಣ" loading="lazy" decoding="async"><figcaption>ಮೈಸೂರು ರೈಲು ನಿಲ್ದಾಣ — "ರೈಲು ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡು" ಎಂಬಂತಹ ಕೆಲಸಗಳನ್ನು AI ಏಜೆಂಟ್ ಮಾಡಬಲ್ಲದು. <a href="https://commons.wikimedia.org/wiki/File:Mysore_railway_station_15_booking_office.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Rameshng / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+
 ## ಚಾಟ್‌ಬಾಟ್ ಮತ್ತು ಏಜೆಂಟ್: ವ್ಯತ್ಯಾಸ
 
 ಚಾಟ್‌ಬಾಟ್ ಒಂದು ಜ್ಞಾನಿ ಗೆಳೆಯನಂತೆ: ನೀವು ಕೇಳುತ್ತೀರಿ, ಅದು ಉತ್ತರಿಸುತ್ತದೆ. ಕೆಲಸ ಮಾಡುವವರು ನೀವೇ.
@@ -25,6 +27,8 @@ AI ಏಜೆಂಟ್ ಒಬ್ಬ ಸಹಾಯಕನಂತೆ: ನೀವು **�
 2. **ಸಾಧನಗಳ ಬಳಕೆ:** ಬ್ರೌಸರ್, ಕ್ಯಾಲೆಂಡರ್, ಇಮೇಲ್, ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ ಮುಂತಾದ "ಟೂಲ್"ಗಳನ್ನು ಬಳಸುತ್ತದೆ.
 3. **ಪರಿಶೀಲನೆ:** ಪ್ರತಿ ಹಂತದ ಫಲಿತಾಂಶ ನೋಡಿ, ತಪ್ಪಾದರೆ ಬೇರೆ ದಾರಿ ಹಿಡಿಯುತ್ತದೆ.
 4. **ವರದಿ:** ಕೊನೆಯಲ್ಲಿ ಏನು ಮಾಡಿತು ಎಂಬುದನ್ನು ನಿಮಗೆ ತಿಳಿಸುತ್ತದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-17-what-are-ai-agents-3.jpg" alt="ಸಾಫ್ಟ್‌ವೇರ್ ಕೋಡ್ ಬರೆಯುವ ಕೆಲಸ" loading="lazy" decoding="async"><figcaption>ಸಾಫ್ಟ್‌ವೇರ್ ಕೋಡ್ ಬರೆಯುವ ಕೆಲಸ — AI ಏಜೆಂಟ್‌ಗಳ ಪ್ರಮುಖ ಬಳಕೆಯ ಕ್ಷೇತ್ರ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Matthew (WMF) / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## ಎಲ್ಲಿ ಉಪಯೋಗ?
 
@@ -43,6 +47,8 @@ AI ಏಜೆಂಟ್ ಒಬ್ಬ ಸಹಾಯಕನಂತೆ: ನೀವು **�
 - **ಪಾಸ್‌ವರ್ಡ್, ಬ್ಯಾಂಕ್ ವಿವರ** ನೇರವಾಗಿ ಏಜೆಂಟ್‌ಗೆ ಕೊಡಬೇಡಿ.
 - ವೆಬ್‌ಪುಟಗಳಲ್ಲಿ ಅಡಗಿಸಿಟ್ಟ ಸೂಚನೆಗಳ ಮೂಲಕ ಏಜೆಂಟ್ ದಾರಿ ತಪ್ಪಿಸುವ "ಪ್ರಾಂಪ್ಟ್ ಇಂಜೆಕ್ಷನ್" ಎಂಬ ಅಪಾಯವೂ ಇದೆ.
 - ಫಲಿತಾಂಶವನ್ನು ಯಾವಾಗಲೂ ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಿ.
+
+<figure class="inline-fig"><img src="/images/2026-12-17-what-are-ai-agents-4.jpg" alt="2026ರಲ್ಲಿ ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ AI ಇಂಪ್ಯಾಕ್ಟ್ ಶೃಂಗಸಭೆಯ ಪೂರ್ಣಾಧಿವೇಶನ" loading="lazy" decoding="async"><figcaption>2026ರಲ್ಲಿ ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ AI ಇಂಪ್ಯಾಕ್ಟ್ ಶೃಂಗಸಭೆಯ ಪೂರ್ಣಾಧಿವೇಶನ. <a href="https://commons.wikimedia.org/wiki/File:2026_AI_Impact_Summit_plenary_session.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Prime Minister's Office / Wikimedia Commons (GODL-India)</a></figcaption></figure>
 
 ## ಕೊನೆಯ ಮಾತು
 

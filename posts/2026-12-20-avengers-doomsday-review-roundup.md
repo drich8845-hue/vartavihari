@@ -23,6 +23,8 @@ sources:
 
 ಮಾರ್ವೆಲ್ ಸ್ಟುಡಿಯೋಸ್‌ನ ಬಹುನಿರೀಕ್ಷಿತ ಚಿತ್ರ 'ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ' ಈ ವಾರ ತೆರೆಗೆ ಬಂದಿದೆ. ಭಾರತದಲ್ಲಿ ಡಿಸೆಂಬರ್ 17ರಂದು, ಅಮೆರಿಕದಲ್ಲಿ ಡಿಸೆಂಬರ್ 18ರಂದು ಬಿಡುಗಡೆಯಾಗಿದೆ. ನಾವು ಈ ಚಿತ್ರವನ್ನು ನೋಡಿಲ್ಲ; ಇಲ್ಲಿರುವುದು ದೇಶ-ವಿದೇಶದ ಪ್ರಮುಖ ವಿಮರ್ಶಕರು ಹೇಳಿರುವ ಅಭಿಪ್ರಾಯಗಳ ಸಾರಾಂಶ ಮಾತ್ರ. ಕಥೆಯ ತಿರುವುಗಳನ್ನು (ಸ್ಪಾಯ್ಲರ್) ಇಲ್ಲಿ ಬಿಟ್ಟಿದ್ದೇವೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-20-avengers-doomsday-review-roundup-2.jpg" alt="ಡಾಕ್ಟರ್ ಡೂಮ್ ಪಾತ್ರಧಾರಿ ರಾಬರ್ಟ್ ಡೌನಿ ಜೂನಿಯರ್ (2019ರ ಡಿ23 ಎಕ್ಸ್‌ಪೋ" loading="lazy" decoding="async"><figcaption>ಡಾಕ್ಟರ್ ಡೂಮ್ ಪಾತ್ರಧಾರಿ ರಾಬರ್ಟ್ ಡೌನಿ ಜೂನಿಯರ್ (2019ರ ಡಿ23 ಎಕ್ಸ್‌ಪೋ — ಸಂಗ್ರಹ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Robert_Downey_Jr._-_2019_Disney_Legends_Awards_Ceremony_-_D23_EXPO_2019.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: nagi usano / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
+
 ## ಚಿತ್ರದ ಬಗ್ಗೆ
 
 - **ನಿರ್ದೇಶನ:** ಆಂಥನಿ ರುಸ್ಸೊ ಮತ್ತು ಜೋ ರುಸ್ಸೊ ('ಅವೆಂಜರ್ಸ್: ಎಂಡ್‌ಗೇಮ್' ನಿರ್ದೇಶಕರು)
@@ -37,6 +39,8 @@ sources:
 - **Metacritic:** 57 ವಿಮರ್ಶೆಗಳ ಆಧಾರದಲ್ಲಿ 100ಕ್ಕೆ 38 ಅಂಕ. ಪ್ರೇಕ್ಷಕರ ಅಂಕ 10ಕ್ಕೆ 6.5.
 
 ಅಂದರೆ, ವಿಮರ್ಶಕರಿಗಿಂತ ಸಾಮಾನ್ಯ ಪ್ರೇಕ್ಷಕರು ಚಿತ್ರವನ್ನು ಹೆಚ್ಚು ಇಷ್ಟಪಟ್ಟಂತೆ ಕಾಣುತ್ತದೆ. ಈ ಅಂಕಗಳು ದಿನದಿಂದ ದಿನಕ್ಕೆ ಬದಲಾಗಬಹುದು.
+
+<figure class="inline-fig"><img src="/images/2026-12-20-avengers-doomsday-review-roundup-3.jpg" alt="ಚಿತ್ರದ ನಿರ್ದೇಶಕರಾದ ಜೋ ರುಸ್ಸೊ ಮತ್ತು ಆಂಥನಿ ರುಸ್ಸೊ (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಚಿತ್ರದ ನಿರ್ದೇಶಕರಾದ ಜೋ ರುಸ್ಸೊ ಮತ್ತು ಆಂಥನಿ ರುಸ್ಸೊ (ಸಂಗ್ರಹ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Anthony_and_Joe_Russo_by_Gage_Skidmore.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## ವಿಮರ್ಶಕರು ಮೆಚ್ಚಿದ್ದು
 
@@ -62,6 +66,8 @@ sources:
 - ಡಬ್ ಆವೃತ್ತಿಗಳಿಗಿಂತ ಇಂಗ್ಲಿಷ್ ಮೂಲ ಆವೃತ್ತಿಯೇ ಹೆಚ್ಚು ಗಳಿಸಿದೆ.
 
 ಇವು ಅಂದಾಜು ಅಂಕಿಗಳಾಗಿದ್ದು, ನಿರ್ಮಾಣ ಸಂಸ್ಥೆ ಅಧಿಕೃತವಾಗಿ ಪ್ರಕಟಿಸಿದ ಸಂಖ್ಯೆಗಳಲ್ಲ.
+
+<figure class="inline-fig"><img src="/images/2026-12-20-avengers-doomsday-review-roundup-4.jpg" alt="ಚಿತ್ರದ ಪಾತ್ರವರ್ಗದಲ್ಲಿರುವ ಕ್ರಿಸ್ ಹೆಮ್ಸ್‌ವರ್ತ್ (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಚಿತ್ರದ ಪಾತ್ರವರ್ಗದಲ್ಲಿರುವ ಕ್ರಿಸ್ ಹೆಮ್ಸ್‌ವರ್ತ್ (ಸಂಗ್ರಹ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_SDCC_2014.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
 
 ## ನೋಡಬೇಕೇ?
 

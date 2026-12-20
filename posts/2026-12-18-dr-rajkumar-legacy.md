@@ -16,6 +16,8 @@ sources:
 ---
 ಕನ್ನಡಿಗರ ಮನದಲ್ಲಿ "ಅಣ್ಣಾವ್ರು" ಎಂದೇ ನೆಲೆಸಿರುವ **ಡಾ. ರಾಜ್‌ಕುಮಾರ್** ಕೇವಲ ನಟರಲ್ಲ — ಕನ್ನಡ ಭಾಷೆ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಸ್ವಾಭಿಮಾನದ ಪ್ರತೀಕ. ಅವರು ನಮ್ಮನ್ನಗಲಿ ಎರಡು ದಶಕಗಳು ಕಳೆದರೂ, ಅವರ ಚಿತ್ರಗಳು ಮತ್ತು ಹಾಡುಗಳು ಇಂದಿಗೂ ಮನೆಮನೆಯಲ್ಲಿ ಜೀವಂತ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-dr-rajkumar-legacy-2.jpg" alt="ಬೆಂಗಳೂರಿನ ಕಂಠೀರವ ಸ್ಟುಡಿಯೋ ಆವರಣದಲ್ಲಿರುವ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಪುಣ್ಯಭೂಮಿ (ಸಮಾಧಿ ಸ್ಥಳ)" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನ ಕಂಠೀರವ ಸ್ಟುಡಿಯೋ ಆವರಣದಲ್ಲಿರುವ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಪುಣ್ಯಭೂಮಿ (ಸಮಾಧಿ ಸ್ಥಳ) <a href="https://commons.wikimedia.org/wiki/File:ANNAvra_puNyaBUmi.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Mallikarjunasj / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಮುತ್ತುರಾಜನಿಂದ ರಾಜ್‌ಕುಮಾರ್‌ವರೆಗೆ
 
 ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಮೂಲ ಹೆಸರು **ಸಿಂಗಾನಲ್ಲೂರು ಪುಟ್ಟಸ್ವಾಮಯ್ಯ ಮುತ್ತುರಾಜ್**. ಅವರು **1929ರ ಏಪ್ರಿಲ್ 24**ರಂದು ಜನಿಸಿದರು. ರಂಗಭೂಮಿ ಕಲಾವಿದರಾಗಿದ್ದ ತಂದೆ ಪುಟ್ಟಸ್ವಾಮಯ್ಯ ಅವರ ಜೊತೆ ನಾಟಕ ಕಂಪನಿಗಳಲ್ಲಿ ಬೆಳೆದ ಅವರಿಗೆ ಅಭಿನಯ ರಕ್ತದಲ್ಲೇ ಬಂದಿತ್ತು.
@@ -31,6 +33,8 @@ sources:
 - *ಸಿಂಹಸ್ವಪ್ನ* — ಸಾಹಸ ಚಿತ್ರ
 - *ಶಿವಗಂಗೆ ಮಹಾತ್ಮೆ* — ಪೌರಾಣಿಕ ಚಿತ್ರ
 
+<figure class="inline-fig"><img src="/images/2026-12-18-dr-rajkumar-legacy-3.jpg" alt="ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಪುಣ್ಯಭೂಮಿಯ ಸ್ಮಾರಕ ಆವರಣ" loading="lazy" decoding="async"><figcaption>ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಪುಣ್ಯಭೂಮಿಯ ಸ್ಮಾರಕ ಆವರಣ — ಇಕ್ಕೆಲಗಳಲ್ಲಿ ಅವರ ಚಿತ್ರಗಳ ಫಲಕಗಳು. <a href="https://commons.wikimedia.org/wiki/File:Raajkumaar_puNyaBUmi_1.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Mallikarjunasj / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಗಾಯಕನಾಗಿಯೂ ಅಪ್ರತಿಮ
 
 ನಟನೆಯಷ್ಟೇ ಅವರ ಧ್ವನಿಯೂ ಜನಪ್ರಿಯ. ಸಿನಿಮಾ ಹಾಡುಗಳ ಜೊತೆಗೆ ಅವರು ಹಾಡಿದ ಭಕ್ತಿಗೀತೆಗಳು ಇಂದಿಗೂ ದೇವಾಲಯಗಳಲ್ಲಿ, ಹಬ್ಬಗಳಲ್ಲಿ ಮೊಳಗುತ್ತವೆ.
@@ -39,6 +43,8 @@ sources:
 
 - **ಪದ್ಮಭೂಷಣ** (1983)
 - **ದಾದಾಸಾಹೇಬ್ ಫಾಲ್ಕೆ ಪ್ರಶಸ್ತಿ** (1995) — ಭಾರತೀಯ ಚಿತ್ರರಂಗದ ಅತ್ಯುನ್ನತ ಗೌರವ
+
+<figure class="inline-fig"><img src="/images/2026-12-18-dr-rajkumar-legacy-4.jpg" alt="ಬೆಂಗಳೂರಿನ ರಾಜಾಜಿನಗರದ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ರಸ್ತೆ" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನ ರಾಜಾಜಿನಗರದ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ರಸ್ತೆ. <a href="https://commons.wikimedia.org/wiki/File:Dr._Rajkumar_Road,_Rajajinagar,_Bangalore_(2025)_01.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Gpkp / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ಕನ್ನಡಕ್ಕಾಗಿ ನಿಂತ ನಟ
 

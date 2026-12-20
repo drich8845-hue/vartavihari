@@ -20,6 +20,8 @@ sources:
 
 ಸಹಿ ಸಮಾರಂಭದ ಬಳಿಕ ಪ್ರಧಾನಿ ಮೋದಿ ಇದನ್ನು ಭಾರತ–EU ಸಂಬಂಧದಲ್ಲಿ "ಐತಿಹಾಸಿಕ ತಿರುವು" ಎಂದು ಬಣ್ಣಿಸಿದರು ಎಂದು *ದಿ ಹಿಂದೂ* ವರದಿ ಮಾಡಿದೆ. EU ಮಂಡಳಿಯು ಡಿಸೆಂಬರ್ 9ರಂದೇ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಲು ಹಸಿರು ನಿಶಾನೆ ತೋರಿಸಿತ್ತು.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-india-eu-fta-signed-2.jpg" alt="ನವಿ ಮುಂಬೈನ ಜವಾಹರಲಾಲ್ ನೆಹರೂ ಬಂದರಿನಲ್ಲಿ (JNPT) ಕಂಟೇನರ್ ನಿರ್ವಹಣೆ" loading="lazy" decoding="async"><figcaption>ನವಿ ಮುಂಬೈನ ಜವಾಹರಲಾಲ್ ನೆಹರೂ ಬಂದರಿನಲ್ಲಿ (JNPT) ಕಂಟೇನರ್ ನಿರ್ವಹಣೆ. <a href="https://commons.wikimedia.org/wiki/File:JNPT_Port_container_handling.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ccmarathe / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಒಪ್ಪಂದದಲ್ಲಿ ಏನಿದೆ?
 
 - **ಸುಂಕ ಕಡಿತ:** ಭಾರತದಿಂದ ಯುರೋಪ್‌ಗೆ ಹೋಗುವ ಬಹುಪಾಲು ರಫ್ತುಗಳಿಗೆ ಸುಂಕ ರಹಿತ ಪ್ರವೇಶ ದೊರೆಯಲಿದೆ. ಎಷ್ಟು ಶೇಕಡಾ ಎಂಬ ಬಗ್ಗೆ ಮಾಧ್ಯಮಗಳ ಅಂಕಿಅಂಶಗಳಲ್ಲಿ ವ್ಯತ್ಯಾಸವಿದೆ (ಶೇ 91ರಿಂದ ಶೇ 99ರವರೆಗೆ ವರದಿಯಾಗಿದೆ); ಅಧಿಕೃತ ಪಠ್ಯ ಬಿಡುಗಡೆಯಾದ ನಂತರ ನಿಖರ ಚಿತ್ರಣ ಸಿಗಲಿದೆ.
@@ -30,4 +32,8 @@ sources:
 
 ಕರ್ನಾಟಕದಿಂದ ಯುರೋಪ್‌ಗೆ ಐಟಿ ಸೇವೆಗಳು, ಎಂಜಿನಿಯರಿಂಗ್ ಉತ್ಪನ್ನಗಳು, ಸಿದ್ಧ ಉಡುಪುಗಳು, ಕಾಫಿ ಮತ್ತು ಸಂಬಾರ ಪದಾರ್ಥಗಳು ಗಮನಾರ್ಹ ಪ್ರಮಾಣದಲ್ಲಿ ರಫ್ತಾಗುತ್ತವೆ. ಸುಂಕ ಇಳಿಕೆಯಿಂದ ಈ ವಲಯಗಳ ಸ್ಪರ್ಧಾತ್ಮಕತೆ ಹೆಚ್ಚುವ ನಿರೀಕ್ಷೆ ಇದೆ. ಅದೇ ವೇಳೆ, ಯುರೋಪಿಯನ್ ಉತ್ಪನ್ನಗಳು ಅಗ್ಗವಾದರೆ ಸ್ಥಳೀಯ ಕೈಗಾರಿಕೆಗಳಿಗೆ ಸ್ಪರ್ಧೆಯೂ ಹೆಚ್ಚಲಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-india-eu-fta-signed-3.jpg" alt="ಮಂಗಳೂರು ಬಂದರಿನಲ್ಲಿ ಲಂಗರು ಹಾಕಿರುವ ಹಡಗು (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಮಂಗಳೂರು ಬಂದರಿನಲ್ಲಿ ಲಂಗರು ಹಾಕಿರುವ ಹಡಗು (ಸಂಗ್ರಹ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Mangalore_Port_(4531088758).jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ashwin Kumar from Bangalore, India / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
+
 ಒಪ್ಪಂದದ ಅಧಿಕೃತ ವಿವರಗಳು ಬಿಡುಗಡೆಯಾದಂತೆ *ವಾರ್ತಾ ವಿಹಾರಿ* ಈ ಸುದ್ದಿಯನ್ನು ನವೀಕರಿಸಲಿದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-india-eu-fta-signed-4.jpg" alt="ಸರಕು ತುಂಬಿದ ಕಂಟೇನರ್ ಹಡಗು" loading="lazy" decoding="async"><figcaption>ಸರಕು ತುಂಬಿದ ಕಂಟೇನರ್ ಹಡಗು — ಅಂತರರಾಷ್ಟ್ರೀಯ ವ್ಯಾಪಾರದ ಬಹುಪಾಲು ಸಮುದ್ರ ಮಾರ್ಗದಲ್ಲೇ ನಡೆಯುತ್ತದೆ. <a href="https://commons.wikimedia.org/wiki/File:Container_vessels.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Yeluma Ntali / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>

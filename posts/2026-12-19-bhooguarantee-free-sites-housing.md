@@ -18,6 +18,8 @@ sources:
 ---
 ಸ್ವಂತ ಸೂರು ಇಲ್ಲದ ಬಡ ಕುಟುಂಬಗಳಿಗೆ ನಿವೇಶನ ಮತ್ತು ಮನೆ ಒದಗಿಸುವ **"ಭೂ ಗ್ಯಾರಂಟಿ"** ಉಪಕ್ರಮಕ್ಕೆ ರಾಜ್ಯ ಸಚಿವ ಸಂಪುಟ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ. ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ 2026ರ ನವೆಂಬರ್ 19ರಂದು ನಡೆದ ಸಂಪುಟ ಸಭೆಯಲ್ಲಿ ಈ ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳಲಾಗಿದೆ. ಇದರಲ್ಲಿ ಎರಡು ಭಾಗಗಳಿವೆ — **15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ** ಮತ್ತು **ಒಂದು ಲಕ್ಷ ಹೊಸ ಮನೆಗಳ ನಿರ್ಮಾಣ**.
 
+<figure class="inline-fig"><img src="/images/2026-12-19-bhooguarantee-free-sites-housing-2.jpg" alt="ನಿರ್ಮಾಣ ಹಂತದಲ್ಲಿರುವ ಹೆಂಚಿನ ಮನೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ನಿರ್ಮಾಣ ಹಂತದಲ್ಲಿರುವ ಹೆಂಚಿನ ಮನೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Bungalow_under_construction_at_Anandvan_-_panoramio.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Deepak Patil / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+
 ## 1. ಉಚಿತ ನಿವೇಶನ: ಏನು ಯೋಜನೆ?
 
 - ಅರ್ಹ ನಿವೇಶನರಹಿತ ಕುಟುಂಬಗಳಿಗೆ ಒಟ್ಟು **15 ಲಕ್ಷ ನಿವೇಶನ** ನೀಡುವ ಗುರಿ.
@@ -33,6 +35,8 @@ sources:
 - ವಿಧವೆಯರು, ವಿಧುರರು, ವಿಚ್ಛೇದಿತರು, ಏಕ ಪೋಷಕ ತಾಯಂದಿರು, ಅಂಗವಿಕಲರು ಮತ್ತು ತೃತೀಯಲಿಂಗಿಗಳು ಪ್ರತ್ಯೇಕವಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.
 
 **ಆದ್ಯತೆ ಮತ್ತು ಮೀಸಲಾತಿ:** ಮಾಜಿ ಸೈನಿಕರಿಗೆ ಶೇ 3, ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಶೇ 2, ವಿಧವೆಯರು/ವಿಧುರರು/ವಿಚ್ಛೇದಿತರಿಗೆ ಶೇ 3, ಅಂಗವಿಕಲರಿಗೆ ಶೇ 5 ಮತ್ತು ತೃತೀಯಲಿಂಗಿಗಳಿಗೆ ಶೇ 1 ಮೀಸಲಾತಿ ಪ್ರಸ್ತಾಪಿಸಲಾಗಿದೆ. ಪರಿಶಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಪಂಗಡಗಳ ಮೀಸಲಾತಿ ಪ್ರಮಾಣದ ಬಗ್ಗೆ ಎರಡು ಪ್ರಸ್ತಾವಗಳಿದ್ದು (ಶೇ 19.5 / 7.5 ಮತ್ತು ಶೇ 17.15 / 6.95), ಅಂತಿಮ ತೀರ್ಮಾನ ಇನ್ನಷ್ಟೇ ಆಗಬೇಕಿದೆ. ಹಿಂದುಳಿದ ವರ್ಗಗಳಿಗೂ ಮೀಸಲಾತಿ ಕಲ್ಪಿಸಲು ಕ್ರಮ ಕೈಗೊಳ್ಳುವಂತೆ ಸೂಚಿಸಲಾಗಿದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-19-bhooguarantee-free-sites-housing-3.jpg" alt="ಮನೆ ನಿರ್ಮಾಣಕ್ಕೆ ಹಾಕಿದ ಇಟ್ಟಿಗೆ ಅಡಿಪಾಯ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಮನೆ ನಿರ್ಮಾಣಕ್ಕೆ ಹಾಕಿದ ಇಟ್ಟಿಗೆ ಅಡಿಪಾಯ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:HouseUnderConstruction.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: రవిచంద్ర / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ಅರ್ಜಿ ಹೇಗೆ?
 
@@ -52,6 +56,8 @@ sources:
 - **ಪರಿಶಿಷ್ಟ ಜಾತಿ/ಪಂಗಡ:** ₹2 ಲಕ್ಷದಿಂದ **₹3 ಲಕ್ಷ**ಕ್ಕೆ
 
 ಈ ಹೆಚ್ಚಿನ ನೆರವು ಹೊಸದಾಗಿ ಮಂಜೂರಾಗುವ ಈ ಒಂದು ಲಕ್ಷ ಮನೆಗಳಿಗೆ ಮಾತ್ರ ಅನ್ವಯ ಎಂದು ವರದಿಯಾಗಿದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-19-bhooguarantee-free-sites-housing-4.jpg" alt="ಅಡಿಕೆ ತೋಟದ ನಡುವೆ ಇಟ್ಟಿಗೆ ಗೋಡೆ, ತಗಡಿನ ಚಾವಣಿಯ ಸಣ್ಣ ಮನೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಅಡಿಕೆ ತೋಟದ ನಡುವೆ ಇಟ್ಟಿಗೆ ಗೋಡೆ, ತಗಡಿನ ಚಾವಣಿಯ ಸಣ್ಣ ಮನೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Concrete_Brick_House_Construction_Sasatgre_Oct24_A7CR_03727.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Timothy A. Gonsalves / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ಗಮನಿಸಿ
 

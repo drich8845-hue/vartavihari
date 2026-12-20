@@ -19,6 +19,8 @@ sources:
 ---
 ನೌಕರರ ಭವಿಷ್ಯ ನಿಧಿ ಸಂಘಟನೆಯ (EPFO) ಕೇಂದ್ರೀಯ ಟ್ರಸ್ಟಿಗಳ ಮಂಡಳಿ (CBT) PF ಖಾತೆದಾರರಿಗೆ ಸಂಬಂಧಿಸಿದ ಹಲವು ಮಹತ್ವದ ಪ್ರಸ್ತಾವಗಳಿಗೆ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ. ಕೇಂದ್ರ ಕಾರ್ಮಿಕ ಸಚಿವ ಡಾ. ಮನ್ಸುಖ್ ಮಾಂಡವೀಯ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ 2026ರ ನವೆಂಬರ್ 19ರಂದು ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ ಮಂಡಳಿಯ 240ನೇ ಸಭೆಯಲ್ಲಿ ಈ ನಿರ್ಧಾರಗಳು ಹೊರಬಿದ್ದಿವೆ. ಸಂಬಳ ಪಡೆಯುವ ಕೋಟ್ಯಂತರ ನೌಕರರ ಉಳಿತಾಯದ ಮೇಲೆ ಇವು ಪರಿಣಾಮ ಬೀರಲಿವೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-19-epfo-withdrawal-rules-swp-2.jpg" alt="ಉದ್ಯಾನದ ವಿಶ್ರಾಂತಿ ಬೆಂಚು" loading="lazy" decoding="async"><figcaption>ಉದ್ಯಾನದ ವಿಶ್ರಾಂತಿ ಬೆಂಚು — ನಿವೃತ್ತಿಯ ನಂತರ ನಿಯಮಿತ ಆದಾಯಕ್ಕೆ SWP ನೆರವಾಗಬಹುದು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Senior_Citizens%27_Park_-_Dhobi_Ghat_-_Barrackpore_Cantonment_-_North_24_Parganas_2012-05-27_01225.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Biswarup Ganguly / Wikimedia Commons (CC BY 3.0)</a></figcaption></figure>
+
 ## 1. ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 25ರಿಂದ ಶೇ 10ಕ್ಕೆ
 
 ಇಲ್ಲಿಯವರೆಗೆ PF ಖಾತೆಯ ಕೊಡುಗೆಯ **ಶೇ 25ರಷ್ಟನ್ನು "ಕನಿಷ್ಠ ಬಾಕಿ"ಯಾಗಿ** ಯಾವಾಗಲೂ ಉಳಿಸಿಕೊಳ್ಳಬೇಕಿತ್ತು. ಈಗ ಅದನ್ನು **ಶೇ 10ಕ್ಕೆ** ಇಳಿಸಲು ಮಂಡಳಿ ಒಪ್ಪಿದೆ. ಅಂದರೆ ಅಗತ್ಯ ಬಿದ್ದಾಗ ಖಾತೆದಾರರು ತಮ್ಮ ಉಳಿತಾಯದ ಹೆಚ್ಚಿನ ಭಾಗವನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಾಗಲಿದೆ.
@@ -48,6 +50,8 @@ sources:
 ## ಹೊಸ ನಿಯಮಗಳು ಯಾವಾಗಿನಿಂದ?
 
 ಗಮನಿಸಿ: ಕನಿಷ್ಠ ಬಾಕಿ, ಕಾಯುವ ಅವಧಿ ಮತ್ತು SWP — ಇವುಗಳಿಗೆ **ಮಂಡಳಿ ಒಪ್ಪಿಗೆ ಸಿಕ್ಕಿದೆ, ಆದರೆ ಅಧಿಕೃತ ಅಧಿಸೂಚನೆ (notification) ಹೊರಬಿದ್ದ ನಂತರವೇ ಜಾರಿಗೆ ಬರುತ್ತವೆ** ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ಜಾರಿಯ ದಿನಾಂಕ ಇನ್ನೂ ಪ್ರಕಟವಾಗಿಲ್ಲ.
+
+<figure class="inline-fig"><img src="/images/2026-12-19-epfo-withdrawal-rules-swp-3.jpg" alt="ಒಂದು ರೂಪಾಯಿ ನಾಣ್ಯಗಳು" loading="lazy" decoding="async"><figcaption>ಒಂದು ರೂಪಾಯಿ ನಾಣ್ಯಗಳು — ತಿಂಗಳ ಸಣ್ಣ ಕೊಡುಗೆಯೇ ನಿವೃತ್ತಿಯ ದೊಡ್ಡ ನಿಧಿ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:One_Rupee_Indian_coins.JPG" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Reserve Bank of India / Kshitij Gupta / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## ಖಾತೆದಾರರು ಈಗ ಏನು ಮಾಡಬಹುದು?
 

@@ -17,6 +17,8 @@ sources:
 ---
 ಮಕ್ಕಳ ಆನ್‌ಲೈನ್ ಗೌಪ್ಯತೆ ಕುರಿತ ಪ್ರಕರಣದಲ್ಲಿ **Google** ಅಮೆರಿಕದ ಫೆಡರಲ್ ಟ್ರೇಡ್ ಕಮಿಷನ್ (**FTC**) ಜೊತೆ **1 ಬಿಲಿಯನ್ ಡಾಲರ್** (ಸುಮಾರು ₹8,000 ಕೋಟಿಗೂ ಹೆಚ್ಚು) ಮೊತ್ತದ ಇತ್ಯರ್ಥಕ್ಕೆ ಒಪ್ಪಿಕೊಂಡಿದೆ. ಡಿಸೆಂಬರ್ 16ರಂದು ಪ್ರಕಟವಾದ ಈ ಒಪ್ಪಂದ, ಅಮೆರಿಕದ ಮಕ್ಕಳ ಗೌಪ್ಯತಾ ಕಾನೂನು **COPPA** ಅಡಿಯಲ್ಲಿ ಇದುವರೆಗಿನ ಅತಿ ದೊಡ್ಡ ದಂಡ ಎಂದು FTC ಹೇಳಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-google-ftc-settlement-schools-ai-2.jpg" alt="ಅಮೆರಿಕದ ಮೌಂಟನ್ ವ್ಯೂನಲ್ಲಿರುವ Google ಕಚೇರಿ ಆವರಣದ ಫಲಕ" loading="lazy" decoding="async"><figcaption>ಅಮೆರಿಕದ ಮೌಂಟನ್ ವ್ಯೂನಲ್ಲಿರುವ Google ಕಚೇರಿ ಆವರಣದ ಫಲಕ. <a href="https://commons.wikimedia.org/wiki/File:Googleplex_Welcome_Sign.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ardo191 at English Wikipedia / Wikimedia Commons (Public domain)</a></figcaption></figure>
+
 ## ಆರೋಪ ಏನು?
 
 **13 ವರ್ಷದೊಳಗಿನ ಮಕ್ಕಳಿಗೆ ಪೋಷಕರ ಒಪ್ಪಿಗೆ ಪಡೆಯದೆ** Google ತನ್ನ **Gemini** AI ಸೇವೆಯನ್ನು ಒದಗಿಸಿದೆ ಎಂಬುದು FTC ಆರೋಪ. ಇತ್ಯರ್ಥದಲ್ಲಿ Google ತಪ್ಪನ್ನು ಒಪ್ಪಿಕೊಂಡಿಲ್ಲ; ಒಪ್ಪಂದಕ್ಕೆ ನ್ಯಾಯಾಲಯದ ಅನುಮೋದನೆ ಇನ್ನೂ ಬಾಕಿ ಇದೆ.
@@ -29,9 +31,13 @@ sources:
 - ಮೊದಲು, ಶಾಲೆಗಳು AI ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದರೆ ಶಾಲಾ (K-12) ಖಾತೆಗಳಿಗೆ Search ಸೌಲಭ್ಯವೇ ಸಿಗುವುದಿಲ್ಲ ಎಂಬ ನಿಲುವನ್ನು Google ಹೊಂದಿತ್ತು. ಈಗ ಆ ನಿಲುವನ್ನು ಬದಲಿಸಿದೆ.
 - ಮುಂದಿನ ಕೆಲವು ತಿಂಗಳುಗಳಲ್ಲಿ, ಜಗತ್ತಿನಾದ್ಯಂತದ ಶಾಲಾ ಆಡಳಿತಗಾರರು AI ವೈಶಿಷ್ಟ್ಯಗಳಿಲ್ಲದ Search ಆವೃತ್ತಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳಬಹುದು ಎಂದು ವರದಿಯಾಗಿದೆ. ನಿಖರ ದಿನಾಂಕ ಇನ್ನೂ ಪ್ರಕಟವಾಗಿಲ್ಲ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-google-ftc-settlement-schools-ai-3.jpg" alt="ವಾಷಿಂಗ್ಟನ್ ಡಿ.ಸಿ.ಯಲ್ಲಿರುವ ಅಮೆರಿಕದ ಫೆಡರಲ್ ಟ್ರೇಡ್ ಕಮಿಷನ್ (FTC) ಕಟ್ಟಡ" loading="lazy" decoding="async"><figcaption>ವಾಷಿಂಗ್ಟನ್ ಡಿ.ಸಿ.ಯಲ್ಲಿರುವ ಅಮೆರಿಕದ ಫೆಡರಲ್ ಟ್ರೇಡ್ ಕಮಿಷನ್ (FTC) ಕಟ್ಟಡ. <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Carol M. Highsmith / Wikimedia Commons (Public domain)</a></figcaption></figure>
+
 ## ಏಕೆ ಮುಖ್ಯ?
 
 ಶಾಲೆಗಳಲ್ಲಿ AI ಬಳಕೆಯ ಬಗ್ಗೆ ಶಿಕ್ಷಕರು ಮತ್ತು ಪೋಷಕರಿಂದ ಅಮೆರಿಕದಲ್ಲಿ ತೀವ್ರ ಆಕ್ಷೇಪ ವ್ಯಕ್ತವಾಗಿತ್ತು. ಮಕ್ಕಳು ತಾವೇ ಹುಡುಕಿ ಕಲಿಯುವ ಬದಲು AI ಸಾರಾಂಶಗಳನ್ನು ಅವಲಂಬಿಸುತ್ತಾರೆ ಎಂಬುದು ಪ್ರಮುಖ ಆತಂಕ. ಈ ಒಪ್ಪಂದವನ್ನು ಮಕ್ಕಳ ಸುರಕ್ಷತಾ ಸಂಘಟನೆಗಳು ಸ್ವಾಗತಿಸಿವೆ ಎಂದು ವರದಿಗಳು ಹೇಳಿವೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-google-ftc-settlement-schools-ai-4.jpg" alt="ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ Google Search ಬಳಕೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ Google Search ಬಳಕೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Laptop_Google_Search.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Panelxf / Wikimedia Commons (CC0)</a></figcaption></figure>
 
 ## ಭಾರತದ ಪೋಷಕರಿಗೆ ಏನು ಪಾಠ?
 

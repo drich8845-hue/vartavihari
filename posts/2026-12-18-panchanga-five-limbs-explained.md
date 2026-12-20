@@ -17,6 +17,8 @@ sources:
 ---
 ಮನೆಯಲ್ಲಿ ಮದುವೆ ನಿಶ್ಚಯವಾಗಲಿ, ಗೃಹಪ್ರವೇಶವಿರಲಿ, ಹೊಸ ವಾಹನ ಖರೀದಿಯಿರಲಿ — ಹಿರಿಯರು ಮೊದಲು ಕೈಗೆತ್ತಿಕೊಳ್ಳುವುದು **ಪಂಚಾಂಗ**. ಯುಗಾದಿಯಂದು ಹೊಸ ವರ್ಷದ ಪಂಚಾಂಗ ಶ್ರವಣ ಮಾಡುವ ಸಂಪ್ರದಾಯವೂ ಕರ್ನಾಟಕದಲ್ಲಿದೆ. ಆದರೆ ಈ ಪಂಚಾಂಗ ಎಂದರೇನು, ಅದರಲ್ಲಿ ಏನೇನಿರುತ್ತದೆ?
 
+<figure class="inline-fig"><img src="/images/2026-12-18-panchanga-five-limbs-explained-2.jpg" alt="ಚಂದ್ರನ ಕಲೆಗಳು" loading="lazy" decoding="async"><figcaption>ಚಂದ್ರನ ಕಲೆಗಳು — ಅಮಾವಾಸ್ಯೆಯಿಂದ ಹುಣ್ಣಿಮೆ ಮತ್ತೆ ಅಮಾವಾಸ್ಯೆವರೆಗೆ; ತಿಥಿಯ ಲೆಕ್ಕ ಇದನ್ನೇ ಆಧರಿಸಿದೆ. <a href="https://commons.wikimedia.org/wiki/File:Moon_phases_en.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Orion 8 / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+
 ## "ಪಂಚ + ಅಂಗ"
 
 ಸಂಸ್ಕೃತದಲ್ಲಿ **ಪಂಚಾಂಗ** ಎಂದರೆ **"ಐದು ಅಂಗಗಳು"**. ಪ್ರತಿದಿನದ ಕಾಲವನ್ನು ಈ ಐದು ಅಂಶಗಳ ಮೂಲಕ ಗುರುತಿಸಲಾಗುತ್ತದೆ: **ತಿಥಿ, ವಾರ, ನಕ್ಷತ್ರ, ಯೋಗ ಮತ್ತು ಕರಣ**. ಇವುಗಳಲ್ಲಿ ವಾರವನ್ನು ಹೊರತುಪಡಿಸಿ ಉಳಿದ ನಾಲ್ಕು ಅಂಗಗಳು **ಸೂರ್ಯ ಮತ್ತು ಚಂದ್ರರ ಆಕಾಶದ ಸ್ಥಾನ**ವನ್ನು ಆಧರಿಸಿ ಲೆಕ್ಕ ಹಾಕಲ್ಪಡುತ್ತವೆ. ಅಂದರೆ ಪಂಚಾಂಗದ ಮೂಲ ಆಧಾರ ಖಗೋಳದ ಲೆಕ್ಕಾಚಾರ.
@@ -34,6 +36,8 @@ sources:
 ## 3. ನಕ್ಷತ್ರ — ಚಂದ್ರನ ನಿಲ್ದಾಣ
 
 ಚಂದ್ರ ಆಕಾಶದಲ್ಲಿ ಸಾಗುವ ಪಥವನ್ನು **27 ಭಾಗಗಳಾಗಿ** ವಿಂಗಡಿಸಲಾಗಿದೆ — ಅಶ್ವಿನಿಯಿಂದ ರೇವತಿಯವರೆಗೆ. ಯಾವ ಭಾಗದಲ್ಲಿ ಚಂದ್ರನಿರುತ್ತಾನೋ ಅದೇ ಆ ದಿನದ **ನಕ್ಷತ್ರ**. ಮಗು ಹುಟ್ಟಿದ ಸಮಯದ ನಕ್ಷತ್ರವನ್ನು "ಜನ್ಮ ನಕ್ಷತ್ರ" ಎನ್ನುತ್ತಾರೆ; ಕರ್ನಾಟಕದಲ್ಲಿ ನಾಮಕರಣ ಮತ್ತು ವಿವಾಹ ಹೊಂದಾಣಿಕೆಯಲ್ಲಿ ಇದಕ್ಕೆ ಮಹತ್ವ ನೀಡಲಾಗುತ್ತದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-panchanga-five-limbs-explained-3.jpg" alt="ಜೈಪುರದ ಜಂತರ್ ಮಂತರ್‌ನ ಜಯಪ್ರಕಾಶ ಯಂತ್ರ" loading="lazy" decoding="async"><figcaption>ಜೈಪುರದ ಜಂತರ್ ಮಂತರ್‌ನ ಜಯಪ್ರಕಾಶ ಯಂತ್ರ — ಭಾರತದ ಪ್ರಾಚೀನ ಖಗೋಳ ವೀಕ್ಷಣಾ ಸಾಧನ. <a href="https://commons.wikimedia.org/wiki/File:Jai_Prakash_Yantra_Jaipur_2011.JPG" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Marcin Białek / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## 4. ಯೋಗ — ಸೂರ್ಯ-ಚಂದ್ರರ ಸಂಯೋಗ
 
@@ -56,6 +60,8 @@ sources:
 ## ಚಾಂದ್ರಮಾನ ಮತ್ತು ಸೌರಮಾನ
 
 ಕರ್ನಾಟಕದ ಬಹುತೇಕ ಭಾಗಗಳಲ್ಲಿ **ಚಾಂದ್ರಮಾನ** ಪಂಚಾಂಗ (ಯುಗಾದಿಯಿಂದ ಹೊಸ ವರ್ಷ) ಬಳಕೆಯಲ್ಲಿದ್ದರೆ, ಕರಾವಳಿ ಮತ್ತು ಕೊಡಗು ಭಾಗದಲ್ಲಿ **ಸೌರಮಾನ** ಪದ್ಧತಿ (ಸೌರ ಯುಗಾದಿ) ಹೆಚ್ಚು ಪ್ರಚಲಿತ. ಹೀಗಾಗಿ ಕೆಲವು ಹಬ್ಬಗಳ ದಿನಾಂಕ ಪ್ರದೇಶದಿಂದ ಪ್ರದೇಶಕ್ಕೆ ಬದಲಾಗುವುದುಂಟು.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-panchanga-five-limbs-explained-4.jpg" alt="ಯುಗಾದಿಯ ಬೇವು-ಬೆಲ್ಲದ ಪಚಡಿ" loading="lazy" decoding="async"><figcaption>ಯುಗಾದಿಯ ಬೇವು-ಬೆಲ್ಲದ ಪಚಡಿ — ಯುಗಾದಿಯಂದು ಹೊಸ ವರ್ಷದ ಪಂಚಾಂಗ ಶ್ರವಣ ನಡೆಯುತ್ತದೆ. <a href="https://commons.wikimedia.org/wiki/File:A_Happy_Ugadi_puja_tray_Telugu_Hindu_New_Year_Vaisakhi.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Kalyan Kanuri / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
 
 ## ಕೊನೆಯ ಮಾತು
 

@@ -19,6 +19,8 @@ sources:
 ---
 WhatsApp, Telegram, Signal ಮುಂತಾದ ಮೆಸೇಜಿಂಗ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಬಳಸುವವರಲ್ಲಿ ಕಳೆದ ಕೆಲವು ವಾರಗಳಿಂದ ಒಂದು ಆತಂಕವಿತ್ತು — "ಜನವರಿ 1ರಿಂದ ಫೋನ್‌ನಲ್ಲಿ ಸಿಮ್ ಇಲ್ಲದಿದ್ದರೆ WhatsApp ನಿಲ್ಲುತ್ತದೆಯೇ?" ಎಂದು. ಈ ಬಗ್ಗೆ ಕೇಂದ್ರ ದೂರಸಂಪರ್ಕ ಇಲಾಖೆ (DoT) ಡಿಸೆಂಬರ್ 10ರಂದು ನಿಯಮವನ್ನು ಸಡಿಲಿಸಿದೆ. ಸರಳವಾಗಿ ಹೇಳಬೇಕೆಂದರೆ: **ಜನವರಿ 1ರಂದು ಯಾರ ಖಾತೆಯೂ ತಕ್ಷಣ ಸ್ಥಗಿತಗೊಳ್ಳುವುದಿಲ್ಲ.** ಆದರೆ ನಿಯಮ ರದ್ದಾಗಿಲ್ಲ; ಹಂತ ಹಂತವಾಗಿ ಜಾರಿಯಾಗಲಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-19-sim-binding-messaging-apps-rules-2.jpg" alt="ಉಡುಪಿ ಜಿಲ್ಲೆಯ ಕೊಲ್ಲೂರು ಬಳಿ ಪಶ್ಚಿಮ ಘಟ್ಟದಲ್ಲಿರುವ ಮೊಬೈಲ್ ಟವರ್" loading="lazy" decoding="async"><figcaption>ಉಡುಪಿ ಜಿಲ್ಲೆಯ ಕೊಲ್ಲೂರು ಬಳಿ ಪಶ್ಚಿಮ ಘಟ್ಟದಲ್ಲಿರುವ ಮೊಬೈಲ್ ಟವರ್. <a href="https://commons.wikimedia.org/wiki/File:Mobile_communication_tower_in_Western_ghats_near_Kollur.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Adityamadhav83 / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## 'ಸಿಮ್ ಬೈಂಡಿಂಗ್' ಎಂದರೇನು?
 
 ನೀವು ಯಾವ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಮೆಸೇಜಿಂಗ್ ಆ್ಯಪ್ ಖಾತೆ ತೆರೆದಿದ್ದೀರೋ, ಆ ಸಂಖ್ಯೆಯ **ಸಕ್ರಿಯ ಸಿಮ್ ಅದೇ ಫೋನ್‌ನಲ್ಲಿ ಇರಬೇಕು** ಎಂಬುದೇ ಸಿಮ್ ಬೈಂಡಿಂಗ್. ಸಿಮ್ ತೆಗೆದರೆ ಅಥವಾ ಸಂಖ್ಯೆ ನಿಷ್ಕ್ರಿಯವಾದರೆ ಆ್ಯಪ್ ಬಳಕೆ ಸ್ಥಗಿತಗೊಳ್ಳಬಹುದು.
@@ -42,6 +44,8 @@ WhatsApp, Telegram, Signal ಮುಂತಾದ ಮೆಸೇಜಿಂಗ್ ಆ್
 
 ವೆಬ್ ಆವೃತ್ತಿಯ ಲಾಗ್‌ಔಟ್ ಅವಧಿಯ ಬಗ್ಗೆ ವರದಿಗಳಲ್ಲಿ ಭಿನ್ನ ಮಾಹಿತಿ ಇದೆ (ಆರು ಗಂಟೆ ಎಂದು ಕೆಲವು, 12 ಗಂಟೆಗೆ ವಿಸ್ತರಣೆ ಎಂದು ಇನ್ನು ಕೆಲವು). ಅಧಿಕೃತ ಸ್ಪಷ್ಟನೆ ಬಂದ ನಂತರವೇ ಖಚಿತ.
 
+<figure class="inline-fig"><img src="/images/2026-12-19-sim-binding-messaging-apps-rules-3.jpg" alt="ಮೊಬೈಲ್‌ನಲ್ಲಿರುವ ವಿವಿಧ ಮೆಸೇಜಿಂಗ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಆ್ಯಪ್‌ಗಳು (ಸಾಂಕೇತಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಮೊಬೈಲ್‌ನಲ್ಲಿರುವ ವಿವಿಧ ಮೆಸೇಜಿಂಗ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಆ್ಯಪ್‌ಗಳು (ಸಾಂಕೇತಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Whatsapp_pc.png" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Faisal102 / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಸರ್ಕಾರ ಏಕೆ ಈ ನಿಯಮ ತಂದಿತು?
 
 ವಂಚಕರು ಭಾರತೀಯ ಸಿಮ್ ಬಳಸಿ ಮೆಸೇಜಿಂಗ್ ಖಾತೆ ತೆರೆದು, ನಂತರ ಸಿಮ್ ಇಲ್ಲದೆಯೇ ವಿದೇಶದಿಂದ ಆ ಖಾತೆಗಳನ್ನು ಬಳಸಿ **"ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್", ನಕಲಿ ಹೂಡಿಕೆ ಯೋಜನೆ, ಅಧಿಕಾರಿಗಳ ಸೋಗಿನ ಕರೆಗಳಂತಹ ವಂಚನೆ** ನಡೆಸುತ್ತಿದ್ದಾರೆ ಎಂಬುದು ಸರ್ಕಾರದ ಆತಂಕ. ಸಿಮ್ ಜೋಡಣೆ ಕಡ್ಡಾಯವಾದರೆ ಇಂತಹ ದುರ್ಬಳಕೆ ಕಷ್ಟವಾಗುತ್ತದೆ ಎಂಬುದು ಉದ್ದೇಶ.
@@ -54,6 +58,8 @@ WhatsApp, Telegram, Signal ಮುಂತಾದ ಮೆಸೇಜಿಂಗ್ ಆ್
 - ಹೆಚ್ಚುವರಿ ಫೋನ್ ಅಥವಾ ಟ್ಯಾಬ್ಲೆಟ್‌ನಲ್ಲಿ (ಸಿಮ್ ಇಲ್ಲದೆ) WhatsApp ಬಳಸುವ ಸಣ್ಣ ಅಂಗಡಿಗಳು;
 - ವಿದೇಶಕ್ಕೆ ಹೋದಾಗ ಸ್ಥಳೀಯ ಸಿಮ್ ಹಾಕಿಕೊಳ್ಳುವ ಪ್ರಯಾಣಿಕರು;
 - ಕಚೇರಿ ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ WhatsApp Web ಬಳಸುವ ವ್ಯಾಪಾರಿಗಳು.
+
+<figure class="inline-fig"><img src="/images/2026-12-19-sim-binding-messaging-apps-rules-4.jpg" alt="ಫೋನ್‌ನ ಸ್ಲಾಟ್‌ನಿಂದ ಹೊರತೆಗೆದ ಸಿಮ್ ಕಾರ್ಡ್" loading="lazy" decoding="async"><figcaption>ಫೋನ್‌ನ ಸ್ಲಾಟ್‌ನಿಂದ ಹೊರತೆಗೆದ ಸಿಮ್ ಕಾರ್ಡ್. <a href="https://commons.wikimedia.org/wiki/File:IPhone_SIM_Slot.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: The original uploader was Aido2002 at English Wikipedia . / Wikimedia Commons (CC BY-SA 2.5)</a></figcaption></figure>
 
 ## ಬಳಕೆದಾರರು ಏನು ಮಾಡಬೇಕು?
 
