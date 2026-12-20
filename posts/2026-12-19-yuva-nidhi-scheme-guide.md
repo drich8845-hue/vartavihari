@@ -18,6 +18,8 @@ sources:
 ---
 ಪದವಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಮುಗಿಸಿದ ಬಳಿಕ ತಕ್ಷಣ ಉದ್ಯೋಗ ಸಿಗದ ಯುವಜನರಿಗೆ ಆರ್ಥಿಕ ನೆರವು ನೀಡುವ ರಾಜ್ಯ ಸರ್ಕಾರದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಲ್ಲಿ ಒಂದು **ಯುವನಿಧಿ**. 2023ರ ಡಿಸೆಂಬರ್‌ನಿಂದ ಈವರೆಗೆ 5.09 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಯುವಜನರು ಇದಕ್ಕೆ ನೋಂದಾಯಿಸಿಕೊಂಡಿದ್ದಾರೆ. ಯೋಜನೆಯ ಪ್ರಮುಖ ಅಂಶಗಳು ಇಲ್ಲಿವೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-19-yuva-nidhi-scheme-guide-2.jpg" alt="ಬೆಂಗಳೂರಿನ ಕ್ರೈಸ್ಟ್ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಘಟಿಕೋತ್ಸವ (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನ ಕ್ರೈಸ್ಟ್ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಘಟಿಕೋತ್ಸವ (ಸಂಗ್ರಹ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Convocation_ceremonie_2015_of_Christ_University_(14386174779).jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Harsha K R from Bangalore, India / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
+
 ## ಎಷ್ಟು ಹಣ ಸಿಗುತ್ತದೆ?
 
 - **ನಿರುದ್ಯೋಗಿ ಪದವೀಧರರಿಗೆ:** ತಿಂಗಳಿಗೆ **₹3,000**
@@ -50,6 +52,8 @@ sources:
 - ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಅಥವಾ ಖಾತೆ ವಿವರ
 - ಪಾಸ್‌ಪೋರ್ಟ್ ಅಳತೆಯ ಫೋಟೋ, ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ
 
+<figure class="inline-fig"><img src="/images/2026-12-19-yuva-nidhi-scheme-guide-3.jpg" alt="ಹೆಬಿಕ್ ಕೈಗಾರಿಕಾ ತರಬೇತಿ ಸಂಸ್ಥೆ (ITI)" loading="lazy" decoding="async"><figcaption>ಹೆಬಿಕ್ ಕೈಗಾರಿಕಾ ತರಬೇತಿ ಸಂಸ್ಥೆ (ITI) — ಕೌಶಲ ತರಬೇತಿ ಕೇಂದ್ರ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Hebich_Industrial_Training_Institute.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Krishna Mohan / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ?
 
 **ಆನ್‌ಲೈನ್:** ರಾಜ್ಯ ಸರ್ಕಾರದ ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳ ಪೋರ್ಟಲ್ (sevasindhugs.karnataka.gov.in) ನಲ್ಲಿರುವ "ಯುವನಿಧಿ" ಲಿಂಕ್ ಮೂಲಕ **ಸೇವಾ ಸಿಂಧು** ಸೇವೆಗೆ ತೆರಳಿ, ಆಧಾರ್‌ಗೆ ಜೋಡಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ OTP ಮೂಲಕ ಲಾಗಿನ್ ಆಗಿ, ವಿವರ ತುಂಬಿ, ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಸಲ್ಲಿಸಬಹುದು. ಅರ್ಜಿಯ ಸ್ಥಿತಿಯನ್ನೂ ಅಲ್ಲೇ ಪರಿಶೀಲಿಸಬಹುದು.
@@ -68,6 +72,8 @@ sources:
 ## ಕೌಶಲ ತರಬೇತಿಯೂ ಲಭ್ಯ
 
 **ಯುವನಿಧಿ ಪ್ಲಸ್** ಎಂಬ ಉಪಕ್ರಮದಡಿ, ಭತ್ಯೆ ಪಡೆಯುತ್ತಿರುವವರು ಅದನ್ನು ನಿಲ್ಲಿಸದೆಯೇ ಸರ್ಕಾರಿ ಟೂಲ್ ರೂಮ್ ಮತ್ತು ತರಬೇತಿ ಕೇಂದ್ರ (GTTC), ಸರ್ಕಾರಿ ಐಟಿಐ, CEDOK ಮುಂತಾದ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಅಲ್ಪಾವಧಿ ಉದ್ಯೋಗಮುಖಿ ತರಬೇತಿ ಪಡೆಯಬಹುದು. ಉದ್ಯೋಗ ಹುಡುಕುವವರನ್ನು ಉದ್ಯೋಗದಾತರೊಂದಿಗೆ ಜೋಡಿಸಲು **ಉದ್ಯೋಗ ಸೇತು** ಎಂಬ ಆನ್‌ಲೈನ್ ವೇದಿಕೆಯೂ ಇದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-19-yuva-nidhi-scheme-guide-4.jpg" alt="ಬೆಂಗಳೂರಿನಲ್ಲಿ ನಡೆದ ಕರ್ನಾಟಕ ಸಂಸ್ಕೃತ ವಿಶ್ವವಿದ್ಯಾಲಯದ ನಾಲ್ಕನೇ ಘಟಿಕೋತ್ಸವದ ಫಲಕ" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನಲ್ಲಿ ನಡೆದ ಕರ್ನಾಟಕ ಸಂಸ್ಕೃತ ವಿಶ್ವವಿದ್ಯಾಲಯದ ನಾಲ್ಕನೇ ಘಟಿಕೋತ್ಸವದ ಫಲಕ. <a href="https://commons.wikimedia.org/wiki/File:KSU_4th_Convocation.JPG" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Higher officers / Wikimedia Commons (CC BY-SA 2.5)</a></figcaption></figure>
 
 ## ಗಮನಿಸಿ
 

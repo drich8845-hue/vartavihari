@@ -16,6 +16,8 @@ sources:
 ---
 ಸಂದರ್ಶನ, ಸಭೆ, ಉಪನ್ಯಾಸ ಅಥವಾ ಪಾಡ್‌ಕಾಸ್ಟ್ — ಮಾತನ್ನು ಅಕ್ಷರಕ್ಕೆ ಇಳಿಸುವುದು (ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಷನ್) ಹಲವರ ದಿನನಿತ್ಯದ ಕೆಲಸ. ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ **Google** ಡಿಸೆಂಬರ್ 10ರಂದು ಎರಡು ಹೊಸ AI ಮಾದರಿಗಳನ್ನು ಘೋಷಿಸಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-google-gemini-transcribe-speech-ai-2.jpg" alt="ಭಾರತದ ವಿವಿಧ ಭಾಷೆಗಳ ಲಿಪಿಗಳು" loading="lazy" decoding="async"><figcaption>ಭಾರತದ ವಿವಿಧ ಭಾಷೆಗಳ ಲಿಪಿಗಳು — ಕನ್ನಡ, ತಮಿಳು, ತೆಲುಗು, ಹಿಂದಿ ಮುಂತಾದವು. <a href="https://commons.wikimedia.org/wiki/File:Indian_language_word_cloud_depicting_language_neutrality.png" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Subhashish Panigrahi / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಎರಡು ಹೊಸ ಮಾದರಿಗಳು
 
 ### Gemini Transcribe 1
@@ -34,9 +36,13 @@ sources:
 
 Google ಉಲ್ಲೇಖಿಸಿರುವ ಪರೀಕ್ಷೆಗಳ ಪ್ರಕಾರ, ಪದ ದೋಷ ಪ್ರಮಾಣ (Word Error Rate) Transcribe 1 ಗೆ **2.2%** ಮತ್ತು Live 1 ಗೆ **2.6%**. ಅಂದರೆ ಪ್ರತಿ 100 ಪದಗಳಲ್ಲಿ ಸರಾಸರಿ ಎರಡರಿಂದ ಮೂರು ಪದಗಳಲ್ಲಿ ತಪ್ಪಾಗಬಹುದು. ಇವು ಕಂಪನಿ ನೀಡಿದ ಅಂಕಿಅಂಶಗಳು; ನೈಜ ಬಳಕೆಯಲ್ಲಿ ಭಾಷೆ, ಉಚ್ಚಾರಣೆ ಮತ್ತು ಹಿನ್ನೆಲೆ ಶಬ್ದದ ಮೇಲೆ ಫಲಿತಾಂಶ ಬದಲಾಗಬಹುದು.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-google-gemini-transcribe-speech-ai-3.jpg" alt="ಅಮೆರಿಕದ ಮೌಂಟನ್ ವ್ಯೂನಲ್ಲಿರುವ Google ಕೇಂದ್ರ ಕಚೇರಿ ಆವರಣ (ಗೂಗಲ್‌ಪ್ಲೆಕ್ಸ್)" loading="lazy" decoding="async"><figcaption>ಅಮೆರಿಕದ ಮೌಂಟನ್ ವ್ಯೂನಲ್ಲಿರುವ Google ಕೇಂದ್ರ ಕಚೇರಿ ಆವರಣ (ಗೂಗಲ್‌ಪ್ಲೆಕ್ಸ್) <a href="https://commons.wikimedia.org/wiki/File:Google_Campus2_cropped.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Sebastian Bergmann / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
+
 ## ಯಾರು ಬಳಸಬಹುದು?
 
 ಸದ್ಯಕ್ಕೆ ಈ ಮಾದರಿಗಳು **ಡೆವಲಪರ್‌ಗಳಿಗೆ** Google AI Studio ಮತ್ತು Gemini API ಮೂಲಕ ಲಭ್ಯ. ಸಾಮಾನ್ಯ ಬಳಕೆದಾರರ ಮತ್ತು ಉದ್ಯಮ ಉತ್ಪನ್ನಗಳಲ್ಲಿ ಹಂತಹಂತವಾಗಿ ಸೇರಿಸಲಾಗುತ್ತಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-google-gemini-transcribe-speech-ai-4.jpg" alt="ಧ್ವನಿಮುದ್ರಣಕ್ಕೆ ಬಳಸುವ ಮೈಕ್ರೋಫೋನ್ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಧ್ವನಿಮುದ್ರಣಕ್ಕೆ ಬಳಸುವ ಮೈಕ್ರೋಫೋನ್ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Microphone_studio.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Zzubnik / Wikimedia Commons (Public domain)</a></figcaption></figure>
 
 ## ಕನ್ನಡಕ್ಕೆ ಏನು?
 

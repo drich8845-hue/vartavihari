@@ -17,6 +17,8 @@ sources:
 ---
 ಹೊಸ ವರ್ಷದ ಮೊದಲ ದೊಡ್ಡ ಹಬ್ಬ **ಮಕರ ಸಂಕ್ರಾಂತಿ**. ಸೂರ್ಯನು ಧನು ರಾಶಿಯಿಂದ ಮಕರ ರಾಶಿಗೆ ಪ್ರವೇಶಿಸುವ ಕಾಲವನ್ನು ಸಂಕ್ರಾಂತಿ ಎಂದು ಆಚರಿಸಲಾಗುತ್ತದೆ. ಧನುರ್ಮಾಸ ಮುಗಿದು, ಉತ್ತರಾಯಣ ಪುಣ್ಯಕಾಲ ಆರಂಭವಾಗುವ ಈ ಸಮಯ ರೈತರಿಗೆ ಸುಗ್ಗಿಯ ಸಂಭ್ರಮ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-makara-sankranti-2027-2.jpg" alt="ಸಂಕ್ರಾಂತಿಯ ಸಂದರ್ಭದಲ್ಲಿ ಗಾಳಿಪಟ ಹಾರಿಸುವ ಸಂಭ್ರಮ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಸಂಕ್ರಾಂತಿಯ ಸಂದರ್ಭದಲ್ಲಿ ಗಾಳಿಪಟ ಹಾರಿಸುವ ಸಂಭ್ರಮ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Kite_Festival_in_India.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: YVSREDDY / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+
 ## 2027ರಲ್ಲಿ ಸಂಕ್ರಾಂತಿ ಯಾವ ದಿನ?
 
 ಡ್ರಿಕ್ ಪಂಚಾಂಗ ಮತ್ತು ಪ್ರೊಕೆರಾಲಾ ಪಂಚಾಂಗಗಳ ಪ್ರಕಾರ **2027ರ ಮಕರ ಸಂಕ್ರಾಂತಿ ಜನವರಿ 15, ಶುಕ್ರವಾರ**. ಸೂರ್ಯನ ಮಕರ ರಾಶಿ ಪ್ರವೇಶ ಜನವರಿ 14ರ ರಾತ್ರಿ ನಡೆಯುವುದರಿಂದ, ಹಬ್ಬದ ಆಚರಣೆ ಮರುದಿನ ಎಂದು ಈ ಪಂಚಾಂಗಗಳು ಸೂಚಿಸುತ್ತವೆ. ಕೆಲವು ಕ್ಯಾಲೆಂಡರ್‌ಗಳಲ್ಲಿ ಜನವರಿ 14 ಎಂದೂ ಇದೆ; ನಿಮ್ಮ ಊರಿನ ಪಂಚಾಂಗ ಅಥವಾ ಪುರೋಹಿತರನ್ನು ಒಮ್ಮೆ ವಿಚಾರಿಸಿ.
@@ -28,6 +30,8 @@ sources:
 > "ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆಯ ಮಾತಾಡಿ"
 
 ಈ ಮಾತಿನಲ್ಲೇ ಹಬ್ಬದ ಸಂದೇಶವಿದೆ — ಹಳೆಯ ಮನಸ್ತಾಪ ಮರೆತು ಸಿಹಿಯಾಗಿ ಬಾಳೋಣ ಎಂಬುದು. ಚಳಿಗಾಲದಲ್ಲಿ ಎಳ್ಳು ಮತ್ತು ಬೆಲ್ಲ ದೇಹಕ್ಕೆ ಉಷ್ಣತೆ ಮತ್ತು ಶಕ್ತಿ ನೀಡುತ್ತವೆ ಎಂಬ ನಂಬಿಕೆಯೂ ಇದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-makara-sankranti-2027-3.jpg" alt="ಎಳ್ಳು ಮತ್ತು ಬೆಲ್ಲದಿಂದ ಮಾಡಿದ ಉಂಡೆಗಳು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಎಳ್ಳು ಮತ್ತು ಬೆಲ್ಲದಿಂದ ಮಾಡಿದ ಉಂಡೆಗಳು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Tiran_ja_ladu.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ammasai24 / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ಕಿಚ್ಚು ಹಾಯಿಸುವುದು
 
@@ -41,6 +45,8 @@ sources:
 - **ಕಬ್ಬು ಮತ್ತು ಸುಗ್ಗಿ:** ಹೊಸ ಬೆಳೆಯನ್ನು ದೇವರಿಗೆ ಅರ್ಪಿಸಿ ಪೂಜಿಸಲಾಗುತ್ತದೆ.
 - **ರಂಗೋಲಿ:** ಮನೆಯಂಗಳದಲ್ಲಿ ಬಣ್ಣಬಣ್ಣದ ರಂಗೋಲಿ ಹಬ್ಬದ ಕಳೆ ಹೆಚ್ಚಿಸುತ್ತದೆ.
 - **ಪುಣ್ಯಸ್ನಾನ:** ನದಿ ಸಂಗಮಗಳಲ್ಲಿ ಸ್ನಾನ ಮಾಡುವ ಪದ್ಧತಿ ಹಲವೆಡೆ ಇದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-makara-sankranti-2027-4.jpg" alt="ಮಂಡ್ಯ ಜಿಲ್ಲೆಯ ಕಬ್ಬಿನ ಹೊಲ" loading="lazy" decoding="async"><figcaption>ಮಂಡ್ಯ ಜಿಲ್ಲೆಯ ಕಬ್ಬಿನ ಹೊಲ — ಸಂಕ್ರಾಂತಿ ಹಬ್ಬದಲ್ಲಿ ಕಬ್ಬಿಗೆ ವಿಶೇಷ ಸ್ಥಾನ. <a href="https://commons.wikimedia.org/wiki/File:Harvesting_Sugarcane_Doddagowdana_Koppalu_Aug24_A7CR_02231.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but p / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ದೇಶದಾದ್ಯಂತ ಒಂದೇ ಹಬ್ಬ, ಹಲವು ಹೆಸರು
 

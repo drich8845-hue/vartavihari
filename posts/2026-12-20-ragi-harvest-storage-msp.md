@@ -22,6 +22,8 @@ sources:
 
 ಹಳೆ ಮೈಸೂರು ಭಾಗ, ಕೋಲಾರ, ತುಮಕೂರು, ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಸೇರಿದಂತೆ ರಾಜ್ಯದ ಹಲವೆಡೆ ಮುಂಗಾರು ರಾಗಿ ಕಟಾವಿನ ಕಾಲ ಇದು. ವರ್ಷವಿಡೀ ದುಡಿದ ಬೆಳೆ ಕಣದಿಂದ ಮನೆಗೆ ಬರುವ ಈ ಹಂತದಲ್ಲಿ ಸಣ್ಣ ತಪ್ಪುಗಳಾದರೂ ಕಾಳಿನ ಗುಣಮಟ್ಟ ಮತ್ತು ಬೆಲೆ ಎರಡೂ ಕುಸಿಯಬಹುದು. ಕಟಾವಿನಿಂದ ಮಾರಾಟದವರೆಗೆ ಗಮನಿಸಬೇಕಾದ ಅಂಶಗಳು ಇಲ್ಲಿವೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-20-ragi-harvest-storage-msp-2.jpg" alt="ರಾಗಿ ಕಾಳುಗಳು" loading="lazy" decoding="async"><figcaption>ರಾಗಿ ಕಾಳುಗಳು — ಸಮೀಪ ನೋಟ. <a href="https://commons.wikimedia.org/wiki/File:Food_grain_finger_millet.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Sengai Podhuvan / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+
 ## ಕಟಾವು ಯಾವಾಗ?
 
 ರಾಗಿ ಹೊಲದಲ್ಲಿ ಎಲ್ಲ ತೆನೆಗಳು ಒಟ್ಟಿಗೆ ಬಲಿಯುವುದಿಲ್ಲ. ತಮಿಳುನಾಡು ಕೃಷಿ ವಿಶ್ವವಿದ್ಯಾಲಯದ (TNAU) ಮಾರ್ಗಸೂಚಿಯ ಪ್ರಕಾರ:
@@ -40,6 +42,8 @@ sources:
 - ಆಹಾರಕ್ಕಾಗಿ ದೀರ್ಘಕಾಲ ಸಂಗ್ರಹಿಸುವ ಕಾಳನ್ನು ಸುಮಾರು ಶೇ 10ರಷ್ಟು ತೇವಾಂಶಕ್ಕೆ ಒಣಗಿಸಬೇಕು ಎಂದು TNAU ಸೂಚಿಸುತ್ತದೆ.
 
 ನಿಖರ ತೇವಾಂಶ ಮಾಪನಕ್ಕೆ ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಎಪಿಎಂಸಿಯಲ್ಲಿ ವಿಚಾರಿಸಬಹುದು.
+
+<figure class="inline-fig"><img src="/images/2026-12-20-ragi-harvest-storage-msp-3.jpg" alt="ರಾಗಿ ಮುದ್ದೆ ಮತ್ತು ಸಾರು" loading="lazy" decoding="async"><figcaption>ರಾಗಿ ಮುದ್ದೆ ಮತ್ತು ಸಾರು — ಕರ್ನಾಟಕದ ಜನಪ್ರಿಯ ಊಟ. <a href="https://commons.wikimedia.org/wiki/File:Ragi_Mudde_-_Bassaru.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Akshhara / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## ಹುಳ ಬಾರದಂತೆ ಸಂಗ್ರಹಣೆ
 
@@ -66,6 +70,8 @@ sources:
 - FRUITS ರೈತ ಗುರುತಿನ ಸಂಖ್ಯೆ (ಇಲ್ಲದಿದ್ದರೆ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಾಯಿಸಿ)
 - ಪಹಣಿ (RTC) / ಭೂ ದಾಖಲೆ
 - ಆಧಾರ್ ಜೋಡಣೆಯಾದ ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ
+
+<figure class="inline-fig"><img src="/images/2026-12-20-ragi-harvest-storage-msp-4.jpg" alt="ಒಕ್ಕಣೆ ಮಾಡಿ ಸ್ವಚ್ಛಗೊಳಿಸಿದ ರಾಗಿ ಕಾಳು" loading="lazy" decoding="async"><figcaption>ಒಕ್ಕಣೆ ಮಾಡಿ ಸ್ವಚ್ಛಗೊಳಿಸಿದ ರಾಗಿ ಕಾಳು. <a href="https://commons.wikimedia.org/wiki/File:Eleusine_coracana-1-yercaud-salem-India.JPG" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Yercaud-elango / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ನೆನಪಿಡಿ
 

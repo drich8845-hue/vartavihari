@@ -16,6 +16,8 @@ sources:
 ---
 ಭಾರತದಲ್ಲಿ ಕೋಟ್ಯಂತರ ಜನರು ದಿನನಿತ್ಯ ಬಳಸುವ **WhatsApp** ಈಗ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಸ್ಪರ್ಧೆಯ ಕೇಂದ್ರಬಿಂದು. ತನ್ನ ವೇದಿಕೆಯಲ್ಲಿ ಇತರ ಕಂಪನಿಗಳ ಸಾಮಾನ್ಯ ಉದ್ದೇಶದ AI ಸಹಾಯಕರಿಗೆ (AI assistants) Meta ನಿರ್ಬಂಧ ಹೇರಿರುವ ಬಗ್ಗೆ ವಿವರಣೆ ಕೇಳಲು, ಕೇಂದ್ರ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಸಚಿವಾಲಯ (**MeitY**) Meta ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಮುಂದಾಗಿದೆ ಎಂದು **ಎಎನ್‌ಐ ಸುದ್ದಿಸಂಸ್ಥೆ** ಡಿಸೆಂಬರ್ 18ರಂದು ವರದಿ ಮಾಡಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-meity-meta-whatsapp-ai-assistants-2.jpg" alt="ಅಮೆರಿಕದ ಮೆನ್ಲೊ ಪಾರ್ಕ್‌ನಲ್ಲಿರುವ Meta (ಹಿಂದಿನ Facebook) ಕೇಂದ್ರ ಕಚೇರಿ" loading="lazy" decoding="async"><figcaption>ಅಮೆರಿಕದ ಮೆನ್ಲೊ ಪಾರ್ಕ್‌ನಲ್ಲಿರುವ Meta (ಹಿಂದಿನ Facebook) ಕೇಂದ್ರ ಕಚೇರಿ. <a href="https://commons.wikimedia.org/wiki/File:Facebook_Headquarters_1_Hacker_Way_Menlo_Park.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: LPS.1 / Wikimedia Commons (CC0)</a></figcaption></figure>
+
 ## ಸಚಿವಾಲಯದ ಆಕ್ಷೇಪ ಏನು?
 
 ವರದಿಯ ಪ್ರಕಾರ, ಸಚಿವಾಲಯದ ಹಿರಿಯ ಅಧಿಕಾರಿಯೊಬ್ಬರು ಈ ನೀತಿಯನ್ನು **"ನಿರ್ಬಂಧಾತ್ಮಕ"** ಎಂದು ಬಣ್ಣಿಸಿದ್ದು, ಇದರ ಹಿಂದಿನ ಕಾರಣಗಳನ್ನು Meta ಯಿಂದ ತಿಳಿಯಲು ಸಚಿವಾಲಯ ಬಯಸಿದೆ.
@@ -25,6 +27,8 @@ sources:
 - Meta 2025ರ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ **WhatsApp Business** ನಿಯಮಗಳನ್ನು ಬದಲಿಸಿತು. ಇದರಂತೆ, **AI ಯೇ ಮುಖ್ಯ ಸೇವೆಯಾಗಿರುವ** ಕಂಪನಿಗಳು WhatsApp ವೇದಿಕೆಯನ್ನು ಬಳಸುವಂತಿಲ್ಲ.
 - ಈ ನಿಯಮ **2026ರ ಜನವರಿ 15**ರಿಂದ ಜಾರಿಯಲ್ಲಿದೆ. ಹೀಗಾಗಿ OpenAI ತನ್ನ **ChatGPT** ಸೇವೆಯನ್ನು WhatsApp ನಲ್ಲಿ ನಿಲ್ಲಿಸಿತು.
 - ಆದರೆ ಸಾಮಾನ್ಯ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಗಳು ಗ್ರಾಹಕ ಸೇವೆಯಂತಹ ಪೂರಕ ಕೆಲಸಗಳಿಗೆ AI ಬಳಸುವುದನ್ನು ಮುಂದುವರಿಸಬಹುದು.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-meity-meta-whatsapp-ai-assistants-3.jpg" alt="ಮೊಬೈಲ್‌ನಲ್ಲಿ WhatsApp ಸಂದೇಶ ಕಳುಹಿಸುತ್ತಿರುವುದು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಮೊಬೈಲ್‌ನಲ್ಲಿ WhatsApp ಸಂದೇಶ ಕಳುಹಿಸುತ್ತಿರುವುದು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ) <a href="https://commons.wikimedia.org/wiki/File:Whatsapp_texting.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Helar Lukats / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## Meta ದ ಸ್ವಂತ AI ಏಜೆಂಟ್ "Muse"
 
@@ -37,6 +41,8 @@ sources:
 - **ಯುರೋಪ್:** ಯುರೋಪಿಯನ್ ಕಮಿಷನ್ 2026ರ ಜೂನ್‌ನಲ್ಲಿ ಇತರ AI ಸೇವೆಗಳಿಗೆ ಪ್ರವೇಶ ಮರುಸ್ಥಾಪಿಸಲು ಆದೇಶಿಸಿತ್ತು. ಹೀಗಾಗಿ ಯುರೋಪ್‌ನಲ್ಲಿ ChatGPT ಇನ್ನೂ WhatsApp ನಲ್ಲಿ ಲಭ್ಯ.
 - **ಬ್ರಿಟನ್:** ಅಲ್ಲಿನ ಸ್ಪರ್ಧಾ ನಿಯಂತ್ರಕ ಸಂಸ್ಥೆ (CMA) ಡಿಸೆಂಬರ್ 14ರಂದು ಮಧ್ಯಂತರ ಕ್ರಮ ಕೈಗೊಂಡು, ಇತರ AI ಏಜೆಂಟ್‌ಗಳು ಕಾರ್ಯ ಮುಂದುವರಿಸಲು ಅವಕಾಶ ನೀಡುವಂತೆ Meta ಗೆ ಸೂಚಿಸಿದೆ.
 - **ಬ್ರೆಜಿಲ್:** ಅಲ್ಲಿನ ನಿಯಂತ್ರಕ ಸಂಸ್ಥೆ ಡಿಸೆಂಬರ್ 11ರಂದು ವಿಚಾರಣೆ ಆರಂಭಿಸಿದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-meity-meta-whatsapp-ai-assistants-4.jpg" alt="ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಪರದೆಯ ಮೇಲೆ WhatsApp ಆ್ಯಪ್" loading="lazy" decoding="async"><figcaption>ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಪರದೆಯ ಮೇಲೆ WhatsApp ಆ್ಯಪ್. <a href="https://commons.wikimedia.org/wiki/File:Whatsapp_app_icon_on_smartphone_screen_(perspective_render)_(49897226177).jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Yuri Samoilov / Wikimedia Commons (CC BY 2.0)</a></figcaption></figure>
 
 ## ಬಳಕೆದಾರರಿಗೆ ಇದರ ಅರ್ಥ
 

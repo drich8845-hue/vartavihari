@@ -13,6 +13,8 @@ tags:
 ---
 ಚಳಿಯ ಮುಂಜಾನೆ, ದೇವಾಲಯದ ಗಂಟೆಯ ನಾದ, ಬಿಸಿ ಬಿಸಿ ಹುಗ್ಗಿಯ ಘಮ — ಕರ್ನಾಟಕದ ಅನೇಕ ಊರುಗಳಲ್ಲಿ ಡಿಸೆಂಬರ್ ಮಧ್ಯಭಾಗದಿಂದ ಕಾಣುವ ದೃಶ್ಯವಿದು. ಇದು **ಧನುರ್ಮಾಸ**ದ ಆರಂಭದ ಸೂಚನೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-16-dhanurmasa-significance-2.jpg" alt="ಬಾಳೆ ಎಲೆಯ ಮೇಲೆ ಹುಗ್ಗಿ (ಪೊಂಗಲ್)" loading="lazy" decoding="async"><figcaption>ಬಾಳೆ ಎಲೆಯ ಮೇಲೆ ಹುಗ್ಗಿ (ಪೊಂಗಲ್) — ಧನುರ್ಮಾಸದ ಮುಂಜಾನೆ ಪೂಜೆಯ ಪ್ರಮುಖ ನೈವೇದ್ಯ. <a href="https://commons.wikimedia.org/wiki/File:Aesthetic_Ven_Pongal.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Thamizhpparithi Maari / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಧನುರ್ಮಾಸ ಎಂದರೇನು?
 
 ಸೂರ್ಯನು **ಧನು ರಾಶಿ**ಯನ್ನು ಪ್ರವೇಶಿಸುವ ದಿನದಿಂದ (ಧನು ಸಂಕ್ರಮಣ) **ಮಕರ ಸಂಕ್ರಾಂತಿ**ಯವರೆಗಿನ ಸುಮಾರು ಒಂದು ತಿಂಗಳ ಅವಧಿಯನ್ನು ಧನುರ್ಮಾಸ ಎನ್ನುತ್ತಾರೆ. ಸೌರಮಾನ ಲೆಕ್ಕದ ಈ ಮಾಸ ಸಾಮಾನ್ಯವಾಗಿ ಡಿಸೆಂಬರ್ ಮಧ್ಯದಿಂದ ಜನವರಿ ಮಧ್ಯದವರೆಗೆ ಇರುತ್ತದೆ.
@@ -23,6 +25,8 @@ tags:
 
 ಧನುರ್ಮಾಸದಲ್ಲಿ ದೇವಾಲಯಗಳಲ್ಲಿ ಸೂರ್ಯೋದಯಕ್ಕೂ ಮುನ್ನವೇ ವಿಶೇಷ ಪೂಜೆ ನಡೆಯುತ್ತದೆ. ವಿಶೇಷವಾಗಿ ವಿಷ್ಣು ಮತ್ತು ಕೃಷ್ಣ ದೇವಾಲಯಗಳಲ್ಲಿ — ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣ ಮಠ ಸೇರಿದಂತೆ — ಈ ಮುಂಜಾನೆಯ ಆರಾಧನೆಗೆ ಭಕ್ತರು ಚಳಿಯನ್ನೂ ಲೆಕ್ಕಿಸದೆ ಸೇರುತ್ತಾರೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-16-dhanurmasa-significance-3.jpg" alt="ಮುಂಜಾನೆ ಮನೆಯ ಮುಂದೆ ಹಾಕುವ ಬಣ್ಣದ ರಂಗೋಲಿ" loading="lazy" decoding="async"><figcaption>ಮುಂಜಾನೆ ಮನೆಯ ಮುಂದೆ ಹಾಕುವ ಬಣ್ಣದ ರಂಗೋಲಿ. <a href="https://commons.wikimedia.org/wiki/File:Rangoli_Kolam.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Kmurugesan / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಹುಗ್ಗಿ ನೈವೇದ್ಯ
 
 ಹೆಸರುಬೇಳೆ ಮತ್ತು ಅಕ್ಕಿಯಿಂದ ಮಾಡುವ **ಹುಗ್ಗಿ** (ಪೊಂಗಲ್) ಧನುರ್ಮಾಸದ ಪ್ರಮುಖ ನೈವೇದ್ಯ. ಖಾರದ ಹುಗ್ಗಿ ಮತ್ತು ಬೆಲ್ಲದ ಸಿಹಿ ಹುಗ್ಗಿ ಎರಡನ್ನೂ ಅರ್ಪಿಸುವ ಪದ್ಧತಿ ಇದೆ. ಚಳಿಗಾಲದಲ್ಲಿ ದೇಹಕ್ಕೆ ಶಕ್ತಿ ಮತ್ತು ಉಷ್ಣತೆ ಕೊಡುವ ಆಹಾರ ಎಂಬ ಆರೋಗ್ಯ ದೃಷ್ಟಿಯೂ ಇದರ ಹಿಂದಿದೆ.
@@ -30,6 +34,8 @@ tags:
 ## ಆಂಡಾಳ್ ಮತ್ತು ತಿರುಪ್ಪಾವೈ
 
 ಶ್ರೀವೈಷ್ಣವ ಸಂಪ್ರದಾಯದಲ್ಲಿ ಧನುರ್ಮಾಸ ಆಂಡಾಳ್ (ಗೋದಾದೇವಿ)ಗೆ ಸಂಬಂಧಿಸಿದ್ದು. ಆಕೆ ರಚಿಸಿದ 30 ಪಾಶುರಗಳ **ತಿರುಪ್ಪಾವೈ**ಯನ್ನು ಮಾಸದ ಪ್ರತಿದಿನ ಒಂದೊಂದರಂತೆ ಪಠಿಸಲಾಗುತ್ತದೆ. ಮೇಲುಕೋಟೆಯಂತಹ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಈ ಆಚರಣೆ ವಿಶೇಷ ಮಹತ್ವ ಪಡೆದಿದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-16-dhanurmasa-significance-4.jpg" alt="ಉಡುಪಿ ಶ್ರೀ ಕೃಷ್ಣ ಮಠದ ಮುಂಭಾಗದ ರಥಬೀದಿ" loading="lazy" decoding="async"><figcaption>ಉಡುಪಿ ಶ್ರೀ ಕೃಷ್ಣ ಮಠದ ಮುಂಭಾಗದ ರಥಬೀದಿ. <a href="https://commons.wikimedia.org/wiki/File:Udupi_Sri_Krishna_Matha,_Udupi,_Karnataka,_India_(2014).jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: alexrudd / Wikimedia Commons (CC BY-SA 2.0)</a></figcaption></figure>
 
 ## ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ವಿರಾಮ ಏಕೆ?
 

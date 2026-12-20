@@ -18,11 +18,15 @@ sources:
 ---
 ತುಂಗಭದ್ರಾ ನದಿಯ ದಡದಲ್ಲಿ, ಬಂಡೆಗಲ್ಲುಗಳ ನಡುವೆ ಹರಡಿಕೊಂಡಿರುವ **ಹಂಪಿ** ಕರ್ನಾಟಕದ ಹೆಮ್ಮೆ. ಒಂದು ಕಾಲದಲ್ಲಿ ಜಗತ್ತಿನ ಅತ್ಯಂತ ಶ್ರೀಮಂತ ನಗರಗಳಲ್ಲಿ ಒಂದೆಂದು ಹೆಸರಾಗಿದ್ದ ಈ ತಾಣ, ಇಂದು ಪ್ರಪಂಚದಾದ್ಯಂತದ ಪ್ರವಾಸಿಗರನ್ನು ಸೆಳೆಯುತ್ತಿದೆ.
 
+<figure class="inline-fig"><img src="/images/2026-12-18-hampi-vijayanagara-heritage-2.jpg" alt="ಹಂಪಿಯ ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ ಸಂಕೀರ್ಣದ ಕೊಳದ ಬಳಿಯ ಗುಡಿ" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ ಸಂಕೀರ್ಣದ ಕೊಳದ ಬಳಿಯ ಗುಡಿ. <a href="https://commons.wikimedia.org/wiki/File:Virupaksha_-_Shrines_at_Tank_-_2.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ingo Mehling / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಇತಿಹಾಸದ ಒಂದು ನೋಟ
 
 ಹಂಪಿ **ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿ**ಯಾಗಿತ್ತು. ಕ್ರಿ.ಶ. 1336ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಈ ಸಾಮ್ರಾಜ್ಯ, ಕೃಷ್ಣದೇವರಾಯನಂತಹ ಪ್ರಸಿದ್ಧ ಅರಸರ ಕಾಲದಲ್ಲಿ ಕಲೆ, ಸಾಹಿತ್ಯ ಮತ್ತು ವ್ಯಾಪಾರದಲ್ಲಿ ಉತ್ತುಂಗಕ್ಕೇರಿತು. 1565ರ ಯುದ್ಧದ ನಂತರ ನಗರ ಲೂಟಿಗೊಳಗಾಗಿ ಪಾಳುಬಿತ್ತು.
 
 **1986ರಲ್ಲಿ** ಯುನೆಸ್ಕೋ "ಹಂಪಿಯ ಸ್ಮಾರಕಗಳ ಸಮೂಹ"ವನ್ನು **ವಿಶ್ವ ಪರಂಪರೆ ತಾಣ** ಎಂದು ಘೋಷಿಸಿತು. ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ ಇಲಾಖೆಯ ಪ್ರಕಾರ ಇಲ್ಲಿ 1,600ಕ್ಕೂ ಹೆಚ್ಚು ಸ್ಮಾರಕಗಳ ಅವಶೇಷಗಳಿವೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-18-hampi-vijayanagara-heritage-3.jpg" alt="ರಾಣಿವಾಸದ ಆವರಣದಲ್ಲಿರುವ ಕಮಲ ಮಹಲ್ (ಲೋಟಸ್ ಮಹಲ್)" loading="lazy" decoding="async"><figcaption>ರಾಣಿವಾಸದ ಆವರಣದಲ್ಲಿರುವ ಕಮಲ ಮಹಲ್ (ಲೋಟಸ್ ಮಹಲ್) <a href="https://commons.wikimedia.org/wiki/File:Lotus_Mahal_Pavilion.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Balajiworld / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## ನೋಡಲೇಬೇಕಾದ ಸ್ಥಳಗಳು
 
@@ -37,6 +41,8 @@ sources:
 - **ಉಗ್ರ ನರಸಿಂಹ** ಮತ್ತು **ಬಡವಿ ಲಿಂಗ** — ಏಕಶಿಲಾ ಮೂರ್ತಿಗಳು
 - **ಹಂಪಿ ಬಜಾರ್** — ಒಂದು ಕಾಲದ ವ್ಯಾಪಾರ ಬೀದಿ
 - **ಹೇಮಕೂಟ ಬೆಟ್ಟ** ಮತ್ತು **ಮಾತಂಗ ಬೆಟ್ಟ** — ಸೂರ್ಯೋದಯ, ಸೂರ್ಯಾಸ್ತ ವೀಕ್ಷಣೆಗೆ
+
+<figure class="inline-fig"><img src="/images/2026-12-18-hampi-vijayanagara-heritage-4.jpg" alt="ಹಂಪಿಯ ಭೂಗತ ಶಿವ ದೇವಾಲಯದ ಗೋಪುರ" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ಭೂಗತ ಶಿವ ದೇವಾಲಯದ ಗೋಪುರ. <a href="https://commons.wikimedia.org/wiki/File:Hampi_-_Underground_Shive_Temple_-_Gopuram.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ingo Mehling / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ಪ್ರವಾಸಕ್ಕೆ ಸಲಹೆಗಳು
 
