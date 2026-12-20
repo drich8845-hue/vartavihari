@@ -1,5 +1,5 @@
 ---
-title: WhatsApp, Telegram ಬಳಕೆದಾರರೇ ಗಮನಿಸಿ: 'ಸಿಮ್ ಬೈಂಡಿಂಗ್' ನಿಯಮ ಸಡಿಲ — ಜನವರಿ 1ರಿಂದ ಏನು ಬದಲಾಗುತ್ತದೆ?
+title: ಜನವರಿ 1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ? "ಸಿಮ್ ಬೈಂಡಿಂಗ್" ನಿಯಮ ಸಡಿಲ — ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕಾದ್ದು
 date: 2026-12-19T03:40:46.602Z
 category: tech
 image: /images/2026-12-19-sim-binding-messaging-apps-rules.jpg

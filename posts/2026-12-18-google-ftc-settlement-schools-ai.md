@@ -1,5 +1,5 @@
 ---
-title: ಮಕ್ಕಳ ಗೌಪ್ಯತೆ ಪ್ರಕರಣ: 100 ಕೋಟಿ ಡಾಲರ್ ದಂಡಕ್ಕೆ Google ಒಪ್ಪಿಗೆ; ಶಾಲೆಗಳು, ಪೋಷಕರು Search ನಲ್ಲಿ AI ಆಫ್ ಮಾಡಬಹುದು
+title: 100 ಕೋಟಿ ಡಾಲರ್ ದಂಡಕ್ಕೆ ಒಪ್ಪಿದ Google! ಮಕ್ಕಳ ಗೌಪ್ಯತೆ ಪ್ರಕರಣ — ಇನ್ನು ಶಾಲೆಗಳು, ಪೋಷಕರು Search ನಲ್ಲಿ AI ಆಫ್ ಮಾಡಬಹುದು
 date: 2026-12-18T18:00:00+05:30
 category: tech
 image: /images/2026-12-18-google-ftc-settlement-schools-ai.jpg

@@ -1,5 +1,5 @@
 ---
-title: WhatsApp ನಲ್ಲಿ ಇತರ AI ಸಹಾಯಕರಿಗೆ ನಿರ್ಬಂಧ: Meta ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಕೇಂದ್ರ ಐಟಿ ಸಚಿವಾಲಯ ಸಿದ್ಧತೆ
+title: WhatsApp ನಲ್ಲಿ ChatGPT ಏಕೆ ಇಲ್ಲ? Meta ನಿರ್ಬಂಧದ ಬಗ್ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಮುಂದಾದ ಕೇಂದ್ರ ಸರ್ಕಾರ
 date: 2026-12-18T19:00:00+05:30
 category: news
 image: /images/2026-12-18-meity-meta-whatsapp-ai-assistants.jpg

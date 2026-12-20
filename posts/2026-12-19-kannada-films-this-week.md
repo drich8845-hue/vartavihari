@@ -1,5 +1,5 @@
 ---
-title: ಈ ವಾರ ತೆರೆಗೆ ಬರುತ್ತಿರುವ ಕನ್ನಡ ಸಿನಿಮಾಗಳು
+title: ಈ ವಾರಾಂತ್ಯ ಯಾವ ಕನ್ನಡ ಸಿನಿಮಾ ನೋಡ್ತೀರಾ? ತೆರೆಗೆ ಬಂದ 4 ಹೊಸ ಚಿತ್ರಗಳ ಪಟ್ಟಿ
 date: 2026-12-19T03:40:46.597Z
 category: entertainment
 image: /images/2026-12-19-kannada-films-this-week.jpg

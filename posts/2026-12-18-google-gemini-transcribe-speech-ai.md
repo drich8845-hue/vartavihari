@@ -1,5 +1,5 @@
 ---
-title: 93 ಭಾಷೆಗಳಲ್ಲಿ ಮಾತನ್ನು ಅಕ್ಷರಕ್ಕೆ ಇಳಿಸುವ Google ನ ಹೊಸ AI: Gemini Transcribe ಏನು ಮಾಡುತ್ತದೆ?
+title: ನೀವು ಮಾತನಾಡಿದ್ದನ್ನು ತಕ್ಷಣ ಅಕ್ಷರವಾಗಿಸುವ AI! 93 ಭಾಷೆಗಳ Google Gemini Transcribe — ಕನ್ನಡಕ್ಕೆ ಏನು?
 date: 2026-12-18T19:45:00+05:30
 category: tech
 image: /images/2026-12-18-google-gemini-transcribe-speech-ai.jpg
