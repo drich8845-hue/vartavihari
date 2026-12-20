@@ -1,5 +1,5 @@
 ---
-title: AI ಅಭಿವೃದ್ಧಿಯೇ "ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಚಟುವಟಿಕೆ"! OpenAI, Google, Meta ವಿರುದ್ಧ ಅಮೆರಿಕದ 4 ರಾಜ್ಯಗಳ ದಾವೆ
+title: AI Lawsuit: AI ಅಭಿವೃದ್ಧಿಯೇ "ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಚಟುವಟಿಕೆ"! OpenAI, Google, Meta ವಿರುದ್ಧ ಅಮೆರಿಕದ 4 ರಾಜ್ಯಗಳ ದಾವೆ
 date: 2026-12-18T17:00:00+05:30
 category: tech
 image: /images/2026-12-18-us-states-sue-ai-companies.jpg
@@ -8,6 +8,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Federal_Building_and_U.S._
 image_alt: ರೋಡ್ ಐಲ್ಯಾಂಡ್‌ನ ಪ್ರಾವಿಡೆನ್ಸ್‌ನಲ್ಲಿರುವ ಅಮೆರಿಕದ ಫೆಡರಲ್ ಕಟ್ಟಡ ಮತ್ತು ನ್ಯಾಯಾಲಯ
 summary: ಅತ್ಯಾಧುನಿಕ AI ಮಾದರಿಗಳ ಅಭಿವೃದ್ಧಿ "ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಚಟುವಟಿಕೆ" ಎಂದು ವಾದಿಸಿ, ಅಮೆರಿಕದ ನಾಲ್ಕು ರಾಜ್ಯಗಳು OpenAI, Anthropic, Google, Meta ಸೇರಿದಂತೆ ಪ್ರಮುಖ AI ಕಂಪನಿಗಳ ವಿರುದ್ಧ ಫೆಡರಲ್ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ದಾವೆ ಹೂಡಿವೆ.
 tags:
+  - AI Lawsuit
   - AI
   - ಕಾನೂನು
   - ಅಮೆರಿಕ

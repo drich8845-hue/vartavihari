@@ -1,5 +1,5 @@
 ---
-title: WhatsApp ನಲ್ಲಿ ChatGPT ಏಕೆ ಇಲ್ಲ? Meta ನಿರ್ಬಂಧದ ಬಗ್ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಮುಂದಾದ ಕೇಂದ್ರ ಸರ್ಕಾರ
+title: WhatsApp AI Chatbots: WhatsApp ನಲ್ಲಿ ChatGPT ಏಕೆ ಇಲ್ಲ? Meta ನಿರ್ಬಂಧದ ಬಗ್ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಮುಂದಾದ ಕೇಂದ್ರ ಸರ್ಕಾರ
 date: 2026-12-18T19:00:00+05:30
 category: news
 image: /images/2026-12-18-meity-meta-whatsapp-ai-assistants.jpg
@@ -7,6 +7,7 @@ image_ai: true
 image_alt: ಚಾಟ್ ಫೋನ್ ಮೇಲೆ ಬೀಗ ಹಾಕಿದ ಗೇಟ್, ಹೊರಗೆ ಕಾಯುತ್ತಿರುವ AI ರೋಬೋಟ್‌ಗಳು — ಸಾಂಕೇತಿಕ ಚಿತ್ರ
 summary: WhatsApp ನಲ್ಲಿ ChatGPT ಯಂತಹ ಇತರ ಕಂಪನಿಗಳ AI ಸಹಾಯಕರಿಗೆ ನಿರ್ಬಂಧ ಹೇರಿರುವ ನೀತಿಯ ಬಗ್ಗೆ ವಿವರಣೆ ಕೇಳಲು ಕೇಂದ್ರ ಐಟಿ ಸಚಿವಾಲಯ Meta ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಮುಂದಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ.
 tags:
+  - WhatsApp AI Chatbots
   - WhatsApp
   - Meta
   - AI
