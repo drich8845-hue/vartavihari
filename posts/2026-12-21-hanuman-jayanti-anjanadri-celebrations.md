@@ -47,6 +47,18 @@ sources:
 
 <figure class="inline-fig"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-2.jpg" alt="ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದಿಂದ ಕಾಣುವ ಹಂಪಿಯ ಬಂಡೆಗುಡ್ಡಗಳು, ತುಂಗಭದ್ರಾ ನದಿ ಮತ್ತು ಹಸಿರು ಗದ್ದೆಗಳು" loading="lazy" decoding="async"><figcaption>ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದ ತುದಿಯಿಂದ ಕಾಣುವ ತುಂಗಭದ್ರಾ ಕಣಿವೆ ಮತ್ತು ಹಂಪಿಯ ಬಂಡೆಗುಡ್ಡಗಳು <a href="https://commons.wikimedia.org/wiki/File:HBPA_C_8216_Tungabhadra_Virupaksha_from_Anjanadri_Hill.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: VasuVR / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
+<figure class="inline-fig"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-9.jpg" alt="ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದ ತುದಿಯಲ್ಲಿರುವ ಕೇಸರಿ ಬಣ್ಣದ ಆಂಜನೇಯ ದೇವಾಲಯ, ಪಕ್ಕದಲ್ಲಿ ಕಾಣುವ ತುಂಗಭದ್ರಾ ನದಿ" loading="lazy" decoding="async"><figcaption>ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದ ಮೇಲಿನ ಆಂಜನೇಯ ದೇವಾಲಯ; ಎಡಕ್ಕೆ ತುಂಗಭದ್ರಾ ನದಿ <a href="https://commons.wikimedia.org/wiki/File:Anjanadri_Hanuman_shrine_Hampi._Birth_place_of_Lord_Hanuman.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Rama Warrier / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
+## ಹಂಪಿಯ ಶಿಲ್ಪಗಳಲ್ಲಿ ಹನುಮಂತ: 500 ವರ್ಷಗಳ ಹಳೆಯ ಮೂಲ ಕೆತ್ತನೆಗಳು
+
+ಕಿಷ್ಕಿಂಧೆಯ ನೆಲವಾದ ಹಂಪಿಯಲ್ಲಿ ವಿಜಯನಗರ ಕಾಲದ (15–16ನೇ ಶತಮಾನ) ಶಿಲ್ಪಿಗಳು ಹನುಮಂತನನ್ನು ನೂರಾರು ಕಡೆ ಕಲ್ಲಿನಲ್ಲಿ ಕೆತ್ತಿದ್ದಾರೆ. ಇಂದಿಗೂ ಅವು ಅಲ್ಲೇ ಇವೆ, ಕೆಲವಕ್ಕೆ ಭಕ್ತರು ನಿತ್ಯ ಕುಂಕುಮ–ಹೂವು ಅರ್ಪಿಸುತ್ತಾರೆ. ಅವುಗಳಲ್ಲಿ ಕೆಲವು:
+
+<figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-6.jpg" alt="ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದ ಬಾಗಿಲ ಬಳಿ ಕೈ ಎತ್ತಿ ನಿಂತ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ, ಪಾದದ ಬಳಿ ಭಕ್ತರು ಇಟ್ಟ ಹೂವುಗಳು" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದ ಗರ್ಭಗುಡಿಯ ಬಾಗಿಲ ಹೊರಗಿರುವ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ, 15–16ನೇ ಶತಮಾನ <a href="https://commons.wikimedia.org/wiki/File:15th-16th_century_Madhava_Ranga_temple_colossal_Hanuman_standing_with_waist_dagger_over_a_demon,_Hampi_Hindu_monuments_Karnataka.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
+<figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-7.jpg" alt="ಹಂಪಿಯ ಉದ್ದಾನ ವೀರಭದ್ರ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಕುಂಕುಮ ಹಚ್ಚಿ ಪೂಜಿಸಲಾಗುವ ಹನುಮಂತನ ಉಬ್ಬು ಶಿಲ್ಪ" loading="lazy" decoding="async"><figcaption>ಉದ್ದಾನ ವೀರಭದ್ರ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಇಂದಿಗೂ ಪೂಜೆಗೊಳ್ಳುವ ಹನುಮಂತನ ಉಬ್ಬು ಶಿಲ್ಪ, ಹಂಪಿ <a href="https://commons.wikimedia.org/wiki/File:Hampi_-_Uddana_Veerabhadra_Temple_-_Hanuman_-_2.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ingo Mehling / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
+<figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-8.jpg" alt="ಹಂಪಿಯ ವಿಠ್ಠಲ ದೇವಾಲಯದ ಕಲ್ಲಿನ ಕಂಬದ ಮೇಲಿನ ಹನುಮಂತನ ಕೆತ್ತನೆ" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ವಿಠ್ಠಲ ದೇವಾಲಯದ ಕಂಬದ ಮೇಲೆ ರಾಮಾಯಣ ಶಿಲ್ಪಗಳ ನಡುವೆ ಹನುಮಂತ <a href="https://commons.wikimedia.org/wiki/File:15th-16th_century_Vaishnavism_Vitthala_temple_Chiranjeevi_Hanuman_Ramayana,_Hampi_Hindu_monuments_Karnataka.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 ## ಹಂಪಿಯ ಯಂತ್ರೋದ್ಧಾರಕ ಆಂಜನೇಯ
 
 ಅಂಜನಾದ್ರಿಯ ಎದುರು ದಂಡೆಯಲ್ಲಿ, ತುಂಗಭದ್ರಾ ತೀರದ ಗುಡ್ಡದ ಮೇಲೆ **ಯಂತ್ರೋದ್ಧಾರಕ ಆಂಜನೇಯ ದೇವಾಲಯ** (ಪ್ರಾಣದೇವರ ಗುಡಿ) ಇದೆ. ವಿಜಯನಗರ ಕಾಲದ ಮಹಾನ್ ಯತಿ **ವ್ಯಾಸತೀರ್ಥರು** ಇಲ್ಲಿನ ವಿಗ್ರಹ ಪ್ರತಿಷ್ಠಾಪಿಸಿದರು ಎಂಬ ಉಲ್ಲೇಖವಿದೆ. ಬಂಡೆಯ ಮೇಲೆ ಷಟ್ಕೋನ ಯಂತ್ರದೊಳಗೆ ಪದ್ಮಾಸನದಲ್ಲಿ ಕುಳಿತ ಆಂಜನೇಯ, ಸುತ್ತ ಪರಸ್ಪರ ಬಾಲ ಹಿಡಿದ 12 ಕಪಿಗಳ ಕೆತ್ತನೆ ಇಲ್ಲಿನ ವಿಶೇಷ. ರಾಮ–ಹನುಮರು ಮೊದಲ ಬಾರಿ ಭೇಟಿಯಾದದ್ದು ಈ ಪ್ರದೇಶದಲ್ಲೇ ಎಂಬುದು ಸ್ಥಳೀಯ ಐತಿಹ್ಯ. ಅಂಜನಾದ್ರಿಗೆ ಬರುವ ಅನೇಕ ಭಕ್ತರು ಹಂಪಿಯ ಈ ಕ್ಷೇತ್ರಕ್ಕೂ ಭೇಟಿ ನೀಡುತ್ತಾರೆ.
