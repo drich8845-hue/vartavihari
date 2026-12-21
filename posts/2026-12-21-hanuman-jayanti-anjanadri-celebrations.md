@@ -3,10 +3,10 @@ title: Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರ�
 date: 2026-12-21T17:34:29.244Z
 category: culture
 featured_until: 2026-12-22
-image: /images/2026-12-21-hanuman-jayanti-anjanadri-celebrations.jpg
-image_credit: ಚಿತ್ರ: Ashutosh Agrawal / Wikimedia Commons (CC BY-SA 3.0)
-image_alt: ಕೊಪ್ಪಳ ಜಿಲ್ಲೆಯ ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದ ತುದಿಯಲ್ಲಿರುವ ಆಂಜನೇಯ ದೇವಾಲಯ ಮತ್ತು ಕೇಸರಿ ಧ್ವಜ
-image_source: https://commons.wikimedia.org/wiki/File:Birthplace_of_God_Hanuman_at_Anjaneya_hill.jpg
+image: /images/2026-12-21-hanuman-jayanti-cover.jpg
+image_credit: ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)
+image_alt: ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದಲ್ಲಿ ಕೈ ಎತ್ತಿ ನಿಂತ ವಿಜಯನಗರ ಕಾಲದ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ; ಪಾದದ ಬಳಿ ಭಕ್ತರು ಅರ್ಪಿಸಿದ ಹೂವುಗಳು
+image_source: https://commons.wikimedia.org/wiki/File:15th-16th_century_Madhava_Ranga_temple_colossal_Hanuman_standing_with_waist_dagger_over_a_demon,_Hampi_Hindu_monuments_Karnataka.jpg
 summary: ಡಿಸೆಂಬರ್ 22, ಮಂಗಳವಾರ ಕರ್ನಾಟಕದಲ್ಲಿ ಹನುಮ ಜಯಂತಿ (ಹನುಮದ್ ವ್ರತ). ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದಲ್ಲಿ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆಗೆ 1.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಭಕ್ತರ ನಿರೀಕ್ಷೆ. ಹಬ್ಬದ ಆಚರಣೆ ಮತ್ತು ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳ ವಿವರ.
 tags:
   - Hanuman Jayanti 2026
@@ -52,8 +52,6 @@ sources:
 ## ಹಂಪಿಯ ಶಿಲ್ಪಗಳಲ್ಲಿ ಹನುಮಂತ: 500 ವರ್ಷಗಳ ಹಳೆಯ ಮೂಲ ಕೆತ್ತನೆಗಳು
 
 ಕಿಷ್ಕಿಂಧೆಯ ನೆಲವಾದ ಹಂಪಿಯಲ್ಲಿ ವಿಜಯನಗರ ಕಾಲದ (15–16ನೇ ಶತಮಾನ) ಶಿಲ್ಪಿಗಳು ಹನುಮಂತನನ್ನು ನೂರಾರು ಕಡೆ ಕಲ್ಲಿನಲ್ಲಿ ಕೆತ್ತಿದ್ದಾರೆ. ಇಂದಿಗೂ ಅವು ಅಲ್ಲೇ ಇವೆ, ಕೆಲವಕ್ಕೆ ಭಕ್ತರು ನಿತ್ಯ ಕುಂಕುಮ–ಹೂವು ಅರ್ಪಿಸುತ್ತಾರೆ. ಅವುಗಳಲ್ಲಿ ಕೆಲವು:
-
-<figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-6.jpg" alt="ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದ ಬಾಗಿಲ ಬಳಿ ಕೈ ಎತ್ತಿ ನಿಂತ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ, ಪಾದದ ಬಳಿ ಭಕ್ತರು ಇಟ್ಟ ಹೂವುಗಳು" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದ ಗರ್ಭಗುಡಿಯ ಬಾಗಿಲ ಹೊರಗಿರುವ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ, 15–16ನೇ ಶತಮಾನ <a href="https://commons.wikimedia.org/wiki/File:15th-16th_century_Madhava_Ranga_temple_colossal_Hanuman_standing_with_waist_dagger_over_a_demon,_Hampi_Hindu_monuments_Karnataka.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 <figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-7.jpg" alt="ಹಂಪಿಯ ಉದ್ದಾನ ವೀರಭದ್ರ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಕುಂಕುಮ ಹಚ್ಚಿ ಪೂಜಿಸಲಾಗುವ ಹನುಮಂತನ ಉಬ್ಬು ಶಿಲ್ಪ" loading="lazy" decoding="async"><figcaption>ಉದ್ದಾನ ವೀರಭದ್ರ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಇಂದಿಗೂ ಪೂಜೆಗೊಳ್ಳುವ ಹನುಮಂತನ ಉಬ್ಬು ಶಿಲ್ಪ, ಹಂಪಿ <a href="https://commons.wikimedia.org/wiki/File:Hampi_-_Uddana_Veerabhadra_Temple_-_Hanuman_-_2.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ingo Mehling / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 

@@ -345,10 +345,15 @@ function homePage(posts) {
   const otherOld = others.filter((p) => !todays.includes(p));
   const photoFirst = (list) => [...list.filter((p) => p.image), ...list.filter((p) => !p.image)];
   const second = [...photoFirst(otherToday), ...photoFirst(otherOld)].slice(0, 2);
+  // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
+  const tbTop = todaysSorted[0];
+  const tbPhoto = tbTop && tbTop.image ? `<a class="tb-photo" href="${tbTop.url}" aria-hidden="true" tabindex="-1">${cover(tbTop, "r-16x9 eager")}</a>` : "";
   const headlineBar = todaysSorted.length
-    ? `<section class="today-bar" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
+    ? `<section class="today-bar${tbPhoto ? " has-photo" : ""}" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
+  ${tbPhoto}<div class="tb-main">
   <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(news[0].date)}</span></div>
   <ol class="tb-list">${todaysSorted.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ol>
+  </div>
 </section>`
     : "";
   const latest = posts.slice(0, 6);
