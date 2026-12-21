@@ -3,10 +3,9 @@ title: Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರ�
 date: 2026-12-21T17:34:29.244Z
 category: culture
 featured_until: 2026-12-22
-image: /images/2026-12-21-hanuman-jayanti-cover.jpg
-image_credit: ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)
-image_alt: ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದಲ್ಲಿ ಕೈ ಎತ್ತಿ ನಿಂತ ವಿಜಯನಗರ ಕಾಲದ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ; ಪಾದದ ಬಳಿ ಭಕ್ತರು ಅರ್ಪಿಸಿದ ಹೂವುಗಳು
-image_source: https://commons.wikimedia.org/wiki/File:15th-16th_century_Madhava_Ranga_temple_colossal_Hanuman_standing_with_waist_dagger_over_a_demon,_Hampi_Hindu_monuments_Karnataka.jpg
+image: /images/2026-12-21-hanuman-jayanti-cover-2.jpg
+image_credit: ಸಂಗ್ರಹ ಚಿತ್ರ
+image_alt: ಹೂವಿನ ಹಾರಗಳಿಂದ ಅಲಂಕೃತ, ಗದೆ ಹಿಡಿದು ಅಭಯ ಮುದ್ರೆಯಲ್ಲಿ ನಿಂತ ಆಂಜನೇಯ ಸ್ವಾಮಿಯ ಅಲಂಕಾರ
 summary: ಡಿಸೆಂಬರ್ 22, ಮಂಗಳವಾರ ಕರ್ನಾಟಕದಲ್ಲಿ ಹನುಮ ಜಯಂತಿ (ಹನುಮದ್ ವ್ರತ). ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದಲ್ಲಿ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆಗೆ 1.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಭಕ್ತರ ನಿರೀಕ್ಷೆ. ಹಬ್ಬದ ಆಚರಣೆ ಮತ್ತು ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳ ವಿವರ.
 tags:
   - Hanuman Jayanti 2026
@@ -53,6 +52,8 @@ sources:
 
 ಕಿಷ್ಕಿಂಧೆಯ ನೆಲವಾದ ಹಂಪಿಯಲ್ಲಿ ವಿಜಯನಗರ ಕಾಲದ (15–16ನೇ ಶತಮಾನ) ಶಿಲ್ಪಿಗಳು ಹನುಮಂತನನ್ನು ನೂರಾರು ಕಡೆ ಕಲ್ಲಿನಲ್ಲಿ ಕೆತ್ತಿದ್ದಾರೆ. ಇಂದಿಗೂ ಅವು ಅಲ್ಲೇ ಇವೆ, ಕೆಲವಕ್ಕೆ ಭಕ್ತರು ನಿತ್ಯ ಕುಂಕುಮ–ಹೂವು ಅರ್ಪಿಸುತ್ತಾರೆ. ಅವುಗಳಲ್ಲಿ ಕೆಲವು:
 
+<figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-6.jpg" alt="ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದ ಬಾಗಿಲ ಬಳಿ ಕೈ ಎತ್ತಿ ನಿಂತ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ, ಪಾದದ ಬಳಿ ಭಕ್ತರು ಇಟ್ಟ ಹೂವುಗಳು" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದ ಗರ್ಭಗುಡಿಯ ಬಾಗಿಲ ಹೊರಗಿರುವ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ, 15–16ನೇ ಶತಮಾನ <a href="https://commons.wikimedia.org/wiki/File:15th-16th_century_Madhava_Ranga_temple_colossal_Hanuman_standing_with_waist_dagger_over_a_demon,_Hampi_Hindu_monuments_Karnataka.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
+
 <figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-7.jpg" alt="ಹಂಪಿಯ ಉದ್ದಾನ ವೀರಭದ್ರ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಕುಂಕುಮ ಹಚ್ಚಿ ಪೂಜಿಸಲಾಗುವ ಹನುಮಂತನ ಉಬ್ಬು ಶಿಲ್ಪ" loading="lazy" decoding="async"><figcaption>ಉದ್ದಾನ ವೀರಭದ್ರ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಇಂದಿಗೂ ಪೂಜೆಗೊಳ್ಳುವ ಹನುಮಂತನ ಉಬ್ಬು ಶಿಲ್ಪ, ಹಂಪಿ <a href="https://commons.wikimedia.org/wiki/File:Hampi_-_Uddana_Veerabhadra_Temple_-_Hanuman_-_2.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ingo Mehling / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 <figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-8.jpg" alt="ಹಂಪಿಯ ವಿಠ್ಠಲ ದೇವಾಲಯದ ಕಲ್ಲಿನ ಕಂಬದ ಮೇಲಿನ ಹನುಮಂತನ ಕೆತ್ತನೆ" loading="lazy" decoding="async"><figcaption>ಹಂಪಿಯ ವಿಠ್ಠಲ ದೇವಾಲಯದ ಕಂಬದ ಮೇಲೆ ರಾಮಾಯಣ ಶಿಲ್ಪಗಳ ನಡುವೆ ಹನುಮಂತ <a href="https://commons.wikimedia.org/wiki/File:15th-16th_century_Vaishnavism_Vitthala_temple_Chiranjeevi_Hanuman_Ramayana,_Hampi_Hindu_monuments_Karnataka.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
@@ -69,6 +70,8 @@ sources:
 
 <figure class="inline-fig"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-4.jpg" alt="ಬೆಂಗಳೂರಿನ ರಾಗಿಗುಡ್ಡದ ಬಂಡೆಯಿಂದ ಕಾಣುವ ತೆಂಗಿನ ಮರಗಳ ನಡುವಿನ ದೇವಾಲಯ ಸಂಕೀರ್ಣ" loading="lazy" decoding="async"><figcaption>ರಾಗಿಗುಡ್ಡದ ಬಂಡೆಯಿಂದ ಕಾಣುವ ದೇವಾಲಯ ಸಂಕೀರ್ಣ, ಜಯನಗರ, ಬೆಂಗಳೂರು <a href="https://commons.wikimedia.org/wiki/File:Ragigudda_temple,_Bangalore_(2025)_06.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Gpkp / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
+<figure class="inline-fig tall"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-11.jpg" alt="ದೇವಾಲಯದಲ್ಲಿ ಹೂವಿನ ಹಾರಗಳಿಂದ ಅಲಂಕರಿಸಿದ ದೇವರ ಮುಂದೆ ಅರ್ಚಕರು ಪೂಜೆ ಸಲ್ಲಿಸುತ್ತಿರುವುದು" loading="lazy" decoding="async"><figcaption>ಹಬ್ಬದ ದಿನ ದೇವಾಲಯದಲ್ಲಿ ಹೂವಿನ ಅಲಂಕಾರ ಮತ್ತು ವಿಶೇಷ ಪೂಜೆ · ಸಂಗ್ರಹ ಚಿತ್ರ</figcaption></figure>
+
 ## ಕಸಾಪುರದ ನೆಟ್ಟಿಕಂಟಿ ಆಂಜನೇಯ (ಆಂಧ್ರಪ್ರದೇಶ)
 
 ಕರ್ನಾಟಕದ ಗಡಿಗೆ ಹತ್ತಿರದ ಅನಂತಪುರ ಜಿಲ್ಲೆಯ ಗುಂತಕಲ್ ಬಳಿಯ **ಕಸಾಪುರ ನೆಟ್ಟಿಕಂಟಿ ಆಂಜನೇಯಸ್ವಾಮಿ** ದೇವಾಲಯವೂ ವ್ಯಾಸರಾಜರಿಂದ ಪ್ರತಿಷ್ಠಿತ ಎಂಬ ನಂಬಿಕೆ ಇದೆ. ಹನುಮದ್ ವ್ರತದ ಅಂಗವಾಗಿ ಸೋಮವಾರವೇ ಹತ್ತಾರು ಸಾವಿರ ದೀಕ್ಷಾಧಾರಿ ಭಕ್ತರು ಇಲ್ಲಿಗೆ ಬಂದು ಸರದಿಯಲ್ಲಿ ದರ್ಶನ ಪಡೆದರು ಎಂದು ವರದಿಯಾಗಿದೆ. ಬಳ್ಳಾರಿ–ವಿಜಯನಗರ ಭಾಗದ ಅನೇಕ ಕನ್ನಡ ಭಕ್ತರಿಗೂ ಇದು ಪ್ರಿಯ ಕ್ಷೇತ್ರ.
@@ -80,6 +83,8 @@ sources:
 <figure class="inline-fig"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-5.jpg" alt="ಅಯೋಧ್ಯೆಯ ಹನುಮಾನ್‌ಗಢಿ ದೇವಾಲಯದ ಕೆಂಪು–ಹಳದಿ ಶಿಖರ" loading="lazy" decoding="async"><figcaption>ಅಯೋಧ್ಯೆಯ ಹನುಮಾನ್‌ಗಢಿ ದೇವಾಲಯ <a href="https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple,_a_major_religious_site_in_Ayodhya_utter_pradesh.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Prashant Kharote / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ಮನೆಯಲ್ಲಿ ಹನುಮದ್ ವ್ರತ ಹೇಗೆ?
+
+<figure class="inline-fig"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations-12.jpg" alt="ಬಂಡೆಯ ಮೇಲೆ ಚಿತ್ರಿಸಿದ ಆಂಜನೇಯ ಸ್ವಾಮಿಗೆ ವೀಳ್ಯದೆಲೆ ಮತ್ತು ಹೂವಿನ ಹಾರಗಳ ಅಲಂಕಾರ" loading="lazy" decoding="async"><figcaption>ಬಂಡೆಯ ಮೇಲಿನ ಆಂಜನೇಯ ಸ್ವಾಮಿಗೆ ವೀಳ್ಯದೆಲೆ, ಹೂವಿನ ಹಾರಗಳ ಅರ್ಪಣೆ · ಸಂಗ್ರಹ ಚಿತ್ರ</figcaption></figure>
 
 ಸಂಪ್ರದಾಯದ ಪ್ರಕಾರ ಬಹುತೇಕ ಮನೆಗಳಲ್ಲಿ ಹೀಗೆ ಆಚರಿಸುತ್ತಾರೆ (ಕುಟುಂಬದ ಪದ್ಧತಿಯಂತೆ ವ್ಯತ್ಯಾಸವಿರಬಹುದು):
 
