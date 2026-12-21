@@ -331,8 +331,12 @@ function homePage(posts) {
   // Weekly horoscope posts get their own box instead of competing for the lead.
   const news = posts.filter((p) => !isRashi(p));
   const topDay = news.length ? dayKey(news[0].date) : "";
-  const todays = news.filter((p) => dayKey(p.date) === topDay);
-  const rank = (p) => (p.category === "news" ? 0 : 1);
+  // A post with `featured_until: YYYY-MM-DD` stays at the very top (first headline and lead)
+  // through that IST date, even after newer days are published — e.g. a festival article.
+  const todayIST = dayKey(new Date());
+  const isFeatured = (p) => /^\d{4}-\d{2}-\d{2}$/.test(String(p.featured_until || "")) && String(p.featured_until) >= todayIST;
+  const todays = news.filter((p) => dayKey(p.date) === topDay || isFeatured(p));
+  const rank = (p) => (isFeatured(p) ? -1 : p.category === "news" ? 0 : 1);
   const todaysSorted = [...todays].sort((a, b) => rank(a) - rank(b) || b.date - a.date);
   const recent = [...todaysSorted, ...news.filter((p) => !todays.includes(p))].slice(0, Math.max(8, todays.length));
   const lead = todaysSorted.find((p) => p.image) || recent[0] || posts[0];
@@ -343,7 +347,7 @@ function homePage(posts) {
   const second = [...photoFirst(otherToday), ...photoFirst(otherOld)].slice(0, 2);
   const headlineBar = todaysSorted.length
     ? `<section class="today-bar" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
-  <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(todaysSorted[0].date)}</span></div>
+  <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(news[0].date)}</span></div>
   <ol class="tb-list">${todaysSorted.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ol>
 </section>`
     : "";
