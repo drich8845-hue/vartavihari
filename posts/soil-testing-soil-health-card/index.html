@@ -235,6 +235,8 @@ background: radial-gradient(80% 140% at 100% 0%, color-mix(in srgb, var(--c) 50%
 .prose img { border-radius: var(--radius); }
 .prose .inline-fig { margin: 28px 0; }
 .prose .inline-fig img { display: block; width: 100%; height: auto; }
+.prose .inline-fig.tall img { width: auto; max-width: 100%; max-height: 620px; margin: 0 auto; border-radius: var(--radius); }
+.prose .inline-fig.tall figcaption { text-align: center; }
 .prose .inline-fig figcaption { font-size: 14px; line-height: 1.6; color: var(--muted, #5b6478); margin-top: 8px; }
 .prose .inline-fig figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; }
