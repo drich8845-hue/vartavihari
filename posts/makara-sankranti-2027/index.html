@@ -85,6 +85,17 @@ img { max-width: 100%; display: block; }
 @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .ticker-move { animation: none; } }
 .today-bar { margin: 0 0 28px; border: 1px solid var(--line); border-top: 4px solid var(--brand); border-radius: 0 0 var(--radius) var(--radius); background: var(--paper); box-shadow: var(--shadow); }
+.today-bar.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
+.tb-photo { display: block; padding: 14px 0 14px 14px; }
+.tb-photo { min-width: 0; }
+.tb-photo .media { border-radius: var(--radius); overflow: hidden; width: 100%; height: 100%; min-height: 240px; aspect-ratio: auto; }
+.tb-photo .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tb-main { min-width: 0; }
+@media (max-width: 760px) {
+.today-bar.has-photo { grid-template-columns: 1fr; }
+.tb-photo { padding: 12px 12px 0; }
+.tb-photo .media { height: auto; min-height: 0; aspect-ratio: 16 / 9; }
+}
 .tb-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--line-2); }
 .tb-label { display: inline-flex; align-items: center; gap: 9px; background: var(--brand); color: #fff; font: 700 15px/1.4 var(--sans); padding: 5px 14px; border-radius: 3px; }
 .tb-date { color: var(--muted); font-size: 14px; font-weight: 600; }
@@ -442,7 +453,7 @@ body { font-size: 16px; }
 </aside>
 </div>
 <section class="related"><div class="sec-title" style="--c:#c25e00"><h2>ಇನ್ನಷ್ಟು ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</h2></div><div class="grid"><article class="card">
-  <a href="/posts/hanuman-jayanti-anjanadri-celebrations/"><div class="media r-16x9"><img src="/images/2026-12-21-hanuman-jayanti-anjanadri-celebrations.jpg" alt="ಕೊಪ್ಪಳ ಜಿಲ್ಲೆಯ ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದ ತುದಿಯಲ್ಲಿರುವ ಆಂಜನೇಯ ದೇವಾಲಯ ಮತ್ತು ಕೇಸರಿ ಧ್ವಜ" loading="lazy" decoding="async"></div></a>
+  <a href="/posts/hanuman-jayanti-anjanadri-celebrations/"><div class="media r-16x9"><img src="/images/2026-12-21-hanuman-jayanti-cover.jpg" alt="ಹಂಪಿಯ ಮಾಧವ (ರಂಗ) ದೇವಾಲಯದಲ್ಲಿ ಕೈ ಎತ್ತಿ ನಿಂತ ವಿಜಯನಗರ ಕಾಲದ ಬೃಹತ್ ಹನುಮಂತನ ಶಿಲ್ಪ; ಪಾದದ ಬಳಿ ಭಕ್ತರು ಅರ್ಪಿಸಿದ ಹೂವುಗಳು" loading="lazy" decoding="async"></div></a>
   <div class="card-body">
     <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
     <h3 class="h-md"><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></h3>
