@@ -13,6 +13,17 @@
     onScroll();
   }
 
+  // The home page is built when stories are published. If the newest headlines are not from
+  // today (IST), call them "latest" instead of "today's".
+  var tb = document.querySelector(".today-bar");
+  if (tb) {
+    var nowIST = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
+    if (tb.getAttribute("data-day") !== nowIST) {
+      var t = tb.querySelector(".tb-text");
+      if (t) t.textContent = "ಇತ್ತೀಚಿನ ಮುಖ್ಯಾಂಶಗಳು";
+    }
+  }
+
   document.querySelectorAll(".s-copy").forEach(function (b) {
     b.addEventListener("click", function () {
       var url = b.getAttribute("data-copy");

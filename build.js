@@ -47,6 +47,7 @@ function parseFrontMatter(raw) {
 
 const fmt = (opts) => new Intl.DateTimeFormat("kn-IN", { timeZone: "Asia/Kolkata", ...opts });
 const knDate = (d) => fmt({ day: "numeric", month: "long", year: "numeric" }).format(d);
+const dayKey = (d) => d.toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" }); // YYYY-MM-DD in IST
 const knDay = (d) => fmt({ weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(d);
 const knTime = (d) => fmt({ hour: "numeric", minute: "2-digit" }).format(d);
 
@@ -325,12 +326,27 @@ function homePage(posts) {
     write("index.html", layout({ url: "/", active: "home", body: `<p class="empty">ಶೀಘ್ರದಲ್ಲೇ ಹೊಸ ಲೇಖನಗಳು ಬರಲಿವೆ.</p>` }));
     return;
   }
-  // Lead with the newest story that has a photo (from the last 8), then prefer photo stories alongside it.
-  // Daily horoscope posts get their own box instead of competing for the lead.
-  const recent = posts.filter((p) => !isRashi(p)).slice(0, 8);
-  const lead = recent.find((p) => p.image) || posts[0];
+  // The newest publishing day's stories ("today's headlines") always take the top of the page:
+  // a headline bar, then the lead and the cards beside it. News comes first, then the rest.
+  // Weekly horoscope posts get their own box instead of competing for the lead.
+  const news = posts.filter((p) => !isRashi(p));
+  const topDay = news.length ? dayKey(news[0].date) : "";
+  const todays = news.filter((p) => dayKey(p.date) === topDay);
+  const rank = (p) => (p.category === "news" ? 0 : 1);
+  const todaysSorted = [...todays].sort((a, b) => rank(a) - rank(b) || b.date - a.date);
+  const recent = [...todaysSorted, ...news.filter((p) => !todays.includes(p))].slice(0, Math.max(8, todays.length));
+  const lead = todaysSorted.find((p) => p.image) || recent[0] || posts[0];
   const others = recent.filter((p) => p !== lead);
-  const second = [...others.filter((p) => p.image), ...others.filter((p) => !p.image)].slice(0, 2);
+  const otherToday = others.filter((p) => todays.includes(p));
+  const otherOld = others.filter((p) => !todays.includes(p));
+  const photoFirst = (list) => [...list.filter((p) => p.image), ...list.filter((p) => !p.image)];
+  const second = [...photoFirst(otherToday), ...photoFirst(otherOld)].slice(0, 2);
+  const headlineBar = todaysSorted.length
+    ? `<section class="today-bar" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
+  <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(todaysSorted[0].date)}</span></div>
+  <ol class="tb-list">${todaysSorted.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ol>
+</section>`
+    : "";
   const latest = posts.slice(0, 6);
   // Fill the space under the lead and the middle cards (the side list is taller) with more
   // stories — preferring ones not already in the side list, so the front shows no repeats.
@@ -340,7 +356,7 @@ function homePage(posts) {
   const more = [...fresh, ...pool.filter((p) => !fresh.includes(p))].slice(0, 8);
   const leadMore = more.slice(0, 6);
   const midMore = more.slice(6, 8);
-  let body = `<section class="front">
+  let body = `${headlineBar}<section class="front">
   <div class="front-lead">${storyLead(lead)}${leadMore.length ? `<div class="front-more">${leadMore.map((p) => storyMini(p)).join("")}</div>` : ""}</div>
   <div class="front-mid">${second.map((p) => storyCard(p)).join("")}${midMore.length ? `<ul class="rows plain front-mid-more">${midMore.map((p) => storyRow(p)).join("")}</ul>` : ""}</div>
   <aside class="front-side">
