@@ -2,6 +2,7 @@
 title: Best Gaming Laptop Under 1 Lakh: ₹1 ಲಕ್ಷ ಒಳಗೆ ಯಾವ ಗೇಮಿಂಗ್ ಲ್ಯಾಪ್‌ಟಾಪ್? RTX 3050 ವಾಸ್ತವ, ಉತ್ತಮ 3 ಆಯ್ಕೆ ಮತ್ತು ಕೊಳ್ಳುವ ಮುನ್ನ ನೋಡಬೇಕಾದವು
 category: gadgets
 panel: gaming
+panel_price: 100000
 panel_label: ₹1 ಲಕ್ಷ ಒಳಗಿನ ಗೇಮಿಂಗ್ ಲ್ಯಾಪ್‌ಟಾಪ್
 image: /images/2026-12-22-best-gaming-laptop-under-1-lakh.jpg
 image_credit: ಸಾಂಕೇತಿಕ ಚಿತ್ರಣ: ವಾರ್ತಾ ವಿಹಾರಿ

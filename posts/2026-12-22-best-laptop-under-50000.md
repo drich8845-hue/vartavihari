@@ -2,6 +2,7 @@
 title: Best Laptop Under 50000: ₹50,000 ಒಳಗೆ ಯಾವ ಲ್ಯಾಪ್‌ಟಾಪ್ ಕೊಳ್ಳಬೇಕು? ವಿದ್ಯಾರ್ಥಿಗಳು, ಆಫೀಸ್ ಕೆಲಸಕ್ಕೆ 5 ಉತ್ತಮ ಆಯ್ಕೆ ಮತ್ತು ಖರೀದಿ ಸಲಹೆ
 category: gadgets
 panel: laptop
+panel_price: 50000
 panel_label: ₹50,000 ಒಳಗಿನ ಉತ್ತಮ ಲ್ಯಾಪ್‌ಟಾಪ್
 image: /images/2026-12-22-best-laptop-under-50000.jpg
 image_credit: ಸಾಂಕೇತಿಕ ಚಿತ್ರಣ: ವಾರ್ತಾ ವಿಹಾರಿ

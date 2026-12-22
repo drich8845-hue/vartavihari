@@ -106,7 +106,7 @@ function loadPosts() {
       date,
       category,
       url: `/posts/${fm[2]}/`,
-      html: (/^rashi-/.test(data.series || "") ? rashiAnchors : (h) => h)(marked.parse(body.replace(/<!--[\s\S]*?-->/g, ""))),
+      html: wrapTables((/^rashi-/.test(data.series || "") ? rashiAnchors : (h) => h)(marked.parse(body.replace(/<!--[\s\S]*?-->/g, "")))),
       minutes: readingTime(body),
       sources: Array.isArray(data.sources) ? data.sources : [],
       tags: Array.isArray(data.tags) ? data.tags : []
@@ -210,6 +210,9 @@ function pager(base, page, pages) {
   }</nav>`;
 }
 
+// Tables scroll sideways inside their own box on phones instead of squeezing the text.
+const wrapTables = (html) => html.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, "</table></div>");
+
 // ---------- daily rashi bhavishya ----------
 const RASHIS = ["ಮೇಷ", "ವೃಷಭ", "ಮಿಥುನ", "ಕರ್ಕಾಟಕ", "ಸಿಂಹ", "ಕನ್ಯಾ", "ತುಲಾ", "ವೃಶ್ಚಿಕ", "ಧನು", "ಮಕರ", "ಕುಂಭ", "ಮೀನ"];
 const isRashi = (p) => p.series === "rashi-weekly" || p.series === "rashi-daily";
@@ -310,14 +313,25 @@ function buildSidePanel() {
   <ul class="sp-list">${FUEL.rows.map((r) => row(r.name, r.sub || "", `<b>₹${Number(r.price).toFixed(2)}</b>`)).join("")}</ul>
   <p class="sp-note">ಮೂಲ: ${esc(FUEL.source || "")}</p>` });
   }
-  // Laptop & gaming buying guides (posts with `panel: laptop` or `panel: gaming`).
-  const guides = (kind) => LATEST.filter((p) => p.panel === kind);
-  const guideList = (list) => `<ul class="sp-guides">${list.map((p) => `<li><a href="${p.url}">${esc(p.panel_label || p.title)}<span aria-hidden="true">›</span></a></li>`).join("")}</ul>`;
-  const lap = guides("laptop"), gam = guides("gaming");
-  if (lap.length || gam.length) {
-    tabs.push({ id: "gadgets", name: "ಗ್ಯಾಜೆಟ್", title: "ಲ್ಯಾಪ್‌ಟಾಪ್ ಮತ್ತು ಗೇಮಿಂಗ್", html: `${lap.length ? `<p class="sp-lead"><strong>ಲ್ಯಾಪ್‌ಟಾಪ್ ಖರೀದಿ ಗೈಡ್</strong><span>ಬಜೆಟ್‌ಗೆ ತಕ್ಕ ಆಯ್ಕೆ, ಬೆಲೆ ಪರಿಶೀಲಿಸಿದ ದಿನಾಂಕದೊಂದಿಗೆ</span></p>${guideList(lap)}` : ""}
-  ${gam.length ? `<p class="sp-lead"><strong>ಗೇಮಿಂಗ್</strong><span>ಗೇಮಿಂಗ್ ಲ್ಯಾಪ್‌ಟಾಪ್, ಬಿಡಿಭಾಗ, ಆಟಗಳು</span></p>${guideList(gam)}` : ""}
-  <p class="sp-note"><a href="/category/gadgets/">ಎಲ್ಲ ಗ್ಯಾಜೆಟ್ ಲೇಖನಗಳು ›</a></p>` });
+  // Gadget buying guides (posts with `panel:`), grouped by budget (`panel_price:` in rupees).
+  const KIND = { laptop: "LAPTOP", gaming: "GAMING", mac: "MAC", gpu: "GPU", pc: "PC" };
+  const allGuides = LATEST.filter((p) => p.panel);
+  if (allGuides.length) {
+    const price = (p) => Number(p.panel_price) || 0;
+    const bands = [
+      { name: "₹50,000 ಒಳಗೆ", test: (v) => v > 0 && v <= 50000 },
+      { name: "₹50,000 – ₹1 ಲಕ್ಷ", test: (v) => v > 50000 && v <= 100000 },
+      { name: "₹1 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು", test: (v) => v > 100000 },
+      { name: "ಹೋಲಿಕೆ ಮತ್ತು ಹೊಸ ಬಿಡುಗಡೆ", test: (v) => !v },
+    ];
+    const item = (p) => `<li><a href="${p.url}"><span class="sp-kind k-${esc(p.panel)}">${esc(KIND[p.panel] || p.panel)}</span><span class="sp-gname">${esc(p.panel_label || p.title)}</span><span class="sp-arr" aria-hidden="true">›</span></a></li>`;
+    const html = bands
+      .map((bd) => {
+        const list = allGuides.filter((p) => bd.test(price(p))).sort((x, y) => price(x) - price(y));
+        return list.length ? `<p class="sp-band">${bd.name}</p><ul class="sp-guides">${list.map(item).join("")}</ul>` : "";
+      })
+      .join("");
+    tabs.push({ id: "gadgets", name: "ಗ್ಯಾಜೆಟ್", title: "ಲ್ಯಾಪ್‌ಟಾಪ್, Mac, ಗೇಮಿಂಗ್ ಗೈಡ್", html: `${html}<p class="sp-note"><a href="/category/gadgets/">ಎಲ್ಲ ಗ್ಯಾಜೆಟ್ ಲೇಖನಗಳು ›</a></p>` });
   }
   // Separate boxes, prices first, so readers see the rates at a glance (no hidden tabs).
   const box = (t) => `<section class="side-panel sp-${t.id}" aria-label="${t.name}"><div class="sp-top"><span class="sp-title">${t.title}</span></div>${t.html}</section>`;

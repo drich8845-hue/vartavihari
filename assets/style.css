@@ -470,5 +470,35 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .sp-guides li { border-bottom: 1px solid var(--line-2); }
 .sp-guides li:last-child { border-bottom: 0; }
 .sp-guides a { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; font-weight: 600; font-size: 14.5px; color: var(--ink); line-height: 1.45; }
-.sp-guides a span { color: #00796b; font-size: 20px; }
+.sp-guides a .sp-arr { color: #00796b; font-size: 20px; }
 .sp-guides a:hover { color: #00796b; }
+.sp-band { margin: 0; padding: 10px 16px 2px; font: 700 12.5px/1.4 var(--sans); color: #00796b; letter-spacing: .2px; text-transform: none; border-top: 1px solid var(--line-2); }
+.sp-band:first-of-type { border-top: 0; }
+.sp-guides a { justify-content: flex-start; }
+.sp-gname { flex: 1; }
+.sp-arr { color: #00796b; font-size: 20px; }
+.sp-kind { flex: none; font: 700 10px/1.2 var(--latin); letter-spacing: .4px; padding: 4px 6px; border-radius: 4px; color: #fff; background: #00796b; min-width: 56px; text-align: center; }
+.sp-gname { font-size: 14px; line-height: 1.45; }
+.sp-kind.k-gaming { background: #7b2cbf; }
+.sp-kind.k-mac { background: #3a3f4b; }
+.sp-kind.k-gpu { background: #c8102e; }
+
+/* article tables: bordered, aligned, readable; scroll sideways on phones */
+.table-wrap { margin: 22px 0 26px; border: 1px solid #d6dbe4; border-radius: 10px; overflow-x: auto; -webkit-overflow-scrolling: touch; box-shadow: var(--shadow); }
+.prose .table-wrap table { width: 100%; min-width: 560px; border-collapse: collapse; margin: 0; font-size: 15px; line-height: 1.5; }
+.prose .table-wrap th { background: var(--navy); color: #fff; font-weight: 700; font-size: 14px; text-align: left !important; padding: 11px 14px; white-space: nowrap; border: 0; }
+.prose .table-wrap td { padding: 11px 14px; border: 0; border-top: 1px solid #e6e9ef; vertical-align: middle; text-align: left !important; color: var(--ink); }
+.prose .table-wrap tbody tr:nth-child(even) td { background: #f6f8fb; }
+.prose .table-wrap tbody tr:hover td { background: #eef4ff; }
+.prose .table-wrap td:first-child { font-weight: 700; color: var(--navy); }
+.prose .table-wrap td:last-child, .prose .table-wrap th:last-child { text-align: right !important; white-space: nowrap; font-family: var(--latin); font-weight: 700; }
+/* the side stack is taller than the screen, so it scrolls with the page */
+.article-side .sticky { position: static; }
+/* let wide tables scroll inside their box instead of widening the page */
+.article, .prose, .rail-main { min-width: 0; }
+.article { width: 100%; }
+/* when the side boxes are taller, the story columns stretch to the same height (no blank gap) */
+.np-front { align-items: stretch; }
+.np-main { display: flex; flex-direction: column; }
+.np-main .np-cols { flex: 1; grid-auto-rows: 1fr; }
+@media (max-width: 1080px) { .np-main .np-cols { grid-auto-rows: auto; } }
