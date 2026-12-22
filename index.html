@@ -102,10 +102,11 @@ img { max-width: 100%; display: block; }
 .tb-list { list-style: none; margin: 0; padding: 4px 18px 8px; counter-reset: tb; }
 .tb-list li { counter-increment: tb; display: grid; grid-template-columns: 34px 1fr; column-gap: 10px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
 .tb-list li:last-child { border-bottom: 0; }
-.tb-list li::before { content: counter(tb); grid-row: span 2; font: 800 24px/1.2 var(--serif); color: var(--brand); }
+.tb-list li::before { content: counter(tb); grid-row: span 3; font: 800 24px/1.2 var(--serif); color: var(--brand); }
 .tb-list .kicker { margin-bottom: 2px; }
 .tb-link { font: 700 19px/1.5 var(--serif); color: var(--ink); }
 .tb-link:hover { color: var(--brand); }
+.tb-sum { grid-column: 2; margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 760px) {
 .tb-head { padding: 10px 14px; }
 .tb-list { padding: 2px 14px 6px; }
@@ -170,39 +171,50 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .card .media { margin-bottom: 12px; }
 .card .h-md { font-size: 18px; }
 .side-box .sec-title { border-top-color: var(--brand); }
-.rates-box { margin-bottom: 26px; border: 1px solid #ecdcb0; border-top: 4px solid var(--gold); border-radius: 0 0 10px 10px; background: linear-gradient(180deg, #fffaf0, #fff 60%); box-shadow: var(--shadow); scroll-margin-top: 80px; }
-.rt-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px 8px; }
-.rt-head strong { display: block; font: 800 17.5px/1.4 var(--serif); color: var(--navy); }
-.rt-head small { color: var(--muted); font-size: 12.5px; }
-.rt-ic { width: 38px; height: 38px; flex: none; border-radius: 50%; display: grid; place-items: center; font: 700 19px/1 var(--latin); color: #fff; background: linear-gradient(145deg, #e3b94f, #a87b1c); box-shadow: inset 0 -2px 0 rgba(0,0,0,.18); }
-.rt-list { list-style: none; margin: 0; padding: 0 16px; }
-.rt-list li { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #ecdcb0; }
-.rt-list li:last-child { border-bottom: 0; }
-.rt-name strong { display: block; font-size: 15.5px; color: var(--ink); line-height: 1.4; }
-.rt-name small, .rt-val small { display: block; color: var(--muted); font-size: 12px; line-height: 1.5; }
-.rt-val { text-align: right; }
-.rt-val b { font: 700 17px/1.3 var(--latin); color: var(--navy); }
-.rt-ch { display: block; font: 600 12px/1.5 var(--latin); }
-.rt-ch.up { color: #15803d; }
-.rt-ch.down { color: var(--brand); }
-.rt-ch.same { color: var(--muted); }
-.rt-note { margin: 0; padding: 10px 16px 14px; font-size: 12px; line-height: 1.6; color: var(--muted); border-top: 1px solid #f1e6c8; }
-.rt-note a { color: #1d4ed8; font-weight: 600; }
-.rail-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
-.rail .rates-box { position: sticky; top: 76px; }
+.side-panel { margin-bottom: 26px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); scroll-margin-top: 80px; }
+.sp-top { display: flex; align-items: baseline; gap: 10px; padding: 14px 16px 12px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; }
+.sp-title { font: 800 20px/1.2 var(--serif); }
+.sp-sub { font-size: 13px; color: #b9c3d3; }
+.sp-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border-bottom: 1px solid var(--line); background: var(--tint); }
+.sp-tabs button { appearance: none; border: 0; background: none; padding: 10px 4px 9px; font: 600 14px/1.3 var(--sans); color: var(--ink-2); cursor: pointer; border-bottom: 3px solid transparent; }
+.sp-tabs button:hover { color: var(--ink); }
+.sp-tabs button[aria-selected="true"] { color: var(--brand); border-bottom-color: var(--brand); background: var(--paper); }
+.side-panel:not(.js) .sp-tabs { display: none; }
+.side-panel.js .sp-pane[hidden] { display: none; }
+.sp-pane + .sp-pane { border-top: 1px solid var(--line); }
+.side-panel.js .sp-pane + .sp-pane { border-top: 0; }
+.sp-lead { margin: 0; padding: 12px 16px 4px; line-height: 1.5; }
+.sp-lead strong { display: block; font: 700 16px/1.4 var(--serif); color: var(--navy); }
+.sp-lead span { font-size: 12.5px; color: var(--muted); }
+.sp-list { list-style: none; margin: 0; padding: 0 16px; }
+.sp-list li { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line-2); }
+.sp-list li:last-child { border-bottom: 0; }
+.sp-k strong { display: block; font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+.sp-k small { display: block; color: var(--muted); font-size: 12px; line-height: 1.45; }
+.sp-v { text-align: right; line-height: 1.4; }
+.sp-v b { font-weight: 700; font-size: 15px; color: var(--navy); white-space: nowrap; }
+.sp-v b.warn { color: var(--brand); }
+.sp-ch { display: block; font: 600 12px/1.5 var(--latin); }
+.sp-ch.up { color: #15803d; }
+.sp-ch.down { color: var(--brand); }
+.sp-ch.same { color: var(--muted); }
+.sp-note { margin: 4px 0 0; padding: 9px 16px 13px; font-size: 11.5px; line-height: 1.6; color: var(--muted); background: var(--tint); border-top: 1px solid var(--line-2); }
+.sp-note a { color: #1d4ed8; font-weight: 600; }
+.rail-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; align-items: start; }
+.rail .side-panel, .article-side .sticky { position: sticky; top: 76px; }
 .rail-main .cat-top .lead-story { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .rail-main .cat-top .lead-story .media { margin-bottom: 12px; }
-.rates-strip { display: none; background: #fff8e6; border-bottom: 1px solid #ecdcb0; color: var(--ink); font-size: 13.5px; }
+.rates-strip { display: none; background: #fbf7ec; border-bottom: 1px solid #ecdcb0; color: var(--ink); font-size: 13.5px; }
 .rs-in { display: flex; align-items: center; gap: 14px; overflow-x: auto; white-space: nowrap; padding-top: 7px; padding-bottom: 7px; scrollbar-width: none; }
 .rs-in::-webkit-scrollbar { display: none; }
 .rs-in b { font-family: var(--latin); color: var(--navy); }
-.rs-label { flex: none; background: var(--gold); color: #fff; font-weight: 700; padding: 2px 10px; border-radius: 3px; font-size: 12.5px; }
+.rs-label { flex: none; background: var(--navy); color: #fff; font-weight: 700; padding: 2px 10px; border-radius: 3px; font-size: 12.5px; }
+.rs-more { color: var(--brand); font-weight: 600; }
 @media (max-width: 1080px) {
 .rates-strip { display: block; }
 .rail-wrap { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .rail { max-width: 760px; width: 100%; margin: 0 auto; }
-.rail .rates-box { position: static; }
-.article-side .rates-box { margin-top: 10px; }
+.rail .side-panel, .article-side .sticky { position: static; }
 }
 .rashi-box { margin-bottom: 26px; border-radius: 10px; overflow: hidden; color: #fdf3d8;
 background: radial-gradient(120% 90% at 100% 0%, #3949ab 0%, transparent 60%), linear-gradient(160deg, #1a2260, #0b1030); }
@@ -386,24 +398,30 @@ body { font-size: 16px; }
     <a href="/search/" class="search-btn" aria-label="ಹುಡುಕಿ"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
   </div>
 </nav>
-<div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><span class="sep">◆</span><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><span class="sep">◆</span><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a><span class="sep">◆</span><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a><span class="sep">◆</span><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a><span class="sep">◆</span><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a><span class="sep">◆</span><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a><span class="sep">◆</span><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a><span class="sep">◆</span><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><span class="sep">◆</span><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><span class="sep">◆</span><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a><span class="sep">◆</span><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a><span class="sep">◆</span><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a><span class="sep">◆</span><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a><span class="sep">◆</span><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a><span class="sep">◆</span><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></div></div></div></div>
-<a class="rates-strip" href="#rates"><div class="wrap rs-in"><span class="rs-label">ಇಂದಿನ ದರ</span><span>ಚಿನ್ನ 22K <b>₹11,326</b>/ಗ್ರಾಂ</span><span>24K <b>₹12,364</b>/ಗ್ರಾಂ</span><span>ಬೆಳ್ಳಿ <b>₹1,43,680</b>/ಕೆ.ಜಿ</span></div></a>
+
+<a class="rates-strip" href="#today-panel"><div class="wrap rs-in"><span class="rs-label">ಇಂದು</span><span data-strip="tithi">ಶುಕ್ಲ ತ್ರಯೋದಶಿ</span><span>ಚಿನ್ನ 22K <b>₹11,326</b>/ಗ್ರಾಂ</span><span>ಅಡಿಕೆ ರಾಶಿ <b>₹42,589</b>/ಕ್ವಿಂ.</span><span class="rs-more">ಎಲ್ಲಾ ನೋಡಿ ›</span></div></a>
 <main class="wrap main">
 <section class="today-bar has-photo" data-day="2026-12-22" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
   <a class="tb-photo" href="/posts/datta-jayanti-ganagapura/" aria-hidden="true" tabindex="-1"><div class="media r-16x9 eager"><img src="/images/2026-12-20-datta-jayanti-ganagapura.jpg" alt="ಕಲಬುರಗಿ ಜಿಲ್ಲೆಯ ಗಾಣಗಾಪುರದ ಶ್ರೀ ದತ್ತಾತ್ರೇಯ ದೇವಸ್ಥಾನದ ಬಣ್ಣಬಣ್ಣದ ಗೋಪುರ" loading="eager" decoding="async"></div></a><div class="tb-main">
   <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">ಡಿಸೆಂಬರ್ 22, 2026</span></div>
-  <ol class="tb-list"><li><a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a><a class="tb-link" href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></li><li><a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a><a class="tb-link" href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></li><li><a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a><a class="tb-link" href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a></li></ol>
+  <ol class="tb-list"><li><a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a><a class="tb-link" href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a><p class="tb-sum">ಈ ಬಾರಿ ದತ್ತ ಜಯಂತಿ ಡಿಸೆಂಬರ್ 23ರಂದು. ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರರ ಏಕರೂಪ ಎನಿಸಿದ ದತ್ತಾತ್ರೇಯರ ಕಥೆ, ಸಂಕೇತಗಳು ಮತ್ತು ಕಲಬುರಗಿಯ ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹತ್ವ.</p></li><li><a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a><a class="tb-link" href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><p class="tb-sum">ಡಿಸೆಂಬರ್ 22, ಮಂಗಳವಾರ ಕರ್ನಾಟಕದಲ್ಲಿ ಹನುಮ ಜಯಂತಿ (ಹನುಮದ್ ವ್ರತ). ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದಲ್ಲಿ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆಗೆ 1.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಭಕ್ತರ ನಿರೀಕ್ಷೆ. ಹಬ್ಬದ ಆಚರಣೆ ಮತ್ತು ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳ ವಿವರ.</p></li><li><a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a><a class="tb-link" href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><p class="tb-sum">ಮ್ಯಾಕ್ ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಮಾತಿನ ಮೂಲಕ ನಿಯಂತ್ರಿಸುವ ‘ಸ್ಕೈಡೈವ್’ ಮತ್ತು ಕ್ಯಾಮೆರಾ, ಸ್ಕ್ರೀನ್ ನೋಡಿ ಮಾತನಾಡುವ ಹೊಸ ChatGPT ವಾಯ್ಸ್ — ಡಿಸೆಂಬರ್‌ನ ಎರಡು ಹೊಸ ವೈಶಿಷ್ಟ್ಯಗಳು, ಯಾರಿಗೆ ಲಭ್ಯ ಎಂಬ ವಿವರ.</p></li></ol>
   </div>
 </section><section class="front">
   <div class="front-lead"><article class="lead-story">
-  <a href="/posts/datta-jayanti-ganagapura/" class="lead-link"><div class="media r-16x9"><img src="/images/2026-12-20-datta-jayanti-ganagapura.jpg" alt="ಕಲಬುರಗಿ ಜಿಲ್ಲೆಯ ಗಾಣಗಾಪುರದ ಶ್ರೀ ದತ್ತಾತ್ರೇಯ ದೇವಸ್ಥಾನದ ಬಣ್ಣಬಣ್ಣದ ಗೋಪುರ" loading="lazy" decoding="async"></div></a>
+  <a href="/posts/pm-kisan-25th-installment-ekyc/" class="lead-link"><div class="media r-16x9"><img src="/images/2026-12-21-pm-kisan-25th-installment-ekyc.jpg" alt="ಕರ್ನಾಟಕದ ಹಳ್ಳಿಯೊಂದರಲ್ಲಿ ಹೂಬಿಟ್ಟ ಸೂರ್ಯಕಾಂತಿ ಹೊಲ" loading="lazy" decoding="async"></div></a>
   <div class="lead-body">
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h2 class="h-xl"><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></h2>
-    <p class="dek">ಈ ಬಾರಿ ದತ್ತ ಜಯಂತಿ ಡಿಸೆಂಬರ್ 23ರಂದು. ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರರ ಏಕರೂಪ ಎನಿಸಿದ ದತ್ತಾತ್ರೇಯರ ಕಥೆ, ಸಂಕೇತಗಳು ಮತ್ತು ಕಲಬುರಗಿಯ ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹತ್ವ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
+    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
+    <h2 class="h-xl"><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a></h2>
+    <p class="dek">ಪಿಎಂ-ಕಿಸಾನ್‌ನ 24ನೇ ಕಂತು ಅಕ್ಟೋಬರ್ 30ರಂದು ಬಿಡುಗಡೆಯಾಗಿದೆ. ಡಿಸೆಂಬರ್–ಮಾರ್ಚ್ ಅವಧಿಯ ಮುಂದಿನ ಕಂತು ತಪ್ಪದಿರಲು ಇ-ಕೆವೈಸಿ, ಭೂ ದಾಖಲೆ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಸರಿಯಾಗಿದೆಯೇ ಎಂದು ಈಗಲೇ ಪರಿಶೀಲಿಸಿ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
   </div>
 </article><div class="front-more"><article class="mini">
+  <a href="/posts/vaikuntha-ekadashi-tirumala/" class="mini-thumb"><div class="media r-16x9"><img src="/images/2026-12-20-vaikuntha-ekadashi-tirumala.jpg" alt="ತಿರುಮಲ ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ ದೇವಾಲಯದ ಮುಖ್ಯ ದ್ವಾರ ಮತ್ತು ಗೋಪುರ (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
+  <div>
+    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
+    <h4 class="h-sm"><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a></h4>
+  </div>
+</article><article class="mini">
   <a href="/posts/ragi-harvest-storage-msp/" class="mini-thumb"><div class="media r-16x9"><img src="/images/2026-12-20-ragi-harvest-storage-msp.jpg" alt="ತೆಂಗಿನ ಮರಗಳ ನಡುವೆ ಹಸಿರಾಗಿ ಬೆಳೆದ ರಾಗಿ ಹೊಲ, ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಹಳ್ಳಿಯ ಮನೆಗಳು" loading="lazy" decoding="async"></div></a>
   <div>
     <a class="kicker" href="/category/farming/" style="--c:#2e7d32">ಕೃಷಿ</a>
@@ -421,303 +439,13 @@ body { font-size: 16px; }
     <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
     <h4 class="h-sm"><a href="/posts/epfo-withdrawal-rules-swp/">EPFO New Rules: PF ಹಣ ಪಡೆಯುವುದು ಇನ್ನಷ್ಟು ಸುಲಭ! ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 10ಕ್ಕೆ ಇಳಿಕೆ, ನಿವೃತ್ತರಿಗೆ ತಿಂಗಳ ಕಂತು — EPFO ಮಂಡಳಿ ಒಪ್ಪಿಗೆ</a></h4>
   </div>
-</article><article class="mini">
-  <a href="/posts/aadhaar-deceased-deactivation/" class="mini-thumb"><div class="media r-16x9"><img src="/images/2026-12-19-aadhaar-deceased-deactivation.jpg" alt="ಭೋಪಾಲ್‌ನ ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರದ ಮುಂದೆ ಸರತಿಯಲ್ಲಿ ನಿಂತಿರುವ ಜನರು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/aadhaar-deceased-deactivation/">Aadhaar Update: ಮನೆಯಲ್ಲಿ ಯಾರಾದರೂ ನಿಧನರಾದರೆ ಅವರ ಆಧಾರ್ ಏನು ಮಾಡಬೇಕು? 3 ಕೋಟಿ ಆಧಾರ್ ನಿಷ್ಕ್ರಿಯ — ಮನೆಯಿಂದಲೇ ವರದಿ ಮಾಡುವ ವಿಧಾನ</a></h4>
-  </div>
-</article><article class="mini">
-  <a href="/posts/yuva-nidhi-scheme-guide/" class="mini-thumb"><div class="media r-16x9"><img src="/images/2026-12-19-yuva-nidhi-scheme-guide.jpg" alt="ಹಳ್ಳಿ ಮನೆಯ ಕಿಟಕಿಯ ಬಳಿ ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ ಉದ್ಯೋಗ ಹುಡುಕುತ್ತಿರುವ ಯುವಕ, ಮೇಜಿನ ಮೇಲೆ ಪದವಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಹಣ ಜಮೆಯ ಸೂಚನೆಯಿರುವ ಫೋನ್ — ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"><span class="ai-badge">AI ಚಿತ್ರ</span></div></a>
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/yuva-nidhi-scheme-guide/">Yuva Nidhi: ಪದವಿ ಮುಗಿದರೂ ಕೆಲಸ ಸಿಕ್ಕಿಲ್ಲವೇ? ತಿಂಗಳಿಗೆ ₹3,000 ನೆರವು — ಯುವನಿಧಿಗೆ ಯಾರು ಅರ್ಹರು, ಅರ್ಜಿ ಹೇಗೆ?</a></h4>
-  </div>
-</article><article class="mini">
-  <a href="/posts/sim-binding-messaging-apps-rules/" class="mini-thumb"><div class="media r-16x9"><img src="/images/2026-12-19-sim-binding-messaging-apps-rules.jpg" alt="ಮೊಬೈಲ್ ಫೋನ್ ಪಕ್ಕದಲ್ಲಿ ನ್ಯಾನೋ ಸಿಮ್ ಕಾರ್ಡ್ ಮತ್ತು ಸಿಮ್ ಟ್ರೇ" loading="lazy" decoding="async"></div></a>
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/sim-binding-messaging-apps-rules/">SIM Binding: ಜನವರಿ 1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ? &quot;ಸಿಮ್ ಬೈಂಡಿಂಗ್&quot; ನಿಯಮ ಸಡಿಲ — ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕಾದ್ದು</a></h4>
-  </div>
 </article></div></div>
   <div class="front-mid"><article class="card">
-  <a href="/posts/hanuman-jayanti-anjanadri-celebrations/"><div class="media r-16x9"><img src="/images/2026-12-21-hanuman-jayanti-cover-2.jpg" alt="ಹೂವಿನ ಹಾರಗಳಿಂದ ಅಲಂಕೃತ, ಗದೆ ಹಿಡಿದು ಅಭಯ ಮುದ್ರೆಯಲ್ಲಿ ನಿಂತ ಆಂಜನೇಯ ಸ್ವಾಮಿಯ ಅಲಂಕಾರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h3 class="h-md"><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></h3>
-    
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>10 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/chatgpt-voice-skydive-live-video/"><div class="media r-16x9"><img src="/images/2026-12-22-chatgpt-voice-skydive-live-video.jpg" alt="ಮೈಕ್ರೊಫೋನ್‌ನಿಂದ ಹೊರಡುವ ಧ್ವನಿ ತರಂಗಗಳು ಮತ್ತು ತಾನಾಗಿಯೇ ಕಿಟಕಿಗಳು ಸರಿಯುತ್ತಿರುವ ಲ್ಯಾಪ್‌ಟಾಪ್ — ಧ್ವನಿಯಿಂದ ಕಂಪ್ಯೂಟರ್ ನಿಯಂತ್ರಣದ ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h3 class="h-md"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a></h3>
-    
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 22, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><ul class="rows plain front-mid-more"><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/semicon-2-chip-design-pillar/">Semicon India 2.0: ಭಾರತದಲ್ಲೇ ಚಿಪ್ ವಿನ್ಯಾಸ! ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳಿಗೆ ₹15 ಕೋಟಿವರೆಗೆ ನೆರವು — ಸೆಮಿಕಾನ್ 2.0 ಯೋಜನೆಯ ವಿವರ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/bhooguarantee-free-sites-housing/">Bhoo Guarantee: ಸ್ವಂತ ನಿವೇಶನ ಇಲ್ಲವೇ? 15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ, ಮನೆ ಕಟ್ಟಲು ₹2 ಲಕ್ಷ ನೆರವು — &quot;ಭೂ ಗ್ಯಾರಂಟಿ&quot; ಪೂರ್ಣ ವಿವರ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li></ul></div>
-  <aside class="front-side">
-    <section class="rates-box" id="rates" data-fetched="2026-12-22T16:26:47.148Z" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
-  <div class="rt-head"><span class="rt-ic">₹</span><span><strong>ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><small>ಡಿಸೆಂಬರ್ 22, 2026, ಸಂಜೆ</small></span></div>
-  <ul class="rt-list">
-    <li><div class="rt-name"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ (999)</small></div>
-    <div class="rt-val"><b>₹1,23,641</b><span class="rt-ch down">▼ 1,249</span><small>1 ಗ್ರಾಂ: ₹12,364</small></div></li>
-    <li><div class="rt-name"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ (916)</small></div>
-    <div class="rt-val"><b>₹1,13,255</b><span class="rt-ch down">▼ 1,144</span><small>1 ಗ್ರಾಂ: ₹11,326</small></div></li>
-    <li><div class="rt-name"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ (999)</small></div>
-    <div class="rt-val"><b>₹1,43,680</b><span class="rt-ch down">▼ 4,370</span></div></li>
-  </ul>
-  <p class="rt-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಇದು ಸಗಟು ದರ — 3% GST ಮತ್ತು ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಆಭರಣ ಅಂಗಡಿಯ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p>
-</section>
-    <div class="rashi-box">
-  <a class="rb-head" href="/posts/vaara-bhavishya-20-26-december/"><svg class="rb-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span><strong>ಈ ವಾರದ ರಾಶಿ ಭವಿಷ್ಯ</strong><small>ಡಿಸೆಂಬರ್ 20–26</small></span></a>
-  <div class="rb-grid"><a href="/posts/vaara-bhavishya-20-26-december/#rashi-1">ಮೇಷ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-2">ವೃಷಭ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-3">ಮಿಥುನ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-4">ಕರ್ಕಾಟಕ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-5">ಸಿಂಹ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-6">ಕನ್ಯಾ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-7">ತುಲಾ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-8">ವೃಶ್ಚಿಕ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-9">ಧನು</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-10">ಮಕರ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-11">ಕುಂಭ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-12">ಮೀನ</a></div>
-</div>
-    <div class="side-box"><div class="sec-title" style="--c:var(--brand)"><h2>ಇತ್ತೀಚಿನ ಸುದ್ದಿ</h2></div><ol class="rows"><li class="row">
-  <span class="num">1</span>
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 22, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">2</span>
-  <div>
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h4 class="h-sm"><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">3</span>
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">4</span>
-  <div>
-    <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
-    <h4 class="h-sm"><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">5</span>
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">6</span>
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 20, 2026</span>
-  </div>
-</li></ol></div>
-  </aside>
-</section><section class="cat-block">
-  <div class="sec-title" style="--c:#b3261e"><h2>ಸುದ್ದಿ</h2><a href="/category/news/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="cat-grid">
-    <article class="card flat">
-  <a href="/posts/pm-kisan-25th-installment-ekyc/"><div class="media r-16x9"><img src="/images/2026-12-21-pm-kisan-25th-installment-ekyc.jpg" alt="ಕರ್ನಾಟಕದ ಹಳ್ಳಿಯೊಂದರಲ್ಲಿ ಹೂಬಿಟ್ಟ ಸೂರ್ಯಕಾಂತಿ ಹೊಲ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h3 class="h-md"><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a></h3>
-    <p class="sum">ಪಿಎಂ-ಕಿಸಾನ್‌ನ 24ನೇ ಕಂತು ಅಕ್ಟೋಬರ್ 30ರಂದು ಬಿಡುಗಡೆಯಾಗಿದೆ. ಡಿಸೆಂಬರ್–ಮಾರ್ಚ್ ಅವಧಿಯ ಮುಂದಿನ ಕಂತು ತಪ್ಪದಿರಲು ಇ-ಕೆವೈಸಿ, ಭೂ ದಾಖಲೆ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಸರಿಯಾಗಿದೆಯೇ ಎಂದು ಈಗಲೇ ಪರಿಶೀಲಿಸಿ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article>
-    <ul class="rows plain"><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 20, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/epfo-withdrawal-rules-swp/">EPFO New Rules: PF ಹಣ ಪಡೆಯುವುದು ಇನ್ನಷ್ಟು ಸುಲಭ! ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 10ಕ್ಕೆ ಇಳಿಕೆ, ನಿವೃತ್ತರಿಗೆ ತಿಂಗಳ ಕಂತು — EPFO ಮಂಡಳಿ ಒಪ್ಪಿಗೆ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/aadhaar-deceased-deactivation/">Aadhaar Update: ಮನೆಯಲ್ಲಿ ಯಾರಾದರೂ ನಿಧನರಾದರೆ ಅವರ ಆಧಾರ್ ಏನು ಮಾಡಬೇಕು? 3 ಕೋಟಿ ಆಧಾರ್ ನಿಷ್ಕ್ರಿಯ — ಮನೆಯಿಂದಲೇ ವರದಿ ಮಾಡುವ ವಿಧಾನ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li></ul>
-  </div>
-</section><section class="cat-block">
-  <div class="sec-title" style="--c:#0b57d0"><h2>ತಂತ್ರಜ್ಞಾನ</h2><a href="/category/tech/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="cat-grid">
-    <article class="card flat">
-  <a href="/posts/chatgpt-voice-skydive-live-video/"><div class="media r-16x9"><img src="/images/2026-12-22-chatgpt-voice-skydive-live-video.jpg" alt="ಮೈಕ್ರೊಫೋನ್‌ನಿಂದ ಹೊರಡುವ ಧ್ವನಿ ತರಂಗಗಳು ಮತ್ತು ತಾನಾಗಿಯೇ ಕಿಟಕಿಗಳು ಸರಿಯುತ್ತಿರುವ ಲ್ಯಾಪ್‌ಟಾಪ್ — ಧ್ವನಿಯಿಂದ ಕಂಪ್ಯೂಟರ್ ನಿಯಂತ್ರಣದ ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h3 class="h-md"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a></h3>
-    <p class="sum">ಮ್ಯಾಕ್ ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಮಾತಿನ ಮೂಲಕ ನಿಯಂತ್ರಿಸುವ ‘ಸ್ಕೈಡೈವ್’ ಮತ್ತು ಕ್ಯಾಮೆರಾ, ಸ್ಕ್ರೀನ್ ನೋಡಿ ಮಾತನಾಡುವ ಹೊಸ ChatGPT ವಾಯ್ಸ್ — ಡಿಸೆಂಬರ್‌ನ ಎರಡು ಹೊಸ ವೈಶಿಷ್ಟ್ಯಗಳು, ಯಾರಿಗೆ ಲಭ್ಯ ಎಂಬ ವಿವರ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 22, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article>
-    <ul class="rows plain"><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/sim-binding-messaging-apps-rules/">SIM Binding: ಜನವರಿ 1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ? &quot;ಸಿಮ್ ಬೈಂಡಿಂಗ್&quot; ನಿಯಮ ಸಡಿಲ — ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕಾದ್ದು</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/semicon-2-chip-design-pillar/">Semicon India 2.0: ಭಾರತದಲ್ಲೇ ಚಿಪ್ ವಿನ್ಯಾಸ! ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳಿಗೆ ₹15 ಕೋಟಿವರೆಗೆ ನೆರವು — ಸೆಮಿಕಾನ್ 2.0 ಯೋಜನೆಯ ವಿವರ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li></ul>
-  </div>
-</section><section class="cat-block">
-  <div class="sec-title" style="--c:#8e24aa"><h2>ಮನರಂಜನೆ</h2><a href="/category/entertainment/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="cat-grid">
-    <article class="card flat">
-  <a href="/posts/avengers-doomsday-review-roundup/"><div class="media r-16x9"><img src="/images/2026-12-20-avengers-doomsday-review-roundup.jpg" alt="ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರದ ಅಧಿಕೃತ ಪೋಸ್ಟರ್" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/entertainment/" style="--c:#8e24aa">ಮನರಂಜನೆ</a>
-    <h3 class="h-md"><a href="/posts/avengers-doomsday-review-roundup/">Avengers Doomsday Review: ವಿಮರ್ಶಕರಿಂದ ಶೇ 40, ಪ್ರೇಕ್ಷಕರಿಂದ ಶೇ 83! &quot;ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ&quot; ನೋಡಬಹುದೇ? ವಿಮರ್ಶಕರು ಹೇಳಿದ್ದೇನು</a></h3>
-    <p class="sum">ಮಾರ್ವೆಲ್‌ನ 'ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ' ಬಗ್ಗೆ ವಿಮರ್ಶಕರ ಅಭಿಪ್ರಾಯ ಹಂಚಿಹೋಗಿದೆ; ಡಾಕ್ಟರ್ ಡೂಮ್ ಪಾತ್ರಕ್ಕೆ ಮೆಚ್ಚುಗೆ, ಕಥೆಯ ಗೊಂದಲಕ್ಕೆ ಟೀಕೆ. ರೇಟಿಂಗ್ ಮತ್ತು ಭಾರತದ ಗಳಿಕೆಯ ವಿವರ ಇಲ್ಲಿದೆ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article>
-    <ul class="rows plain"><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/entertainment/" style="--c:#8e24aa">ಮನರಂಜನೆ</a>
-    <h4 class="h-sm"><a href="/posts/kannada-films-this-week/">Kannada Movies This Week: ಈ ವಾರಾಂತ್ಯ ಯಾವ ಕನ್ನಡ ಸಿನಿಮಾ ನೋಡ್ತೀರಾ? ತೆರೆಗೆ ಬಂದ 4 ಹೊಸ ಚಿತ್ರಗಳ ಪಟ್ಟಿ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/entertainment/" style="--c:#8e24aa">ಮನರಂಜನೆ</a>
-    <h4 class="h-sm"><a href="/posts/dr-rajkumar-legacy/">Dr Rajkumar: ಅಗಲಿ 20 ವರ್ಷವಾದರೂ ಮನೆಮನೆಯಲ್ಲಿ &quot;ಅಣ್ಣಾವ್ರು&quot; ಜೀವಂತ! ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಇಂದಿಗೂ ಅಮರರಾಗಿರುವುದು ಏಕೆ?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
-  </div>
-</li></ul>
-  </div>
-</section><section class="cat-block">
-  <div class="sec-title" style="--c:#c25e00"><h2>ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</h2><a href="/category/culture/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="cat-grid">
-    <article class="card flat">
-  <a href="/posts/hanuman-jayanti-anjanadri-celebrations/"><div class="media r-16x9"><img src="/images/2026-12-21-hanuman-jayanti-cover-2.jpg" alt="ಹೂವಿನ ಹಾರಗಳಿಂದ ಅಲಂಕೃತ, ಗದೆ ಹಿಡಿದು ಅಭಯ ಮುದ್ರೆಯಲ್ಲಿ ನಿಂತ ಆಂಜನೇಯ ಸ್ವಾಮಿಯ ಅಲಂಕಾರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h3 class="h-md"><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></h3>
-    <p class="sum">ಡಿಸೆಂಬರ್ 22, ಮಂಗಳವಾರ ಕರ್ನಾಟಕದಲ್ಲಿ ಹನುಮ ಜಯಂತಿ (ಹನುಮದ್ ವ್ರತ). ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದಲ್ಲಿ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆಗೆ 1.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಭಕ್ತರ ನಿರೀಕ್ಷೆ. ಹಬ್ಬದ ಆಚರಣೆ ಮತ್ತು ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳ ವಿವರ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>10 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article>
-    <ul class="rows plain"><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h4 class="h-sm"><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 20, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h4 class="h-sm"><a href="/posts/hampi-vijayanagara-heritage/">Hampi Tourism: ಒಂದು ಕಾಲದಲ್ಲಿ ಜಗತ್ತಿನ ದೊಡ್ಡ ನಗರಗಳಲ್ಲಿ ಒಂದು! ಹಂಪಿಯಲ್ಲಿ ನೋಡಲೇಬೇಕಾದ ಸ್ಥಳಗಳ ಪಟ್ಟಿ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h4 class="h-sm"><a href="/posts/makara-sankranti-2027/">Makar Sankranti 2027: ಸಂಕ್ರಾಂತಿ 2027 ಯಾವ ದಿನ ಗೊತ್ತೇ? ಎಳ್ಳು-ಬೆಲ್ಲ, ಕಿಚ್ಚು ಹಾಯಿಸುವ ಆಚರಣೆಯ ಹಿಂದಿನ ಅರ್ಥ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
-  </div>
-</li></ul>
-  </div>
-</section><section class="cat-block">
-  <div class="sec-title" style="--c:#2e7d32"><h2>ಕೃಷಿ</h2><a href="/category/farming/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="cat-grid duo"><article class="card">
-  <a href="/posts/ragi-harvest-storage-msp/"><div class="media r-16x9"><img src="/images/2026-12-20-ragi-harvest-storage-msp.jpg" alt="ತೆಂಗಿನ ಮರಗಳ ನಡುವೆ ಹಸಿರಾಗಿ ಬೆಳೆದ ರಾಗಿ ಹೊಲ, ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಹಳ್ಳಿಯ ಮನೆಗಳು" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/farming/" style="--c:#2e7d32">ಕೃಷಿ</a>
-    <h3 class="h-md"><a href="/posts/ragi-harvest-storage-msp/">Ragi MSP: ರಾಗಿಗೆ ಕ್ವಿಂಟಾಲ್‌ಗೆ ₹5,205 ಬೆಂಬಲ ಬೆಲೆ! ಕಟಾವು, ಒಣಗಿಸುವಿಕೆ, ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಈ ತಪ್ಪು ಮಾಡಬೇಡಿ</a></h3>
-    <p class="sum">ರಾಗಿ ಕಟಾವು ಯಾವಾಗ, ಕಾಳನ್ನು ಎಷ್ಟು ಒಣಗಿಸಬೇಕು, ಹುಳ ಬಾರದಂತೆ ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು ಮತ್ತು 2026-27ರ ₹5,205 ಬೆಂಬಲ ಬೆಲೆಯಲ್ಲಿ ಮಾರಾಟಕ್ಕೆ ಏನು ಸಿದ್ಧತೆ ಬೇಕು — ಸರಳ ಮಾಹಿತಿ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/soil-testing-soil-health-card/"><div class="media r-16x9"><img src="/images/2026-12-18-soil-testing-soil-health-card.jpg" alt="ಮಣ್ಣು ಪರೀಕ್ಷಾ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಮಣ್ಣಿನ ಮಾದರಿ ವಿಶ್ಲೇಷಣೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/farming/" style="--c:#2e7d32">ಕೃಷಿ</a>
-    <h3 class="h-md"><a href="/posts/soil-testing-soil-health-card/">Soil Health Card: ರೈತರೇ, ಗೊಬ್ಬರದ ಖರ್ಚು ಉಳಿಸಬೇಕೇ? ಉಚಿತ ಮಣ್ಣು ಪರೀಕ್ಷೆ, ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಪಡೆಯುವುದು ಹೇಗೆ</a></h3>
-    <p class="sum">ಗೊಬ್ಬರಕ್ಕೆ ಹೆಚ್ಚು ಹಣ ಖರ್ಚು ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಹೊಲದ ಮಣ್ಣಿಗೆ ನಿಜವಾಗಿ ಏನು ಬೇಕು ಎಂದು ತಿಳಿಯಿರಿ. 12 ಅಂಶಗಳ ಪರೀಕ್ಷೆ ನೀಡುವ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಉಚಿತ — ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂಬ ಪೂರ್ಣ ಮಾಹಿತಿ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 18, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article></div>
-</section><section class="cat-block">
-  <div class="sec-title" style="--c:#3949ab"><h2>ಜ್ಯೋತಿಷ್ಯ</h2><a href="/category/astrology/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="cat-grid">
-    <article class="card flat">
   <a href="/posts/eclipse-2027-india-dates/"><div class="media r-16x9"><img src="/images/2026-12-21-eclipse-2027-india-dates.jpg" alt="ಭಾರತದಲ್ಲಿ ಫಿಲ್ಟರ್ ಮೂಲಕ ಕಂಡ ಖಂಡಗ್ರಾಸ ಸೂರ್ಯಗ್ರಹಣ, ಅರ್ಧಚಂದ್ರಾಕಾರದ ಸೂರ್ಯ" loading="lazy" decoding="async"></div></a>
   <div class="card-body">
     <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
     <h3 class="h-md"><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a></h3>
-    <p class="sum">2027ರಲ್ಲಿ ಎರಡು ಸೂರ್ಯಗ್ರಹಣ, ಮೂರು ಚಂದ್ರಗ್ರಹಣ. ಭಾರತದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವುದು ಆಗಸ್ಟ್ 2ರ ಖಂಡಗ್ರಾಸ ಸೂರ್ಯಗ್ರಹಣ. ದಿನಾಂಕ, ಬೆಂಗಳೂರಿನ ಸಮಯ, ಸೂತಕ ನಿಯಮ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ನೋಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>7 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article>
-    <ul class="rows plain"><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
-    <h4 class="h-sm"><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 20, 2026</span>
-  </div>
-</li><li class="row">
-  
-  <div>
-    <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
-    <h4 class="h-sm"><a href="/posts/panchanga-five-limbs-explained/">Panchang: ತಿಥಿ, ನಕ್ಷತ್ರ, ಯೋಗ ಎಂದರೇನು ಗೊತ್ತೇ? ಪಂಚಾಂಗ ಓದುವುದನ್ನು ಸುಲಭವಾಗಿ ಕಲಿಯಿರಿ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
-  </div>
-</li></ul>
-  </div>
-</section><section><div class="sec-title" style="--c:var(--brand)"><h2>ಇನ್ನಷ್ಟು ಓದಿ</h2></div><div class="grid"><article class="card">
-  <a href="/posts/eclipse-2027-india-dates/"><div class="media r-16x9"><img src="/images/2026-12-21-eclipse-2027-india-dates.jpg" alt="ಭಾರತದಲ್ಲಿ ಫಿಲ್ಟರ್ ಮೂಲಕ ಕಂಡ ಖಂಡಗ್ರಾಸ ಸೂರ್ಯಗ್ರಹಣ, ಅರ್ಧಚಂದ್ರಾಕಾರದ ಸೂರ್ಯ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
-    <h3 class="h-md"><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a></h3>
-    <p class="sum">2027ರಲ್ಲಿ ಎರಡು ಸೂರ್ಯಗ್ರಹಣ, ಮೂರು ಚಂದ್ರಗ್ರಹಣ. ಭಾರತದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವುದು ಆಗಸ್ಟ್ 2ರ ಖಂಡಗ್ರಾಸ ಸೂರ್ಯಗ್ರಹಣ. ದಿನಾಂಕ, ಬೆಂಗಳೂರಿನ ಸಮಯ, ಸೂತಕ ನಿಯಮ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ನೋಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.</p>
+    
     <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>7 ನಿಮಿಷ ಓದು</span>
   </div>
 </article><article class="card">
@@ -725,88 +453,280 @@ body { font-size: 16px; }
   <div class="card-body">
     <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
     <h3 class="h-md"><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a></h3>
-    <p class="sum">₹500 ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಮೊತ್ತದ ಡಿಜಿಟಲ್ ವಹಿವಾಟುಗಳಿಗೆ SMS ಕಳುಹಿಸಬೇಕೇ ಬೇಡವೇ ಎಂಬುದನ್ನು ಬ್ಯಾಂಕುಗಳೇ ನಿರ್ಧರಿಸಬಹುದು ಎಂದು ವರದಿಯಾಗಿದೆ. ಜನವರಿಯಿಂದ ಮೊಬೈಲ್ ಸೇವೆಯ ಗುಣಮಟ್ಟದ ಹೊಸ TRAI ನಿಯಮಗಳೂ ಜಾರಿಗೆ ಬರುತ್ತಿವೆ.</p>
+    
     <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 21, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
   </div>
-</article><article class="card">
-  <a href="/posts/vaikuntha-ekadashi-tirumala/"><div class="media r-16x9"><img src="/images/2026-12-20-vaikuntha-ekadashi-tirumala.jpg" alt="ತಿರುಮಲ ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ ದೇವಾಲಯದ ಮುಖ್ಯ ದ್ವಾರ ಮತ್ತು ಗೋಪುರ (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
+</article><ul class="rows plain front-mid-more"><li class="row">
+  
+  <div>
     <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h3 class="h-md"><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a></h3>
-    <p class="sum">ಇಂದು ವೈಕುಂಠ ಏಕಾದಶಿ. ತಿರುಮಲದಲ್ಲಿ ಡಿಸೆಂಬರ್ 20ರಿಂದ 29ರವರೆಗೆ ಹತ್ತು ದಿನಗಳ ವೈಕುಂಠ ದ್ವಾರ ದರ್ಶನ ಆರಂಭವಾಗಿದೆ. ಹಬ್ಬದ ಮಹತ್ವ, ಆಚರಣೆ ಮತ್ತು ಭಕ್ತರಿಗೆ ಮಾಹಿತಿ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>7 ನಿಮಿಷ ಓದು</span>
+    <h4 class="h-sm"><a href="/posts/aadhaar-deceased-deactivation/">Aadhaar Update: ಮನೆಯಲ್ಲಿ ಯಾರಾದರೂ ನಿಧನರಾದರೆ ಅವರ ಆಧಾರ್ ಏನು ಮಾಡಬೇಕು? 3 ಕೋಟಿ ಆಧಾರ್ ನಿಷ್ಕ್ರಿಯ — ಮನೆಯಿಂದಲೇ ವರದಿ ಮಾಡುವ ವಿಧಾನ</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
   </div>
-</article><article class="card">
-  <a href="/posts/vaara-bhavishya-20-26-december/"><div class="media r-16x9"><img src="/images/rashi-bhavishya.svg" alt="ಹನ್ನೆರಡು ರಾಶಿಗಳ ಚಕ್ರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
-    <h3 class="h-md"><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a></h3>
-    <p class="sum">ಡಿಸೆಂಬರ್ 20ರಿಂದ 26ರವರೆಗಿನ ಗ್ರಹಗೋಚಾರದ ಆಧಾರದಲ್ಲಿ ಮೇಷದಿಂದ ಮೀನದವರೆಗೆ 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ, ಅನುಕೂಲ ದಿನಗಳು ಮತ್ತು ಚಂದ್ರಾಷ್ಟಮ ದಿನಗಳು.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>12 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/datta-jayanti-ganagapura/"><div class="media r-16x9"><img src="/images/2026-12-20-datta-jayanti-ganagapura.jpg" alt="ಕಲಬುರಗಿ ಜಿಲ್ಲೆಯ ಗಾಣಗಾಪುರದ ಶ್ರೀ ದತ್ತಾತ್ರೇಯ ದೇವಸ್ಥಾನದ ಬಣ್ಣಬಣ್ಣದ ಗೋಪುರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h3 class="h-md"><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></h3>
-    <p class="sum">ಈ ಬಾರಿ ದತ್ತ ಜಯಂತಿ ಡಿಸೆಂಬರ್ 23ರಂದು. ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರರ ಏಕರೂಪ ಎನಿಸಿದ ದತ್ತಾತ್ರೇಯರ ಕಥೆ, ಸಂಕೇತಗಳು ಮತ್ತು ಕಲಬುರಗಿಯ ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹತ್ವ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/ragi-harvest-storage-msp/"><div class="media r-16x9"><img src="/images/2026-12-20-ragi-harvest-storage-msp.jpg" alt="ತೆಂಗಿನ ಮರಗಳ ನಡುವೆ ಹಸಿರಾಗಿ ಬೆಳೆದ ರಾಗಿ ಹೊಲ, ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಹಳ್ಳಿಯ ಮನೆಗಳು" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/farming/" style="--c:#2e7d32">ಕೃಷಿ</a>
-    <h3 class="h-md"><a href="/posts/ragi-harvest-storage-msp/">Ragi MSP: ರಾಗಿಗೆ ಕ್ವಿಂಟಾಲ್‌ಗೆ ₹5,205 ಬೆಂಬಲ ಬೆಲೆ! ಕಟಾವು, ಒಣಗಿಸುವಿಕೆ, ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಈ ತಪ್ಪು ಮಾಡಬೇಡಿ</a></h3>
-    <p class="sum">ರಾಗಿ ಕಟಾವು ಯಾವಾಗ, ಕಾಳನ್ನು ಎಷ್ಟು ಒಣಗಿಸಬೇಕು, ಹುಳ ಬಾರದಂತೆ ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು ಮತ್ತು 2026-27ರ ₹5,205 ಬೆಂಬಲ ಬೆಲೆಯಲ್ಲಿ ಮಾರಾಟಕ್ಕೆ ಏನು ಸಿದ್ಧತೆ ಬೇಕು — ಸರಳ ಮಾಹಿತಿ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/avengers-doomsday-review-roundup/"><div class="media r-16x9"><img src="/images/2026-12-20-avengers-doomsday-review-roundup.jpg" alt="ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರದ ಅಧಿಕೃತ ಪೋಸ್ಟರ್" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/entertainment/" style="--c:#8e24aa">ಮನರಂಜನೆ</a>
-    <h3 class="h-md"><a href="/posts/avengers-doomsday-review-roundup/">Avengers Doomsday Review: ವಿಮರ್ಶಕರಿಂದ ಶೇ 40, ಪ್ರೇಕ್ಷಕರಿಂದ ಶೇ 83! &quot;ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ&quot; ನೋಡಬಹುದೇ? ವಿಮರ್ಶಕರು ಹೇಳಿದ್ದೇನು</a></h3>
-    <p class="sum">ಮಾರ್ವೆಲ್‌ನ 'ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ' ಬಗ್ಗೆ ವಿಮರ್ಶಕರ ಅಭಿಪ್ರಾಯ ಹಂಚಿಹೋಗಿದೆ; ಡಾಕ್ಟರ್ ಡೂಮ್ ಪಾತ್ರಕ್ಕೆ ಮೆಚ್ಚುಗೆ, ಕಥೆಯ ಗೊಂದಲಕ್ಕೆ ಟೀಕೆ. ರೇಟಿಂಗ್ ಮತ್ತು ಭಾರತದ ಗಳಿಕೆಯ ವಿವರ ಇಲ್ಲಿದೆ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 20, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/epfo-withdrawal-rules-swp/"><div class="media r-16x9"><img src="/images/2026-12-19-epfo-withdrawal-rules-swp.jpg" alt="EPFO ಲಾಂಛನ ಮತ್ತು ನಾಣ್ಯ ತುಂಬಿದ ಉಳಿತಾಯ ಜಾಡಿಯಿಂದ ಕ್ಯಾಲೆಂಡರ್ ಕಡೆಗೆ ಹರಿಯುವ ರೂಪಾಯಿ ನಾಣ್ಯಗಳು — ನಿಯಮಿತ PF ಪಾವತಿಯ ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
+</li><li class="row">
+  
+  <div>
     <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h3 class="h-md"><a href="/posts/epfo-withdrawal-rules-swp/">EPFO New Rules: PF ಹಣ ಪಡೆಯುವುದು ಇನ್ನಷ್ಟು ಸುಲಭ! ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 10ಕ್ಕೆ ಇಳಿಕೆ, ನಿವೃತ್ತರಿಗೆ ತಿಂಗಳ ಕಂತು — EPFO ಮಂಡಳಿ ಒಪ್ಪಿಗೆ</a></h3>
-    <p class="sum">PF ಖಾತೆಯಲ್ಲಿ ಕಡ್ಡಾಯ ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 25ರಿಂದ ಶೇ 10ಕ್ಕೆ, ಅಂತಿಮ ಹಿಂಪಡೆಯುವಿಕೆಯ ಕಾಯುವ ಅವಧಿ 12ರಿಂದ 2 ತಿಂಗಳಿಗೆ ಇಳಿಕೆ. ನಿವೃತ್ತರಿಗೆ SWP ಸೌಲಭ್ಯ. ಏನು, ಯಾವಾಗ?</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
+    <h4 class="h-sm"><a href="/posts/yuva-nidhi-scheme-guide/">Yuva Nidhi: ಪದವಿ ಮುಗಿದರೂ ಕೆಲಸ ಸಿಕ್ಕಿಲ್ಲವೇ? ತಿಂಗಳಿಗೆ ₹3,000 ನೆರವು — ಯುವನಿಧಿಗೆ ಯಾರು ಅರ್ಹರು, ಅರ್ಜಿ ಹೇಗೆ?</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
   </div>
-</article><article class="card">
-  <a href="/posts/aadhaar-deceased-deactivation/"><div class="media r-16x9"><img src="/images/2026-12-19-aadhaar-deceased-deactivation.jpg" alt="ಭೋಪಾಲ್‌ನ ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರದ ಮುಂದೆ ಸರತಿಯಲ್ಲಿ ನಿಂತಿರುವ ಜನರು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h3 class="h-md"><a href="/posts/aadhaar-deceased-deactivation/">Aadhaar Update: ಮನೆಯಲ್ಲಿ ಯಾರಾದರೂ ನಿಧನರಾದರೆ ಅವರ ಆಧಾರ್ ಏನು ಮಾಡಬೇಕು? 3 ಕೋಟಿ ಆಧಾರ್ ನಿಷ್ಕ್ರಿಯ — ಮನೆಯಿಂದಲೇ ವರದಿ ಮಾಡುವ ವಿಧಾನ</a></h3>
-    <p class="sum">ಮೃತಪಟ್ಟವರ 3 ಕೋಟಿಗೂ ಹೆಚ್ಚು ಆಧಾರ್ ಸಂಖ್ಯೆಗಳನ್ನು UIDAI ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದೆ. ಕುಟುಂಬದವರು myAadhaar ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮರಣ ವರದಿ ಮಾಡುವ ಸೌಲಭ್ಯದ ವಿವರ ಇಲ್ಲಿದೆ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>4 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/yuva-nidhi-scheme-guide/"><div class="media r-16x9"><img src="/images/2026-12-19-yuva-nidhi-scheme-guide.jpg" alt="ಹಳ್ಳಿ ಮನೆಯ ಕಿಟಕಿಯ ಬಳಿ ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ ಉದ್ಯೋಗ ಹುಡುಕುತ್ತಿರುವ ಯುವಕ, ಮೇಜಿನ ಮೇಲೆ ಪದವಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಹಣ ಜಮೆಯ ಸೂಚನೆಯಿರುವ ಫೋನ್ — ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"><span class="ai-badge">AI ಚಿತ್ರ</span></div></a>
-  <div class="card-body">
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h3 class="h-md"><a href="/posts/yuva-nidhi-scheme-guide/">Yuva Nidhi: ಪದವಿ ಮುಗಿದರೂ ಕೆಲಸ ಸಿಕ್ಕಿಲ್ಲವೇ? ತಿಂಗಳಿಗೆ ₹3,000 ನೆರವು — ಯುವನಿಧಿಗೆ ಯಾರು ಅರ್ಹರು, ಅರ್ಜಿ ಹೇಗೆ?</a></h3>
-    <p class="sum">ಯುವನಿಧಿ ಯೋಜನೆಯಡಿ ನಿರುದ್ಯೋಗಿ ಪದವೀಧರರಿಗೆ ತಿಂಗಳಿಗೆ ₹3,000, ಡಿಪ್ಲೊಮಾದಾರರಿಗೆ ₹1,500 ಸಿಗುತ್ತದೆ. ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ವಿಧಾನದ ಸರಳ ಮಾರ್ಗದರ್ಶಿ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
-  </div>
-</article><article class="card">
-  <a href="/posts/sim-binding-messaging-apps-rules/"><div class="media r-16x9"><img src="/images/2026-12-19-sim-binding-messaging-apps-rules.jpg" alt="ಮೊಬೈಲ್ ಫೋನ್ ಪಕ್ಕದಲ್ಲಿ ನ್ಯಾನೋ ಸಿಮ್ ಕಾರ್ಡ್ ಮತ್ತು ಸಿಮ್ ಟ್ರೇ" loading="lazy" decoding="async"></div></a>
-  <div class="card-body">
+</li><li class="row">
+  
+  <div>
     <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h3 class="h-md"><a href="/posts/sim-binding-messaging-apps-rules/">SIM Binding: ಜನವರಿ 1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ? &quot;ಸಿಮ್ ಬೈಂಡಿಂಗ್&quot; ನಿಯಮ ಸಡಿಲ — ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕಾದ್ದು</a></h3>
-    <p class="sum">ಮೆಸೇಜಿಂಗ್ ಆ್ಯಪ್‌ಗಳ ಖಾತೆ ಫೋನ್‌ನಲ್ಲಿರುವ ಸಕ್ರಿಯ ಸಿಮ್‌ಗೆ ಜೋಡಣೆಯಾಗಿರಬೇಕೆಂಬ ನಿಯಮವನ್ನು ದೂರಸಂಪರ್ಕ ಇಲಾಖೆ ಸಡಿಲಿಸಿದೆ. ಜನವರಿ 1ರಂದು ಯಾರ ಖಾತೆಯೂ ತಕ್ಷಣ ಸ್ಥಗಿತವಾಗುವುದಿಲ್ಲ.</p>
-    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>5 ನಿಮಿಷ ಓದು</span>
+    <h4 class="h-sm"><a href="/posts/sim-binding-messaging-apps-rules/">SIM Binding: ಜನವರಿ 1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ? &quot;ಸಿಮ್ ಬೈಂಡಿಂಗ್&quot; ನಿಯಮ ಸಡಿಲ — ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕಾದ್ದು</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 19, 2026</span>
   </div>
-</article><article class="card">
+</li></ul></div>
+  <aside class="front-side">
+    <section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="2026-12-22T16:43:28.177Z">
+  <div class="sp-top"><span class="sp-title">ಇಂದು</span><span class="sp-sub">ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು</span></div>
+  <div class="sp-tabs" role="tablist"><button type="button" role="tab" data-tab="panchanga" aria-selected="true">ಪಂಚಾಂಗ</button><button type="button" role="tab" data-tab="gold" aria-selected="false">ಚಿನ್ನ</button><button type="button" role="tab" data-tab="areca" aria-selected="false">ಅಡಿಕೆ</button></div>
+  <div class="sp-pane" role="tabpanel" data-pane="panchanga"><div class="sp-day" data-day="2026-12-22">
+  <p class="sp-lead"><strong>ಮಂಗಳವಾರ, ಡಿಸೆಂಬರ್ 22</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 2:24ರವರೆಗೆ</small></div><div class="sp-v"><b>ತ್ರಯೋದಶಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಬೆಳಿಗ್ಗೆ 10:45ರವರೆಗೆ</small></div><div class="sp-v"><b>ಕೃತ್ತಿಕಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ರಾತ್ರಿ 9:31ರವರೆಗೆ</small></div><div class="sp-v"><b>ಸಾಧ್ಯ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:37 / 5:58</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">3:08 – 4:33</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>9:27 – 10:52</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>12:18 – 1:43</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-23" hidden>
+  <p class="sp-lead"><strong>ಬುಧವಾರ, ಡಿಸೆಂಬರ್ 23</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಬೆಳಿಗ್ಗೆ 10:47ರವರೆಗೆ</small></div><div class="sp-v"><b>ಚತುರ್ದಶಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಬೆಳಿಗ್ಗೆ 7:56ರವರೆಗೆ</small></div><div class="sp-v"><b>ರೋಹಿಣಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಸಂಜೆ 5:14ರವರೆಗೆ</small></div><div class="sp-v"><b>ಶುಭ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:37 / 5:59</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">12:18 – 1:43</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>8:03 – 9:28</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>10:53 – 12:18</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-24" hidden>
+  <p class="sp-lead"><strong>ಗುರುವಾರ, ಡಿಸೆಂಬರ್ 24</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಬೆಳಿಗ್ಗೆ 6:58ರವರೆಗೆ</small></div><div class="sp-v"><b>ಹುಣ್ಣಿಮೆ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ರಾತ್ರಿ 1:46 (ಮರುದಿನ)ರವರೆಗೆ</small></div><div class="sp-v"><b>ಆರ್ದ್ರಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಮಧ್ಯಾಹ್ನ 12:50ರವರೆಗೆ</small></div><div class="sp-v"><b>ಶುಕ್ಲ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:38 / 5:59</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">1:44 – 3:09</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>6:38 – 8:03</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>9:28 – 10:53</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-25" hidden>
+  <p class="sp-lead"><strong>ಶುಕ್ರವಾರ, ಡಿಸೆಂಬರ್ 25</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ರಾತ್ರಿ 11:26ರವರೆಗೆ</small></div><div class="sp-v"><b>ದ್ವಿತೀಯಾ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ರಾತ್ರಿ 10:49ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪುನರ್ವಸು</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಬೆಳಿಗ್ಗೆ 8:28ರವರೆಗೆ</small></div><div class="sp-v"><b>ಬ್ರಹ್ಮ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:38 / 6:00</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">10:54 – 12:19</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>3:09 – 4:35</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>8:03 – 9:29</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-26" hidden>
+  <p class="sp-lead"><strong>ಶನಿವಾರ, ಡಿಸೆಂಬರ್ 26</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ರಾತ್ರಿ 8:05ರವರೆಗೆ</small></div><div class="sp-v"><b>ತೃತೀಯಾ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ರಾತ್ರಿ 8:12ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪುಷ್ಯ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ರಾತ್ರಿ 12:21 (ಮರುದಿನ)ರವರೆಗೆ</small></div><div class="sp-v"><b>ವೈಧೃತಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:39 / 6:00</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">9:29 – 10:54</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>1:45 – 3:10</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>6:39 – 8:04</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-27" hidden>
+  <p class="sp-lead"><strong>ಭಾನುವಾರ, ಡಿಸೆಂಬರ್ 27</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಸಂಜೆ 5:13ರವರೆಗೆ</small></div><div class="sp-v"><b>ಚತುರ್ಥಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಸಂಜೆ 6:04ರವರೆಗೆ</small></div><div class="sp-v"><b>ಆಶ್ಲೇಷಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ರಾತ್ರಿ 8:52ರವರೆಗೆ</small></div><div class="sp-v"><b>ವಿಷ್ಕಂಭ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:39 / 6:01</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">4:36 – 6:01</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>12:20 – 1:45</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>3:10 – 4:36</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-28" hidden>
+  <p class="sp-lead"><strong>ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 2:58ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪಂಚಮಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಸಂಜೆ 4:32ರವರೆಗೆ</small></div><div class="sp-v"><b>ಮಘಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಸಂಜೆ 5:54ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪ್ರೀತಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:40 / 6:01</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">8:05 – 9:30</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>10:55 – 12:21</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>1:46 – 3:11</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-29" hidden>
+  <p class="sp-lead"><strong>ಮಂಗಳವಾರ, ಡಿಸೆಂಬರ್ 29</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 1:25ರವರೆಗೆ</small></div><div class="sp-v"><b>ಷಷ್ಠಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಮಧ್ಯಾಹ್ನ 3:42ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪೂರ್ವ ಫಲ್ಗುಣಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಮಧ್ಯಾಹ್ನ 3:29ರವರೆಗೆ</small></div><div class="sp-v"><b>ಆಯುಷ್ಮಾನ್</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:40 / 6:02</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">3:12 – 4:37</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>9:31 – 10:56</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>12:21 – 1:46</b></div></li>
+  </ul>
+</div>
+  <p class="sp-note">ಬೆಂಗಳೂರಿನ ಸಮಯ. ಲಾಹಿರಿ ಅಯನಾಂಶದ ಗಣನೆ; ಊರಿನಿಂದ ಊರಿಗೆ ಕೆಲವು ನಿಮಿಷ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು.</p></div><div class="sp-pane" role="tabpanel" data-pane="gold" data-later><p class="sp-lead"><strong>ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><span>ಡಿಸೆಂಬರ್ 22, ಸಂಜೆಯ ದರ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹12,364</small></div><div class="sp-v"><b>₹1,23,641</b><span class="sp-ch down">▼ 1,249</span></div></li>
+    <li><div class="sp-k"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹11,326</small></div><div class="sp-v"><b>₹1,13,255</b><span class="sp-ch down">▼ 1,144</span></div></li>
+    <li><div class="sp-k"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ</small></div><div class="sp-v"><b>₹1,43,680</b><span class="sp-ch down">▼ 4,370</span></div></li>
+  </ul>
+  <p class="sp-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಸಗಟು ದರ — 3% GST, ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಅಂಗಡಿ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p></div><div class="sp-pane" role="tabpanel" data-pane="areca" data-later><p class="sp-lead"><strong>ಅಡಿಕೆ ಧಾರಣೆ</strong><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
+  <ul class="sp-list"><li><div class="sp-k"><strong>ಶಿವಮೊಗ್ಗ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 18</small></div><div class="sp-v"><b>₹42,589</b><span class="sp-ch down">▼ 500</span></div></li><li><div class="sp-k"><strong>ಚನ್ನಗಿರಿ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹43,099</b><span class="sp-ch down">▼ 316</span></div></li><li><div class="sp-k"><strong>ಶಿರಸಿ — ಚಾಲಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹36,525</b><span class="sp-ch down">▼ 1,448</span></div></li><li><div class="sp-k"><strong>ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹47,200</b><span class="sp-ch up">▲ 2,200</span></div></li></ul>
+  <p class="sp-note">ಮೂಲ: <a href="https://agmarknet.gov.in/" target="_blank" rel="nofollow noopener">Agmarknet</a> (ಭಾರತ ಸರ್ಕಾರ), APMC ವರದಿ. ದಿನಾಂಕ = ಕೊನೆಯ ವಹಿವಾಟಿನ ದಿನ.</p></div>
+</section>
+    <div class="rashi-box">
+  <a class="rb-head" href="/posts/vaara-bhavishya-20-26-december/"><svg class="rb-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span><strong>ಈ ವಾರದ ರಾಶಿ ಭವಿಷ್ಯ</strong><small>ಡಿಸೆಂಬರ್ 20–26</small></span></a>
+  <div class="rb-grid"><a href="/posts/vaara-bhavishya-20-26-december/#rashi-1">ಮೇಷ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-2">ವೃಷಭ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-3">ಮಿಥುನ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-4">ಕರ್ಕಾಟಕ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-5">ಸಿಂಹ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-6">ಕನ್ಯಾ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-7">ತುಲಾ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-8">ವೃಶ್ಚಿಕ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-9">ಧನು</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-10">ಮಕರ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-11">ಕುಂಭ</a><a href="/posts/vaara-bhavishya-20-26-december/#rashi-12">ಮೀನ</a></div>
+</div>
+  </aside>
+</section><section class="cat-block">
+  <div class="sec-title" style="--c:#b3261e"><h2>ಸುದ್ದಿ</h2><a href="/category/news/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cat-grid">
+    <article class="card flat">
+  <a href="/posts/bhooguarantee-free-sites-housing/"><div class="media r-16x9"><img src="/images/2026-12-19-bhooguarantee-free-sites-housing.jpg" alt="ಹಸಿರು ಬೆಟ್ಟದ ತಪ್ಪಲಿನ ಬಯಲಿನಲ್ಲಿರುವ ಸಣ್ಣ ಹಳ್ಳಿ ಮನೆ — ಕರ್ನಾಟಕದ ಗ್ರಾಮೀಣ ನೋಟ" loading="lazy" decoding="async"></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
+    <h3 class="h-md"><a href="/posts/bhooguarantee-free-sites-housing/">Bhoo Guarantee: ಸ್ವಂತ ನಿವೇಶನ ಇಲ್ಲವೇ? 15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ, ಮನೆ ಕಟ್ಟಲು ₹2 ಲಕ್ಷ ನೆರವು — &quot;ಭೂ ಗ್ಯಾರಂಟಿ&quot; ಪೂರ್ಣ ವಿವರ</a></h3>
+    <p class="sum">ನಿವೇಶನರಹಿತ ಬಡ ಕುಟುಂಬಗಳಿಗೆ 15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ ಮತ್ತು 2026-27ರಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಮನೆ ನಿರ್ಮಾಣಕ್ಕೆ ರಾಜ್ಯ ಸಂಪುಟ ಒಪ್ಪಿಗೆ. ಅರ್ಹತೆ, ಆದ್ಯತೆ ಮತ್ತು ಅರ್ಜಿ ಪ್ರಕ್ರಿಯೆಯ ವಿವರ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article>
+    <ul class="rows plain"><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
+    <h4 class="h-sm"><a href="/posts/meity-meta-whatsapp-ai-assistants/">WhatsApp AI Chatbots: WhatsApp ನಲ್ಲಿ ChatGPT ಏಕೆ ಇಲ್ಲ? Meta ನಿರ್ಬಂಧದ ಬಗ್ಗೆ ಸಮನ್ಸ್ ನೀಡಲು ಮುಂದಾದ ಕೇಂದ್ರ ಸರ್ಕಾರ</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
+  </div>
+</li><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
+    <h4 class="h-sm"><a href="/posts/india-eu-fta-signed/">India EU FTA: ಯುರೋಪ್ ಕಾರುಗಳು ಅಗ್ಗವಾಗುತ್ತವೆಯೇ? ಭಾರತ–EU ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದಿಂದ ಏನು ಬದಲಾಗಲಿದೆ</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
+  </div>
+</li></ul>
+  </div>
+</section><section class="cat-block">
+  <div class="sec-title" style="--c:#0b57d0"><h2>ತಂತ್ರಜ್ಞಾನ</h2><a href="/category/tech/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cat-grid">
+    <article class="card flat">
   <a href="/posts/semicon-2-chip-design-pillar/"><div class="media r-16x9"><img src="/images/2026-12-19-semicon-2-chip-design-pillar.jpg" alt="ಹಲವು ಚಿಪ್ ವಿನ್ಯಾಸಗಳಿರುವ ಸೆಮಿಕಂಡಕ್ಟರ್ ವೇಫರ್‌ನ ಸಮೀಪ ನೋಟ" loading="lazy" decoding="async"></div></a>
   <div class="card-body">
     <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
     <h3 class="h-md"><a href="/posts/semicon-2-chip-design-pillar/">Semicon India 2.0: ಭಾರತದಲ್ಲೇ ಚಿಪ್ ವಿನ್ಯಾಸ! ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳಿಗೆ ₹15 ಕೋಟಿವರೆಗೆ ನೆರವು — ಸೆಮಿಕಾನ್ 2.0 ಯೋಜನೆಯ ವಿವರ</a></h3>
     <p class="sum">ಸೆಮಿಕಾನ್ ಇಂಡಿಯಾ 2.0 ಯೋಜನೆಯ ಚಿಪ್ ವಿನ್ಯಾಸ ವಿಭಾಗಕ್ಕೆ ಕೇಂದ್ರ ಡಿಸೆಂಬರ್ 18ರಂದು ಚಾಲನೆ ನೀಡಿದೆ. ಕನಿಷ್ಠ 200 ಕಂಪನಿಗಳ ಗುರಿ, ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳಿಗೆ ಬೀಜ ಧನ ಮತ್ತು ಸರ್ಕಾರಿ ಸಹ-ಹೂಡಿಕೆಯ ವಿವರ ಇಲ್ಲಿದೆ.</p>
     <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article>
+    <ul class="rows plain"><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
+    <h4 class="h-sm"><a href="/posts/google-gemini-transcribe-speech-ai/">Gemini Transcribe: ನೀವು ಮಾತನಾಡಿದ್ದನ್ನು ತಕ್ಷಣ ಅಕ್ಷರವಾಗಿಸುವ Google AI! 93 ಭಾಷೆಗಳಲ್ಲಿ ಲಭ್ಯ — ಕನ್ನಡಕ್ಕೆ ಏನು?</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
+  </div>
+</li><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
+    <h4 class="h-sm"><a href="/posts/google-ftc-settlement-schools-ai/">Google FTC Case: 100 ಕೋಟಿ ಡಾಲರ್ ದಂಡಕ್ಕೆ ಒಪ್ಪಿದ Google! ಮಕ್ಕಳ ಗೌಪ್ಯತೆ ಪ್ರಕರಣ — ಇನ್ನು ಶಾಲೆಗಳು, ಪೋಷಕರು Search ನಲ್ಲಿ AI ಆಫ್ ಮಾಡಬಹುದು</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
+  </div>
+</li><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
+    <h4 class="h-sm"><a href="/posts/us-states-sue-ai-companies/">AI Lawsuit: AI ಅಭಿವೃದ್ಧಿಯೇ &quot;ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಚಟುವಟಿಕೆ&quot;! OpenAI, Google, Meta ವಿರುದ್ಧ ಅಮೆರಿಕದ 4 ರಾಜ್ಯಗಳ ದಾವೆ</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
+  </div>
+</li></ul>
+  </div>
+</section><section class="cat-block">
+  <div class="sec-title" style="--c:#8e24aa"><h2>ಮನರಂಜನೆ</h2><a href="/category/entertainment/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cat-grid duo"><article class="card">
+  <a href="/posts/kannada-films-this-week/"><div class="media r-16x9"><img src="/images/2026-12-19-kannada-films-this-week.jpg" alt="ಕರ್ನಾಟಕದ ಏಕಪರದೆ ಚಿತ್ರಮಂದಿರ — ವೀರಭದ್ರೇಶ್ವರ ಟಾಕೀಸ್ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/entertainment/" style="--c:#8e24aa">ಮನರಂಜನೆ</a>
+    <h3 class="h-md"><a href="/posts/kannada-films-this-week/">Kannada Movies This Week: ಈ ವಾರಾಂತ್ಯ ಯಾವ ಕನ್ನಡ ಸಿನಿಮಾ ನೋಡ್ತೀರಾ? ತೆರೆಗೆ ಬಂದ 4 ಹೊಸ ಚಿತ್ರಗಳ ಪಟ್ಟಿ</a></h3>
+    <p class="sum">ಡಿಸೆಂಬರ್ ಮೂರನೇ ವಾರ ಸ್ಯಾಂಡಲ್‌ವುಡ್‌ನಲ್ಲಿ ಹಲವು ಸಿನಿಮಾಗಳು ಬಿಡುಗಡೆಯಾಗುತ್ತಿವೆ. ಹಾಸ್ಯ, ಪ್ರೇಮಕಥೆ, ಹಾರರ್ — ಎಲ್ಲ ಬಗೆಯ ಚಿತ್ರಗಳೂ ಪಟ್ಟಿಯಲ್ಲಿವೆ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 19, 2026<span class="dot"></span>2 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article><article class="card">
+  <a href="/posts/dr-rajkumar-legacy/"><div class="media r-16x9"><img src="/images/2026-12-18-dr-rajkumar-legacy.jpg" alt="ಹಳೆಯ ಭವ್ಯ ಚಿತ್ರಮಂದಿರ, ಪ್ರೊಜೆಕ್ಟರ್ ಬೆಳಕು ಮತ್ತು ಫಿಲ್ಮ್ ರೀಲ್‌ಗಳು — ಕನ್ನಡ ಸಿನಿಮಾದ ಸುವರ್ಣಯುಗದ ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"><span class="ai-badge">AI ಚಿತ್ರ</span></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/entertainment/" style="--c:#8e24aa">ಮನರಂಜನೆ</a>
+    <h3 class="h-md"><a href="/posts/dr-rajkumar-legacy/">Dr Rajkumar: ಅಗಲಿ 20 ವರ್ಷವಾದರೂ ಮನೆಮನೆಯಲ್ಲಿ &quot;ಅಣ್ಣಾವ್ರು&quot; ಜೀವಂತ! ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಇಂದಿಗೂ ಅಮರರಾಗಿರುವುದು ಏಕೆ?</a></h3>
+    <p class="sum">ಬಾಲನಟನಾಗಿ 1942ರಲ್ಲಿ ಆರಂಭವಾದ ಪಯಣ, 200ಕ್ಕೂ ಹೆಚ್ಚು ಚಿತ್ರಗಳು, ದಾದಾಸಾಹೇಬ್ ಫಾಲ್ಕೆ ಪ್ರಶಸ್ತಿ — ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಬದುಕು ಮತ್ತು ಕನ್ನಡ ನಾಡಿಗೆ ಅವರ ಕೊಡುಗೆಯ ಮೆಲುಕು.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 18, 2026<span class="dot"></span>4 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article></div>
+</section><section class="cat-block">
+  <div class="sec-title" style="--c:#c25e00"><h2>ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</h2><a href="/category/culture/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cat-grid">
+    <article class="card flat">
+  <a href="/posts/hampi-vijayanagara-heritage/"><div class="media r-16x9"><img src="/images/2026-12-18-hampi-vijayanagara-heritage.jpg" alt="ಹಂಪಿಯ ವಿಠ್ಠಲ ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿರುವ ಕಲ್ಲಿನ ರಥ" loading="lazy" decoding="async"></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
+    <h3 class="h-md"><a href="/posts/hampi-vijayanagara-heritage/">Hampi Tourism: ಒಂದು ಕಾಲದಲ್ಲಿ ಜಗತ್ತಿನ ದೊಡ್ಡ ನಗರಗಳಲ್ಲಿ ಒಂದು! ಹಂಪಿಯಲ್ಲಿ ನೋಡಲೇಬೇಕಾದ ಸ್ಥಳಗಳ ಪಟ್ಟಿ</a></h3>
+    <p class="sum">1986ರಲ್ಲಿ ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆ ಪಟ್ಟಿಗೆ ಸೇರಿದ ಹಂಪಿ, ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿಯಾಗಿತ್ತು. ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯದಿಂದ ಕಲ್ಲಿನ ರಥದವರೆಗೆ — ಚಳಿಗಾಲದ ಪ್ರವಾಸಕ್ಕೆ ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶಿ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 18, 2026<span class="dot"></span>3 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article>
+    <ul class="rows plain"><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
+    <h4 class="h-sm"><a href="/posts/makara-sankranti-2027/">Makar Sankranti 2027: ಸಂಕ್ರಾಂತಿ 2027 ಯಾವ ದಿನ ಗೊತ್ತೇ? ಎಳ್ಳು-ಬೆಲ್ಲ, ಕಿಚ್ಚು ಹಾಯಿಸುವ ಆಚರಣೆಯ ಹಿಂದಿನ ಅರ್ಥ</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 18, 2026</span>
+  </div>
+</li><li class="row">
+  
+  <div>
+    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
+    <h4 class="h-sm"><a href="/posts/dhanurmasa-significance/">Dhanurmasa 2026: ಧನುರ್ಮಾಸದಲ್ಲಿ ಮುಂಜಾನೆಯೇ ಪೂಜೆ ಏಕೆ? ಹುಗ್ಗಿ ನೈವೇದ್ಯ, ತಿರುಪ್ಪಾವೈ ಹಿಂದಿನ ವಿಶೇಷ ಕಾರಣ ಇಲ್ಲಿದೆ</a></h4>
+    <span class="meta">ಡಿಸೆಂಬರ್ 16, 2026</span>
+  </div>
+</li></ul>
+  </div>
+</section><div class="cat-pair"><section class="cat-block half"><div class="sec-title" style="--c:#2e7d32"><h2>ಕೃಷಿ</h2><a href="/category/farming/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><article class="card">
+  <a href="/posts/soil-testing-soil-health-card/"><div class="media r-16x9"><img src="/images/2026-12-18-soil-testing-soil-health-card.jpg" alt="ಮಣ್ಣು ಪರೀಕ್ಷಾ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಮಣ್ಣಿನ ಮಾದರಿ ವಿಶ್ಲೇಷಣೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/farming/" style="--c:#2e7d32">ಕೃಷಿ</a>
+    <h3 class="h-md"><a href="/posts/soil-testing-soil-health-card/">Soil Health Card: ರೈತರೇ, ಗೊಬ್ಬರದ ಖರ್ಚು ಉಳಿಸಬೇಕೇ? ಉಚಿತ ಮಣ್ಣು ಪರೀಕ್ಷೆ, ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಪಡೆಯುವುದು ಹೇಗೆ</a></h3>
+    <p class="sum">ಗೊಬ್ಬರಕ್ಕೆ ಹೆಚ್ಚು ಹಣ ಖರ್ಚು ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಹೊಲದ ಮಣ್ಣಿಗೆ ನಿಜವಾಗಿ ಏನು ಬೇಕು ಎಂದು ತಿಳಿಯಿರಿ. 12 ಅಂಶಗಳ ಪರೀಕ್ಷೆ ನೀಡುವ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಉಚಿತ — ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂಬ ಪೂರ್ಣ ಮಾಹಿತಿ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 18, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article></section><section class="cat-block half"><div class="sec-title" style="--c:#3949ab"><h2>ಜ್ಯೋತಿಷ್ಯ</h2><a href="/category/astrology/" class="more">ಎಲ್ಲಾ ನೋಡಿ <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><article class="card">
+  <a href="/posts/panchanga-five-limbs-explained/"><div class="media r-16x9"><img src="/images/2026-12-18-panchanga-five-limbs-explained.jpg" alt="ಸಾಂಪ್ರದಾಯಿಕ ಮುದ್ರಿತ ಪಂಚಾಂಗದ ಮುಖಪುಟ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)" loading="lazy" decoding="async"></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/astrology/" style="--c:#3949ab">ಜ್ಯೋತಿಷ್ಯ</a>
+    <h3 class="h-md"><a href="/posts/panchanga-five-limbs-explained/">Panchang: ತಿಥಿ, ನಕ್ಷತ್ರ, ಯೋಗ ಎಂದರೇನು ಗೊತ್ತೇ? ಪಂಚಾಂಗ ಓದುವುದನ್ನು ಸುಲಭವಾಗಿ ಕಲಿಯಿರಿ</a></h3>
+    <p class="sum">ಹಬ್ಬದ ದಿನ, ಶುಭ ಮುಹೂರ್ತ, ರಾಹುಕಾಲ — ಎಲ್ಲಕ್ಕೂ ಆಧಾರ ಪಂಚಾಂಗ. ಸೂರ್ಯ-ಚಂದ್ರರ ಚಲನೆಯನ್ನು ಆಧರಿಸಿದ ಈ ಪ್ರಾಚೀನ ಕಾಲಗಣನೆಯ ಐದು ಅಂಗಗಳನ್ನು ಸರಳವಾಗಿ ತಿಳಿಯೋಣ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 18, 2026<span class="dot"></span>6 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article></section></div><section><div class="sec-title" style="--c:var(--brand)"><h2>ಇನ್ನಷ್ಟು ಓದಿ</h2></div><div class="grid"><article class="card">
+  <a href="/posts/upi-fraud-safety-tips/"><div class="media r-16x9"><img src="/images/2026-12-18-upi-fraud-safety-tips.jpg" alt="ಮನೆಯಲ್ಲಿ ಮೊಬೈಲ್ ಹಿಡಿದ ಕೈ, ಪರದೆಯ ಮೇಲೆ ಎಚ್ಚರಿಕೆಯ ಕೆಂಪು ಗುರಾಣಿ — ಆನ್‌ಲೈನ್ ವಂಚನೆಯ ಸಾಂಕೇತಿಕ ಚಿತ್ರ" loading="lazy" decoding="async"><span class="ai-badge">AI ಚಿತ್ರ</span></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
+    <h3 class="h-md"><a href="/posts/upi-fraud-safety-tips/">UPI Fraud: “ಹಣ ಬರಲು PIN ಹಾಕಿ” ಎಂದರೆ ಎಚ್ಚರ! UPI ವಂಚನೆಯಿಂದ ಪಾರಾಗಲು ಈ 8 ನಿಯಮ ಮರೆಯಬೇಡಿ</a></h3>
+    <p class="sum">“ಹಣ ಬರಲು PIN ಹಾಕಿ” ಎಂದರೆ ಅದು ವಂಚನೆ. UPI ಪಾವತಿಗಳಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರಲು ಸರಳ ನಿಯಮಗಳು ಮತ್ತು ವಂಚನೆಯಾದರೆ ತಕ್ಷಣ ಏನು ಮಾಡಬೇಕು ಎಂಬ ಮಾಹಿತಿ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 18, 2026<span class="dot"></span>4 ನಿಮಿಷ ಓದು</span>
+  </div>
+</article><article class="card">
+  <a href="/posts/what-are-ai-agents/"><div class="media r-16x9"><img src="/images/2026-12-17-what-are-ai-agents.jpg" alt="ಡೇಟಾ ಸೆಂಟರ್‌ನಲ್ಲಿರುವ ಸರ್ವರ್‌ಗಳ ಸಾಲುಗಳು" loading="lazy" decoding="async"></div></a>
+  <div class="card-body">
+    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
+    <h3 class="h-md"><a href="/posts/what-are-ai-agents/">AI Agents: ನಿಮ್ಮ ಕೆಲಸವನ್ನು ನಿಮ್ಮ ಬದಲು ಮಾಡುವ AI! &quot;AI ಏಜೆಂಟ್&quot; ಎಂದರೇನು, ಚಾಟ್‌ಬಾಟ್‌ಗಿಂತ ಹೇಗೆ ಭಿನ್ನ?</a></h3>
+    <p class="sum">ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಕೊಡುವ ಚಾಟ್‌ಬಾಟ್‌ನಿಂದ ಮುಂದೆ ಹೋಗಿ, ನಿಮ್ಮ ಪರವಾಗಿ ಕೆಲಸ ಮಾಡುವ &quot;AI ಏಜೆಂಟ್&quot;ಗಳು ಈಗ ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ದೊಡ್ಡ ಚರ್ಚೆ. ಅವು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ, ಎಚ್ಚರಿಕೆ ಏಕೆ ಬೇಕು ಎಂಬುದನ್ನು ತಿಳಿಯೋಣ.</p>
+    <span class="meta"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>ಡಿಸೆಂಬರ್ 17, 2026<span class="dot"></span>3 ನಿಮಿಷ ಓದು</span>
   </div>
 </article></div></section>
 </main>
@@ -828,6 +748,6 @@ body { font-size: 16px; }
   </div>
   <div class="wrap foot-bottom"><span>© 2026 ವಾರ್ತಾ ವಿಹಾರಿ. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>vaartavihari.in</span></div>
 </footer>
-<script src="/assets/site.js?v=1ebb64fc" defer></script>
+<script src="/assets/site.js?v=e9ebe540" defer></script>
 </body>
 </html>

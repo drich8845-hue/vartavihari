@@ -102,10 +102,11 @@ img { max-width: 100%; display: block; }
 .tb-list { list-style: none; margin: 0; padding: 4px 18px 8px; counter-reset: tb; }
 .tb-list li { counter-increment: tb; display: grid; grid-template-columns: 34px 1fr; column-gap: 10px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
 .tb-list li:last-child { border-bottom: 0; }
-.tb-list li::before { content: counter(tb); grid-row: span 2; font: 800 24px/1.2 var(--serif); color: var(--brand); }
+.tb-list li::before { content: counter(tb); grid-row: span 3; font: 800 24px/1.2 var(--serif); color: var(--brand); }
 .tb-list .kicker { margin-bottom: 2px; }
 .tb-link { font: 700 19px/1.5 var(--serif); color: var(--ink); }
 .tb-link:hover { color: var(--brand); }
+.tb-sum { grid-column: 2; margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 760px) {
 .tb-head { padding: 10px 14px; }
 .tb-list { padding: 2px 14px 6px; }
@@ -170,39 +171,50 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .card .media { margin-bottom: 12px; }
 .card .h-md { font-size: 18px; }
 .side-box .sec-title { border-top-color: var(--brand); }
-.rates-box { margin-bottom: 26px; border: 1px solid #ecdcb0; border-top: 4px solid var(--gold); border-radius: 0 0 10px 10px; background: linear-gradient(180deg, #fffaf0, #fff 60%); box-shadow: var(--shadow); scroll-margin-top: 80px; }
-.rt-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px 8px; }
-.rt-head strong { display: block; font: 800 17.5px/1.4 var(--serif); color: var(--navy); }
-.rt-head small { color: var(--muted); font-size: 12.5px; }
-.rt-ic { width: 38px; height: 38px; flex: none; border-radius: 50%; display: grid; place-items: center; font: 700 19px/1 var(--latin); color: #fff; background: linear-gradient(145deg, #e3b94f, #a87b1c); box-shadow: inset 0 -2px 0 rgba(0,0,0,.18); }
-.rt-list { list-style: none; margin: 0; padding: 0 16px; }
-.rt-list li { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #ecdcb0; }
-.rt-list li:last-child { border-bottom: 0; }
-.rt-name strong { display: block; font-size: 15.5px; color: var(--ink); line-height: 1.4; }
-.rt-name small, .rt-val small { display: block; color: var(--muted); font-size: 12px; line-height: 1.5; }
-.rt-val { text-align: right; }
-.rt-val b { font: 700 17px/1.3 var(--latin); color: var(--navy); }
-.rt-ch { display: block; font: 600 12px/1.5 var(--latin); }
-.rt-ch.up { color: #15803d; }
-.rt-ch.down { color: var(--brand); }
-.rt-ch.same { color: var(--muted); }
-.rt-note { margin: 0; padding: 10px 16px 14px; font-size: 12px; line-height: 1.6; color: var(--muted); border-top: 1px solid #f1e6c8; }
-.rt-note a { color: #1d4ed8; font-weight: 600; }
-.rail-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
-.rail .rates-box { position: sticky; top: 76px; }
+.side-panel { margin-bottom: 26px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); scroll-margin-top: 80px; }
+.sp-top { display: flex; align-items: baseline; gap: 10px; padding: 14px 16px 12px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; }
+.sp-title { font: 800 20px/1.2 var(--serif); }
+.sp-sub { font-size: 13px; color: #b9c3d3; }
+.sp-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border-bottom: 1px solid var(--line); background: var(--tint); }
+.sp-tabs button { appearance: none; border: 0; background: none; padding: 10px 4px 9px; font: 600 14px/1.3 var(--sans); color: var(--ink-2); cursor: pointer; border-bottom: 3px solid transparent; }
+.sp-tabs button:hover { color: var(--ink); }
+.sp-tabs button[aria-selected="true"] { color: var(--brand); border-bottom-color: var(--brand); background: var(--paper); }
+.side-panel:not(.js) .sp-tabs { display: none; }
+.side-panel.js .sp-pane[hidden] { display: none; }
+.sp-pane + .sp-pane { border-top: 1px solid var(--line); }
+.side-panel.js .sp-pane + .sp-pane { border-top: 0; }
+.sp-lead { margin: 0; padding: 12px 16px 4px; line-height: 1.5; }
+.sp-lead strong { display: block; font: 700 16px/1.4 var(--serif); color: var(--navy); }
+.sp-lead span { font-size: 12.5px; color: var(--muted); }
+.sp-list { list-style: none; margin: 0; padding: 0 16px; }
+.sp-list li { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line-2); }
+.sp-list li:last-child { border-bottom: 0; }
+.sp-k strong { display: block; font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+.sp-k small { display: block; color: var(--muted); font-size: 12px; line-height: 1.45; }
+.sp-v { text-align: right; line-height: 1.4; }
+.sp-v b { font-weight: 700; font-size: 15px; color: var(--navy); white-space: nowrap; }
+.sp-v b.warn { color: var(--brand); }
+.sp-ch { display: block; font: 600 12px/1.5 var(--latin); }
+.sp-ch.up { color: #15803d; }
+.sp-ch.down { color: var(--brand); }
+.sp-ch.same { color: var(--muted); }
+.sp-note { margin: 4px 0 0; padding: 9px 16px 13px; font-size: 11.5px; line-height: 1.6; color: var(--muted); background: var(--tint); border-top: 1px solid var(--line-2); }
+.sp-note a { color: #1d4ed8; font-weight: 600; }
+.rail-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; align-items: start; }
+.rail .side-panel, .article-side .sticky { position: sticky; top: 76px; }
 .rail-main .cat-top .lead-story { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .rail-main .cat-top .lead-story .media { margin-bottom: 12px; }
-.rates-strip { display: none; background: #fff8e6; border-bottom: 1px solid #ecdcb0; color: var(--ink); font-size: 13.5px; }
+.rates-strip { display: none; background: #fbf7ec; border-bottom: 1px solid #ecdcb0; color: var(--ink); font-size: 13.5px; }
 .rs-in { display: flex; align-items: center; gap: 14px; overflow-x: auto; white-space: nowrap; padding-top: 7px; padding-bottom: 7px; scrollbar-width: none; }
 .rs-in::-webkit-scrollbar { display: none; }
 .rs-in b { font-family: var(--latin); color: var(--navy); }
-.rs-label { flex: none; background: var(--gold); color: #fff; font-weight: 700; padding: 2px 10px; border-radius: 3px; font-size: 12.5px; }
+.rs-label { flex: none; background: var(--navy); color: #fff; font-weight: 700; padding: 2px 10px; border-radius: 3px; font-size: 12.5px; }
+.rs-more { color: var(--brand); font-weight: 600; }
 @media (max-width: 1080px) {
 .rates-strip { display: block; }
 .rail-wrap { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .rail { max-width: 760px; width: 100%; margin: 0 auto; }
-.rail .rates-box { position: static; }
-.article-side .rates-box { margin-top: 10px; }
+.rail .side-panel, .article-side .sticky { position: static; }
 }
 .rashi-box { margin-bottom: 26px; border-radius: 10px; overflow: hidden; color: #fdf3d8;
 background: radial-gradient(120% 90% at 100% 0%, #3949ab 0%, transparent 60%), linear-gradient(160deg, #1a2260, #0b1030); }
@@ -387,7 +399,7 @@ body { font-size: 16px; }
   </div>
 </nav>
 <div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><span class="sep">◆</span><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><span class="sep">◆</span><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a><span class="sep">◆</span><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a><span class="sep">◆</span><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a><span class="sep">◆</span><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a><span class="sep">◆</span><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a><span class="sep">◆</span><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a><span class="sep">◆</span><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><span class="sep">◆</span><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><span class="sep">◆</span><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a><span class="sep">◆</span><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a><span class="sep">◆</span><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a><span class="sep">◆</span><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a><span class="sep">◆</span><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a><span class="sep">◆</span><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></div></div></div></div>
-<a class="rates-strip" href="#rates"><div class="wrap rs-in"><span class="rs-label">ಇಂದಿನ ದರ</span><span>ಚಿನ್ನ 22K <b>₹11,326</b>/ಗ್ರಾಂ</span><span>24K <b>₹12,364</b>/ಗ್ರಾಂ</span><span>ಬೆಳ್ಳಿ <b>₹1,43,680</b>/ಕೆ.ಜಿ</span></div></a>
+<a class="rates-strip" href="#today-panel"><div class="wrap rs-in"><span class="rs-label">ಇಂದು</span><span data-strip="tithi">ಶುಕ್ಲ ತ್ರಯೋದಶಿ</span><span>ಚಿನ್ನ 22K <b>₹11,326</b>/ಗ್ರಾಂ</span><span>ಅಡಿಕೆ ರಾಶಿ <b>₹42,589</b>/ಕ್ವಿಂ.</span><span class="rs-more">ಎಲ್ಲಾ ನೋಡಿ ›</span></div></a>
 <main class="wrap main">
 <div class="progress" aria-hidden="true"><span></span></div>
 <div class="article-wrap">
@@ -492,55 +504,108 @@ body { font-size: 16px; }
 </div></div>
 </article>
 <aside class="article-side">
-  <section class="rates-box" id="rates" data-fetched="2026-12-22T16:26:47.148Z" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
-  <div class="rt-head"><span class="rt-ic">₹</span><span><strong>ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><small>ಡಿಸೆಂಬರ್ 22, 2026, ಸಂಜೆ</small></span></div>
-  <ul class="rt-list">
-    <li><div class="rt-name"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ (999)</small></div>
-    <div class="rt-val"><b>₹1,23,641</b><span class="rt-ch down">▼ 1,249</span><small>1 ಗ್ರಾಂ: ₹12,364</small></div></li>
-    <li><div class="rt-name"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ (916)</small></div>
-    <div class="rt-val"><b>₹1,13,255</b><span class="rt-ch down">▼ 1,144</span><small>1 ಗ್ರಾಂ: ₹11,326</small></div></li>
-    <li><div class="rt-name"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ (999)</small></div>
-    <div class="rt-val"><b>₹1,43,680</b><span class="rt-ch down">▼ 4,370</span></div></li>
+  <div class="sticky"><section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="2026-12-22T16:43:28.177Z">
+  <div class="sp-top"><span class="sp-title">ಇಂದು</span><span class="sp-sub">ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು</span></div>
+  <div class="sp-tabs" role="tablist"><button type="button" role="tab" data-tab="panchanga" aria-selected="true">ಪಂಚಾಂಗ</button><button type="button" role="tab" data-tab="gold" aria-selected="false">ಚಿನ್ನ</button><button type="button" role="tab" data-tab="areca" aria-selected="false">ಅಡಿಕೆ</button></div>
+  <div class="sp-pane" role="tabpanel" data-pane="panchanga"><div class="sp-day" data-day="2026-12-22">
+  <p class="sp-lead"><strong>ಮಂಗಳವಾರ, ಡಿಸೆಂಬರ್ 22</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 2:24ರವರೆಗೆ</small></div><div class="sp-v"><b>ತ್ರಯೋದಶಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಬೆಳಿಗ್ಗೆ 10:45ರವರೆಗೆ</small></div><div class="sp-v"><b>ಕೃತ್ತಿಕಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ರಾತ್ರಿ 9:31ರವರೆಗೆ</small></div><div class="sp-v"><b>ಸಾಧ್ಯ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:37 / 5:58</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">3:08 – 4:33</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>9:27 – 10:52</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>12:18 – 1:43</b></div></li>
   </ul>
-  <p class="rt-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಇದು ಸಗಟು ದರ — 3% GST ಮತ್ತು ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಆಭರಣ ಅಂಗಡಿಯ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p>
-</section>
-  <div class="side-box sticky"><div class="sec-title" style="--c:var(--brand)"><h2>ಇತ್ತೀಚಿನ ಸುದ್ದಿ</h2></div><ol class="rows"><li class="row">
-  <span class="num">1</span>
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 22, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">2</span>
-  <div>
-    <a class="kicker" href="/category/culture/" style="--c:#c25e00">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a>
-    <h4 class="h-sm"><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">3</span>
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">4</span>
-  <div>
-    <a class="kicker" href="/category/tech/" style="--c:#0b57d0">ತಂತ್ರಜ್ಞಾನ</a>
-    <h4 class="h-sm"><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 21, 2026</span>
-  </div>
-</li><li class="row">
-  <span class="num">5</span>
-  <div>
-    <a class="kicker" href="/category/news/" style="--c:#b3261e">ಸುದ್ದಿ</a>
-    <h4 class="h-sm"><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a></h4>
-    <span class="meta">ಡಿಸೆಂಬರ್ 20, 2026</span>
-  </div>
-</li></ol>
-  <div class="side-cats"><a href="/category/news/" style="--c:#b3261e"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5Z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg>ಸುದ್ದಿ</a><a href="/category/tech/" style="--c:#0b57d0"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>ತಂತ್ರಜ್ಞಾನ</a><a href="/category/entertainment/" style="--c:#8e24aa"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5l2 4M12 5l2 4M17 5l2 4"/><path d="m10.5 12.5 4 2-4 2z"/></svg>ಮನರಂಜನೆ</a><a href="/category/culture/" style="--c:#c25e00"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1.6 2.2 2.4 3.8 2.4 5.1A2.4 2.4 0 0 1 12 10.5a2.4 2.4 0 0 1-2.4-2.4C9.6 6.8 10.4 5.2 12 3Z"/><path d="M4 13h16c-.8 3.6-4 6-8 6s-7.2-2.4-8-6Z"/><path d="M8 21h8"/></svg>ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a><a href="/category/farming/" style="--c:#2e7d32"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11"/><path d="M12 11c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5Z"/><path d="M12 14c0-3-2.4-5-6-5 0 3 2.4 5 6 5Z"/><path d="M4 21h16"/></svg>ಕೃಷಿ</a><a href="/category/astrology/" style="--c:#3949ab"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>ಜ್ಯೋತಿಷ್ಯ</a></div></div>
+</div><div class="sp-day" data-day="2026-12-23" hidden>
+  <p class="sp-lead"><strong>ಬುಧವಾರ, ಡಿಸೆಂಬರ್ 23</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಬೆಳಿಗ್ಗೆ 10:47ರವರೆಗೆ</small></div><div class="sp-v"><b>ಚತುರ್ದಶಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಬೆಳಿಗ್ಗೆ 7:56ರವರೆಗೆ</small></div><div class="sp-v"><b>ರೋಹಿಣಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಸಂಜೆ 5:14ರವರೆಗೆ</small></div><div class="sp-v"><b>ಶುಭ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:37 / 5:59</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">12:18 – 1:43</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>8:03 – 9:28</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>10:53 – 12:18</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-24" hidden>
+  <p class="sp-lead"><strong>ಗುರುವಾರ, ಡಿಸೆಂಬರ್ 24</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಬೆಳಿಗ್ಗೆ 6:58ರವರೆಗೆ</small></div><div class="sp-v"><b>ಹುಣ್ಣಿಮೆ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ರಾತ್ರಿ 1:46 (ಮರುದಿನ)ರವರೆಗೆ</small></div><div class="sp-v"><b>ಆರ್ದ್ರಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಮಧ್ಯಾಹ್ನ 12:50ರವರೆಗೆ</small></div><div class="sp-v"><b>ಶುಕ್ಲ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:38 / 5:59</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">1:44 – 3:09</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>6:38 – 8:03</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>9:28 – 10:53</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-25" hidden>
+  <p class="sp-lead"><strong>ಶುಕ್ರವಾರ, ಡಿಸೆಂಬರ್ 25</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ರಾತ್ರಿ 11:26ರವರೆಗೆ</small></div><div class="sp-v"><b>ದ್ವಿತೀಯಾ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ರಾತ್ರಿ 10:49ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪುನರ್ವಸು</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಬೆಳಿಗ್ಗೆ 8:28ರವರೆಗೆ</small></div><div class="sp-v"><b>ಬ್ರಹ್ಮ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:38 / 6:00</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">10:54 – 12:19</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>3:09 – 4:35</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>8:03 – 9:29</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-26" hidden>
+  <p class="sp-lead"><strong>ಶನಿವಾರ, ಡಿಸೆಂಬರ್ 26</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ರಾತ್ರಿ 8:05ರವರೆಗೆ</small></div><div class="sp-v"><b>ತೃತೀಯಾ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ರಾತ್ರಿ 8:12ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪುಷ್ಯ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ರಾತ್ರಿ 12:21 (ಮರುದಿನ)ರವರೆಗೆ</small></div><div class="sp-v"><b>ವೈಧೃತಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:39 / 6:00</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">9:29 – 10:54</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>1:45 – 3:10</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>6:39 – 8:04</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-27" hidden>
+  <p class="sp-lead"><strong>ಭಾನುವಾರ, ಡಿಸೆಂಬರ್ 27</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಸಂಜೆ 5:13ರವರೆಗೆ</small></div><div class="sp-v"><b>ಚತುರ್ಥಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಸಂಜೆ 6:04ರವರೆಗೆ</small></div><div class="sp-v"><b>ಆಶ್ಲೇಷಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ರಾತ್ರಿ 8:52ರವರೆಗೆ</small></div><div class="sp-v"><b>ವಿಷ್ಕಂಭ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:39 / 6:01</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">4:36 – 6:01</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>12:20 – 1:45</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>3:10 – 4:36</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-28" hidden>
+  <p class="sp-lead"><strong>ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 2:58ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪಂಚಮಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಸಂಜೆ 4:32ರವರೆಗೆ</small></div><div class="sp-v"><b>ಮಘಾ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಸಂಜೆ 5:54ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪ್ರೀತಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:40 / 6:01</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">8:05 – 9:30</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>10:55 – 12:21</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>1:46 – 3:11</b></div></li>
+  </ul>
+</div><div class="sp-day" data-day="2026-12-29" hidden>
+  <p class="sp-lead"><strong>ಮಂಗಳವಾರ, ಡಿಸೆಂಬರ್ 29</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಕೃಷ್ಣ ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 1:25ರವರೆಗೆ</small></div><div class="sp-v"><b>ಷಷ್ಠಿ</b></div></li>
+    <li><div class="sp-k"><strong>ನಕ್ಷತ್ರ</strong><small>ಮಧ್ಯಾಹ್ನ 3:42ರವರೆಗೆ</small></div><div class="sp-v"><b>ಪೂರ್ವ ಫಲ್ಗುಣಿ</b></div></li>
+    <li><div class="sp-k"><strong>ಯೋಗ</strong><small>ಮಧ್ಯಾಹ್ನ 3:29ರವರೆಗೆ</small></div><div class="sp-v"><b>ಆಯುಷ್ಮಾನ್</b></div></li>
+    <li><div class="sp-k"><strong>ಸೂರ್ಯೋದಯ / ಅಸ್ತ</strong></div><div class="sp-v"><b>6:40 / 6:02</b></div></li>
+    <li><div class="sp-k"><strong>ರಾಹು ಕಾಲ</strong></div><div class="sp-v"><b class="warn">3:12 – 4:37</b></div></li>
+    <li><div class="sp-k"><strong>ಯಮಗಂಡ</strong></div><div class="sp-v"><b>9:31 – 10:56</b></div></li>
+    <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>12:21 – 1:46</b></div></li>
+  </ul>
+</div>
+  <p class="sp-note">ಬೆಂಗಳೂರಿನ ಸಮಯ. ಲಾಹಿರಿ ಅಯನಾಂಶದ ಗಣನೆ; ಊರಿನಿಂದ ಊರಿಗೆ ಕೆಲವು ನಿಮಿಷ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು.</p></div><div class="sp-pane" role="tabpanel" data-pane="gold" data-later><p class="sp-lead"><strong>ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><span>ಡಿಸೆಂಬರ್ 22, ಸಂಜೆಯ ದರ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹12,364</small></div><div class="sp-v"><b>₹1,23,641</b><span class="sp-ch down">▼ 1,249</span></div></li>
+    <li><div class="sp-k"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹11,326</small></div><div class="sp-v"><b>₹1,13,255</b><span class="sp-ch down">▼ 1,144</span></div></li>
+    <li><div class="sp-k"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ</small></div><div class="sp-v"><b>₹1,43,680</b><span class="sp-ch down">▼ 4,370</span></div></li>
+  </ul>
+  <p class="sp-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಸಗಟು ದರ — 3% GST, ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಅಂಗಡಿ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p></div><div class="sp-pane" role="tabpanel" data-pane="areca" data-later><p class="sp-lead"><strong>ಅಡಿಕೆ ಧಾರಣೆ</strong><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
+  <ul class="sp-list"><li><div class="sp-k"><strong>ಶಿವಮೊಗ್ಗ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 18</small></div><div class="sp-v"><b>₹42,589</b><span class="sp-ch down">▼ 500</span></div></li><li><div class="sp-k"><strong>ಚನ್ನಗಿರಿ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹43,099</b><span class="sp-ch down">▼ 316</span></div></li><li><div class="sp-k"><strong>ಶಿರಸಿ — ಚಾಲಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹36,525</b><span class="sp-ch down">▼ 1,448</span></div></li><li><div class="sp-k"><strong>ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹47,200</b><span class="sp-ch up">▲ 2,200</span></div></li></ul>
+  <p class="sp-note">ಮೂಲ: <a href="https://agmarknet.gov.in/" target="_blank" rel="nofollow noopener">Agmarknet</a> (ಭಾರತ ಸರ್ಕಾರ), APMC ವರದಿ. ದಿನಾಂಕ = ಕೊನೆಯ ವಹಿವಾಟಿನ ದಿನ.</p></div>
+</section></div>
 </aside>
 </div>
 <section class="related"><div class="sec-title" style="--c:#3949ab"><h2>ಇನ್ನಷ್ಟು ಜ್ಯೋತಿಷ್ಯ</h2></div><div class="grid"><article class="card">
@@ -579,6 +644,6 @@ body { font-size: 16px; }
   </div>
   <div class="wrap foot-bottom"><span>© 2026 ವಾರ್ತಾ ವಿಹಾರಿ. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>vaartavihari.in</span></div>
 </footer>
-<script src="/assets/site.js?v=1ebb64fc" defer></script>
+<script src="/assets/site.js?v=e9ebe540" defer></script>
 </body>
 </html>
