@@ -170,6 +170,40 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .card .media { margin-bottom: 12px; }
 .card .h-md { font-size: 18px; }
 .side-box .sec-title { border-top-color: var(--brand); }
+.rates-box { margin-bottom: 26px; border: 1px solid #ecdcb0; border-top: 4px solid var(--gold); border-radius: 0 0 10px 10px; background: linear-gradient(180deg, #fffaf0, #fff 60%); box-shadow: var(--shadow); scroll-margin-top: 80px; }
+.rt-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px 8px; }
+.rt-head strong { display: block; font: 800 17.5px/1.4 var(--serif); color: var(--navy); }
+.rt-head small { color: var(--muted); font-size: 12.5px; }
+.rt-ic { width: 38px; height: 38px; flex: none; border-radius: 50%; display: grid; place-items: center; font: 700 19px/1 var(--latin); color: #fff; background: linear-gradient(145deg, #e3b94f, #a87b1c); box-shadow: inset 0 -2px 0 rgba(0,0,0,.18); }
+.rt-list { list-style: none; margin: 0; padding: 0 16px; }
+.rt-list li { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #ecdcb0; }
+.rt-list li:last-child { border-bottom: 0; }
+.rt-name strong { display: block; font-size: 15.5px; color: var(--ink); line-height: 1.4; }
+.rt-name small, .rt-val small { display: block; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.rt-val { text-align: right; }
+.rt-val b { font: 700 17px/1.3 var(--latin); color: var(--navy); }
+.rt-ch { display: block; font: 600 12px/1.5 var(--latin); }
+.rt-ch.up { color: #15803d; }
+.rt-ch.down { color: var(--brand); }
+.rt-ch.same { color: var(--muted); }
+.rt-note { margin: 0; padding: 10px 16px 14px; font-size: 12px; line-height: 1.6; color: var(--muted); border-top: 1px solid #f1e6c8; }
+.rt-note a { color: #1d4ed8; font-weight: 600; }
+.rail-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+.rail .rates-box { position: sticky; top: 76px; }
+.rail-main .cat-top .lead-story { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.rail-main .cat-top .lead-story .media { margin-bottom: 12px; }
+.rates-strip { display: none; background: #fff8e6; border-bottom: 1px solid #ecdcb0; color: var(--ink); font-size: 13.5px; }
+.rs-in { display: flex; align-items: center; gap: 14px; overflow-x: auto; white-space: nowrap; padding-top: 7px; padding-bottom: 7px; scrollbar-width: none; }
+.rs-in::-webkit-scrollbar { display: none; }
+.rs-in b { font-family: var(--latin); color: var(--navy); }
+.rs-label { flex: none; background: var(--gold); color: #fff; font-weight: 700; padding: 2px 10px; border-radius: 3px; font-size: 12.5px; }
+@media (max-width: 1080px) {
+.rates-strip { display: block; }
+.rail-wrap { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.rail { max-width: 760px; width: 100%; margin: 0 auto; }
+.rail .rates-box { position: static; }
+.article-side .rates-box { margin-top: 10px; }
+}
 .rashi-box { margin-bottom: 26px; border-radius: 10px; overflow: hidden; color: #fdf3d8;
 background: radial-gradient(120% 90% at 100% 0%, #3949ab 0%, transparent 60%), linear-gradient(160deg, #1a2260, #0b1030); }
 .rb-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px 10px; }
@@ -353,6 +387,7 @@ body { font-size: 16px; }
   </div>
 </nav>
 <div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move"><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><span class="sep">◆</span><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><span class="sep">◆</span><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a><span class="sep">◆</span><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a><span class="sep">◆</span><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a><span class="sep">◆</span><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a><span class="sep">◆</span><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a><span class="sep">◆</span><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a><span class="sep">◆</span><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a><span class="sep">◆</span><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a><span class="sep">◆</span><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a><span class="sep">◆</span><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a><span class="sep">◆</span><a href="/posts/bank-sms-alert-trai-rules-january-2027/">Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?</a><span class="sep">◆</span><a href="/posts/vaikuntha-ekadashi-tirumala/">Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ</a><span class="sep">◆</span><a href="/posts/vaara-bhavishya-20-26-december/">Weekly Horoscope: ವಾರ ಭವಿಷ್ಯ ಡಿಸೆಂಬರ್ 20–26, 2026 — 12 ರಾಶಿಗಳ ವಾರದ ಫಲಾಫಲ</a><span class="sep">◆</span><a href="/posts/datta-jayanti-ganagapura/">Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ</a></div></div></div></div>
+<a class="rates-strip" href="#rates"><div class="wrap rs-in"><span class="rs-label">ಇಂದಿನ ದರ</span><span>ಚಿನ್ನ 22K <b>₹11,326</b>/ಗ್ರಾಂ</span><span>24K <b>₹12,364</b>/ಗ್ರಾಂ</span><span>ಬೆಳ್ಳಿ <b>₹1,43,680</b>/ಕೆ.ಜಿ</span></div></a>
 <main class="wrap main">
 <div class="progress" aria-hidden="true"><span></span></div>
 <div class="article-wrap">
@@ -416,6 +451,18 @@ body { font-size: 16px; }
 </div></div>
 </article>
 <aside class="article-side">
+  <section class="rates-box" id="rates" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
+  <div class="rt-head"><span class="rt-ic">₹</span><span><strong>ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><small>ಡಿಸೆಂಬರ್ 22, 2026, ಸಂಜೆ</small></span></div>
+  <ul class="rt-list">
+    <li><div class="rt-name"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ (999)</small></div>
+    <div class="rt-val"><b>₹1,23,641</b><span class="rt-ch down">▼ 1,249</span><small>1 ಗ್ರಾಂ: ₹12,364</small></div></li>
+    <li><div class="rt-name"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ (916)</small></div>
+    <div class="rt-val"><b>₹1,13,255</b><span class="rt-ch down">▼ 1,144</span><small>1 ಗ್ರಾಂ: ₹11,326</small></div></li>
+    <li><div class="rt-name"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ (999)</small></div>
+    <div class="rt-val"><b>₹1,43,680</b><span class="rt-ch down">▼ 4,370</span></div></li>
+  </ul>
+  <p class="rt-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಇದು ಸಗಟು ದರ — 3% GST ಮತ್ತು ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಆಭರಣ ಅಂಗಡಿಯ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p>
+</section>
   <div class="side-box sticky"><div class="sec-title" style="--c:var(--brand)"><h2>ಇತ್ತೀಚಿನ ಸುದ್ದಿ</h2></div><ol class="rows"><li class="row">
   <span class="num">1</span>
   <div>
