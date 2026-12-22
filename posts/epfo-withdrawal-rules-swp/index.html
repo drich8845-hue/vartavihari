@@ -373,6 +373,33 @@ body { font-size: 16px; }
 .follow-in { flex-direction: column; align-items: flex-start; }
 .foot-grid { grid-template-columns: 1fr; gap: 26px; }
 .foot-bottom { flex-direction: column; }
+}
+.np-front { grid-template-columns: minmax(0, 1fr) 320px; gap: 36px; }
+.np-main .lead-story { padding-bottom: 22px; border-bottom: 2px solid var(--ink); }
+.np-main .lead-story .h-xl { font-size: clamp(26px, 2.6vw, 34px); }
+.np-cols { display: grid; gap: 0; }
+.np-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.np-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.np-item { padding: 18px 20px; border-left: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.np-cols-3 .np-item:nth-child(3n + 1), .np-cols-4 .np-item:nth-child(4n + 1) { border-left: 0; padding-left: 0; }
+.np-cols-3 .np-item:nth-child(3n), .np-cols-4 .np-item:nth-child(4n) { padding-right: 0; }
+.np-h { margin: 4px 0 8px; font: 700 18px/1.5 var(--serif); }
+.np-h a { color: var(--ink); }
+.np-h a:hover { color: var(--brand); }
+.np-sum { margin: 0 0 8px; font-size: 14.5px; line-height: 1.65; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.np-more { margin-bottom: 40px; }
+.np-more .sec-title { border-top: 3px solid var(--ink); }
+@media (max-width: 1080px) {
+.np-front { grid-template-columns: minmax(0, 1fr); }
+.np-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.np-cols-4 .np-item { border-left: 1px solid var(--line); padding: 18px 20px; }
+.np-cols-4 .np-item:nth-child(2n + 1) { border-left: 0; padding-left: 0; }
+.np-cols-4 .np-item:nth-child(2n) { padding-right: 0; }
+}
+@media (max-width: 760px) {
+.np-cols-3, .np-cols-4 { grid-template-columns: minmax(0, 1fr); }
+.np-cols .np-item, .np-cols-4 .np-item { border-left: 0; padding: 16px 0; }
+.np-h { font-size: 17px; }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"EPFO New Rules: PF ಹಣ ಪಡೆಯುವುದು ಇನ್ನಷ್ಟು ಸುಲಭ! ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 10ಕ್ಕೆ ಇಳಿಕೆ, ನಿವೃತ್ತರಿಗೆ ತಿಂಗಳ ಕಂತು — EPFO ಮಂಡಳಿ ಒಪ್ಪಿಗೆ","description":"PF ಖಾತೆಯಲ್ಲಿ ಕಡ್ಡಾಯ ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 25ರಿಂದ ಶೇ 10ಕ್ಕೆ, ಅಂತಿಮ ಹಿಂಪಡೆಯುವಿಕೆಯ ಕಾಯುವ ಅವಧಿ 12ರಿಂದ 2 ತಿಂಗಳಿಗೆ ಇಳಿಕೆ. ನಿವೃತ್ತರಿಗೆ SWP ಸೌಲಭ್ಯ. ಏನು, ಯಾವಾಗ?","datePublished":"2026-12-19T14:18:01.503Z","inLanguage":"kn","author":{"@type":"Organization","name":"ವಾರ್ತಾ ವಿಹಾರಿ"},"publisher":{"@type":"Organization","name":"ವಾರ್ತಾ ವಿಹಾರಿ","url":"https://vaartavihari.in","logo":{"@type":"ImageObject","url":"https://vaartavihari.in/assets/favicon.svg"}},"mainEntityOfPage":"https://vaartavihari.in/posts/epfo-withdrawal-rules-swp/","image":"https://vaartavihari.in/images/2026-12-19-epfo-withdrawal-rules-swp.jpg"}</script>
 </head>
@@ -468,7 +495,7 @@ body { font-size: 16px; }
 </div></div>
 </article>
 <aside class="article-side">
-  <div class="sticky"><section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="2026-12-22T16:43:28.177Z">
+  <div class="sticky"><section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="2026-12-22T16:53:34.065Z">
   <div class="sp-top"><span class="sp-title">ಇಂದು</span><span class="sp-sub">ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು</span></div>
   <div class="sp-tabs" role="tablist"><button type="button" role="tab" data-tab="panchanga" aria-selected="true">ಪಂಚಾಂಗ</button><button type="button" role="tab" data-tab="gold" aria-selected="false">ಚಿನ್ನ</button><button type="button" role="tab" data-tab="areca" aria-selected="false">ಅಡಿಕೆ</button></div>
   <div class="sp-pane" role="tabpanel" data-pane="panchanga"><div class="sp-day" data-day="2026-12-22">
