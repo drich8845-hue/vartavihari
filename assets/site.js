@@ -24,6 +24,23 @@
     }
   }
 
+  // The date in the top bar is written when the site is built. Show today's date and day (IST)
+  // instead, so it stays current every day without a rebuild, and roll over at midnight IST.
+  var todayEl = document.querySelector(".topbar .today");
+  if (todayEl) {
+    var KN_DAYS = ["ಭಾನುವಾರ", "ಸೋಮವಾರ", "ಮಂಗಳವಾರ", "ಬುಧವಾರ", "ಗುರುವಾರ", "ಶುಕ್ರವಾರ", "ಶನಿವಾರ"];
+    var KN_MONTHS = ["ಜನವರಿ", "ಫೆಬ್ರವರಿ", "ಮಾರ್ಚ್", "ಏಪ್ರಿಲ್", "ಮೇ", "ಜೂನ್", "ಜುಲೈ", "ಆಗಸ್ಟ್", "ಸೆಪ್ಟೆಂಬರ್", "ಅಕ್ಟೋಬರ್", "ನವೆಂಬರ್", "ಡಿಸೆಂಬರ್"];
+    var IST_MS = 5.5 * 3600 * 1000;
+    var showToday = function () {
+      var ist = new Date(Date.now() + IST_MS); // read with getUTC* = IST wall clock
+      todayEl.textContent = KN_DAYS[ist.getUTCDay()] + ", " + KN_MONTHS[ist.getUTCMonth()] + " " + ist.getUTCDate() + ", " + ist.getUTCFullYear();
+      todayEl.setAttribute("data-day", ist.toISOString().slice(0, 10));
+      var msToMidnight = 86400000 - ((Date.now() + IST_MS) % 86400000);
+      setTimeout(showToday, msToMidnight + 1000);
+    };
+    showToday();
+  }
+
   document.querySelectorAll(".s-copy").forEach(function (b) {
     b.addEventListener("click", function () {
       var url = b.getAttribute("data-copy");
