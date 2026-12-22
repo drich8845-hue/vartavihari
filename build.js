@@ -480,6 +480,9 @@ function homePage(posts) {
   if (rashiPost) shown.add(rashiPost); // it has its own scroller at the top
   for (const p of posts) if (p.panel) shown.add(p); // buying guides live in the laptop & gaming box
   for (const p of posts) if (p.front === "hide") shown.add(p); // owner took it off the front page (still in its section)
+  // A post with `lead_until: YYYY-MM-DD` is the big lead story under the headline bar through that IST date.
+  const pinnedLead = news.find((p) => /^\d{4}-\d{2}-\d{2}$/.test(String(p.lead_until || "")) && String(p.lead_until) >= todayIST);
+  if (pinnedLead) shown.add(pinnedLead);
 
   const headlines = take(todaysSorted, 6);
   // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
@@ -505,7 +508,7 @@ function homePage(posts) {
   const rest = news.filter((p) => !shown.has(p));
   const INTEREST = ["entertainment", "tech", "gadgets", "culture"];
   const leadPool = rest.filter((p) => p.image && INTEREST.includes(p.category) && ageDays(p) <= 3);
-  const lead = take(rotate(leadPool.length ? leadPool : rest.filter((p) => p.image).slice(0, 6)), 1)[0];
+  const lead = pinnedLead || take(rotate(leadPool.length ? leadPool : rest.filter((p) => p.image).slice(0, 6)), 1)[0];
   const under = take(rotate(rest.filter((p) => !shown.has(p) && ageDays(p) <= 14)), 6);
   const paper = (p, i) => `<article class="np-item">
     ${kicker(p)}
