@@ -41,7 +41,7 @@
     showToday();
   }
 
-  // "ಇಂದು" side panel: show the reader's own day of the panchanga, and switch tabs.
+  // Side panel: show the reader's own day of the panchanga.
   var panel = document.getElementById("today-panel");
   if (panel) {
     var todayKey = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
@@ -57,30 +57,30 @@
       }
     } else if (days.length) {
       // The page is too old to know today's panchanga: hide it rather than show a wrong day.
-      var pTab = panel.querySelector('[data-tab="panchanga"]');
-      var pPane = panel.querySelector('[data-pane="panchanga"]');
-      if (pTab) pTab.remove();
-      if (pPane) pPane.remove();
+      var pBox = panel.querySelector(".sp-panchanga");
+      if (pBox) pBox.remove();
       var strip = document.querySelector('[data-strip="tithi"]');
       if (strip) strip.remove();
     }
-    var tabs = panel.querySelectorAll(".sp-tabs button");
-    var show = function (id) {
-      tabs.forEach(function (t) { t.setAttribute("aria-selected", String(t.getAttribute("data-tab") === id)); });
-      panel.querySelectorAll(".sp-pane").forEach(function (p) { p.hidden = p.getAttribute("data-pane") !== id; });
-    };
-    tabs.forEach(function (t) {
-      t.addEventListener("click", function () {
-        show(t.getAttribute("data-tab"));
-        try { localStorage.setItem("vv-tab", t.getAttribute("data-tab")); } catch (e) {}
-      });
-    });
-    var saved = null;
-    try { saved = localStorage.getItem("vv-tab"); } catch (e) {}
-    var first = tabs[0] && tabs[0].getAttribute("data-tab");
-    show(saved && panel.querySelector('[data-tab="' + saved + '"]') ? saved : first);
-    panel.classList.add("js");
   }
+
+  // "ಇನ್ನಷ್ಟು ಸುದ್ದಿಗಳು" slider: the arrows move one screenful; swiping also works.
+  document.querySelectorAll(".slider").forEach(function (sl) {
+    var track = sl.querySelector(".sl-track");
+    var prev = sl.querySelector(".sl-prev");
+    var next = sl.querySelector(".sl-next");
+    if (!track || !prev || !next) return;
+    var step = function (dir) { track.scrollBy({ left: dir * track.clientWidth * 0.9, behavior: "smooth" }); };
+    prev.addEventListener("click", function () { step(-1); });
+    next.addEventListener("click", function () { step(1); });
+    var update = function () {
+      prev.disabled = track.scrollLeft < 8;
+      next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 8;
+    };
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
 
   document.querySelectorAll(".s-copy").forEach(function (b) {
     b.addEventListener("click", function () {

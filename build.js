@@ -279,11 +279,11 @@ function buildSidePanel() {
   const today = dayKey(new Date());
   const days = Array.from({ length: 8 }, (_, i) => new Date(Date.parse(today + "T12:00:00Z") + i * 86400000).toISOString().slice(0, 10));
   const tabs = [];
-  tabs.push({ id: "panchanga", name: "ಪಂಚಾಂಗ", html: `${days.map((d, i) => panchangaPane(d, i === 0)).join("")}
+  tabs.push({ id: "panchanga", name: "ಪಂಚಾಂಗ", title: "ಇಂದಿನ ಪಂಚಾಂಗ", html: `${days.map((d, i) => panchangaPane(d, i === 0)).join("")}
   <p class="sp-note">ಬೆಂಗಳೂರಿನ ಸಮಯ. ಲಾಹಿರಿ ಅಯನಾಂಶದ ಗಣನೆ; ಊರಿನಿಂದ ಊರಿಗೆ ಕೆಲವು ನಿಮಿಷ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು.</p>` });
   const g = RATES.gold;
   if (g) {
-    tabs.push({ id: "gold", name: "ಚಿನ್ನ", html: `<p class="sp-lead"><strong>ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><span>${shortDate(g.date)}, ${g.session === "PM" ? "ಸಂಜೆಯ" : "ಮಧ್ಯಾಹ್ನದ"} ದರ</span></p>
+    tabs.push({ id: "gold", name: "ಚಿನ್ನ", title: "ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ", html: `<p class="sp-lead"><span>${shortDate(g.date)}, ${g.session === "PM" ? "ಸಂಜೆಯ" : "ಮಧ್ಯಾಹ್ನದ"} ದರ</span></p>
   <ul class="sp-list">
     ${row("ಚಿನ್ನ 24K", "10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ " + inr(g.gold24.now / 10), `<b>${inr(g.gold24.now)}</b>`, change(g.gold24.now, g.gold24.prev))}
     ${row("ಚಿನ್ನ 22K", "10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ " + inr(g.gold22.now / 10), `<b>${inr(g.gold22.now)}</b>`, change(g.gold22.now, g.gold22.prev))}
@@ -293,20 +293,20 @@ function buildSidePanel() {
   }
   const a = RATES.areca;
   if (a && a.rows.length) {
-    tabs.push({ id: "areca", name: "ಅಡಿಕೆ", html: `<p class="sp-lead"><strong>ಅಡಿಕೆ ಧಾರಣೆ</strong><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
+    tabs.push({ id: "areca", name: "ಅಡಿಕೆ", title: "ಇಂದಿನ ಅಡಿಕೆ ಧಾರಣೆ", html: `<p class="sp-lead"><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
   <ul class="sp-list">${a.rows.map((r) => row(r.name, shortDate(r.date), `<b>${inr(r.price)}</b>`, change(r.price, r.prev))).join("")}</ul>
   <p class="sp-note">ಮೂಲ: <a href="${esc(a.source_url)}" target="_blank" rel="nofollow noopener">Agmarknet</a> (ಭಾರತ ಸರ್ಕಾರ), APMC ವರದಿ. ದಿನಾಂಕ = ಕೊನೆಯ ವಹಿವಾಟಿನ ದಿನ.</p>` });
   }
   if (FUEL && FUEL.rows && FUEL.rows.length) {
-    tabs.push({ id: "fuel", name: "ಪೆಟ್ರೋಲ್", html: `<p class="sp-lead"><strong>ಪೆಟ್ರೋಲ್, ಡೀಸೆಲ್ ದರ</strong><span>ಪ್ರತಿ ಲೀಟರ್ · ${shortDate(FUEL.date)}ರಂದು ಪರಿಶೀಲಿಸಿದ್ದು</span></p>
+    tabs.push({ id: "fuel", name: "ಪೆಟ್ರೋಲ್", title: "ಪೆಟ್ರೋಲ್, ಡೀಸೆಲ್ ದರ", html: `<p class="sp-lead"><strong>ಪೆಟ್ರೋಲ್, ಡೀಸೆಲ್ ದರ</strong><span>ಪ್ರತಿ ಲೀಟರ್ · ${shortDate(FUEL.date)}ರಂದು ಪರಿಶೀಲಿಸಿದ್ದು</span></p>
   <ul class="sp-list">${FUEL.rows.map((r) => row(r.name, r.sub || "", `<b>₹${Number(r.price).toFixed(2)}</b>`)).join("")}</ul>
   <p class="sp-note">ಮೂಲ: ${esc(FUEL.source || "")}</p>` });
   }
-  return `<section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="${esc((g && g.fetched_at) || "")}">
-  <div class="sp-top"><span class="sp-title">ಇಂದು</span><span class="sp-sub">ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು</span></div>
-  <div class="sp-tabs" role="tablist">${tabs.map((t, i) => `<button type="button" role="tab" data-tab="${t.id}" aria-selected="${i === 0}">${t.name}</button>`).join("")}</div>
-  ${tabs.map((t, i) => `<div class="sp-pane" role="tabpanel" data-pane="${t.id}"${i === 0 ? "" : ' data-later'}>${t.html}</div>`).join("")}
-</section>`;
+  // Separate boxes, prices first, so readers see the rates at a glance (no hidden tabs).
+  const box = (t) => `<section class="side-panel sp-${t.id}" aria-label="${t.name}"><div class="sp-top"><span class="sp-title">${t.title}</span></div>${t.html}</section>`;
+  const order = ["gold", "areca", "fuel", "panchanga"];
+  const sorted = order.map((id) => tabs.find((t) => t.id === id)).filter(Boolean);
+  return `<div class="side-stack" id="today-panel" data-fetched="${esc((g && g.fetched_at) || "")}">${sorted.map(box).join("")}</div>`;
 }
 // One line for phones, where the side panel sits further down the page.
 function panelStrip() {
@@ -404,7 +404,6 @@ ${body.includes('id="today-panel"') ? body : `<div class="rail-wrap"><div class=
     </div>
     <div><h3>ವಿಭಾಗಗಳು</h3><ul>${site.categories.map((c) => `<li><a href="/category/${c.slug}/">${esc(c.name)}</a></li>`).join("")}</ul></div>
     <div><h3>ವಾರ್ತಾ ವಿಹಾರಿ</h3><ul><li><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a></li><li><a href="/contact/">ಸಂಪರ್ಕ</a></li><li><a href="/editorial-policy/">ಸಂಪಾದಕೀಯ ನೀತಿ</a></li><li><a href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a></li><li><a href="/disclaimer/">ಹಕ್ಕು ನಿರಾಕರಣೆ</a></li></ul></div>
-    <div><h3>ಇತ್ತೀಚಿನವು</h3><ul class="foot-latest">${LATEST.slice(0, 4).map((p) => `<li><a href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ul></div>
   </div>
   <div class="wrap foot-bottom"><span>© ${year} ${esc(site.title)}. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>${esc(site.domain)}</span></div>
 </footer>
@@ -486,7 +485,13 @@ function homePage(posts) {
   // Everything else, newest first, in four ruled columns like the inside of a newspaper.
   const more = take(posts.filter((p) => !isRashi(p)), 40);
   if (more.length) {
-    body += `<section class="np-more">${sectionHead("ಇನ್ನಷ್ಟು ಸುದ್ದಿಗಳು")}<div class="np-cols np-cols-4">${more.map(paper).join("")}</div></section>`;
+    // A slider at the bottom: readers move through the rest with the arrow buttons or by swiping.
+    const slide = (p) => `<article class="sl-card"><a href="${p.url}" tabindex="-1" aria-hidden="true">${cover(p, "r-16x9")}</a>${kicker(p)}<h3 class="sl-h"><a href="${p.url}">${esc(p.title)}</a></h3><span class="meta">${knDate(p.date)}</span></article>`;
+    body += `<section class="np-more slider" aria-label="ಇನ್ನಷ್ಟು ಸುದ್ದಿಗಳು">
+  <div class="sl-top"><div class="sec-title" style="--c:var(--brand)"><h2>ಇನ್ನಷ್ಟು ಸುದ್ದಿಗಳು</h2></div>
+  <div class="sl-btns"><button type="button" class="sl-prev" aria-label="ಹಿಂದಿನವು">‹</button><button type="button" class="sl-next" aria-label="ಮುಂದಿನವು">›</button></div></div>
+  <div class="sl-track">${more.map(slide).join("")}</div>
+</section>`;
   }
   write("index.html", layout({ url: "/", description: site.description, active: "home", body }));
 }
