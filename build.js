@@ -230,37 +230,93 @@ function rashiBox(posts) {
 </div>`;
 }
 
-// ---------- today's gold & silver rates (data/rates.json, filled by tools/rates.js) ----------
-const RATES = (() => {
-  try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "rates.json"), "utf8")); } catch { return null; }
-})();
+// ---------- "ಇಂದು" side panel: panchanga, gold & silver, arecanut, petrol ----------
+// Rates come from data/rates.json (tools/rates.js, refreshed by the daily build); petrol from
+// data/fuel.json when present; panchanga is calculated (tools/panchanga.js) for 8 days, and
+// site.js shows the reader's current day, so the panel stays right even between builds.
+const readJSON = (f) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8")); } catch { return null; } };
+const RATES = readJSON("rates.json") || {};
+const FUEL = readJSON("fuel.json");
+const { panchanga } = require("./tools/panchanga.js");
 const inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
-function rateChange(r) {
-  const d = r.now - r.prev;
-  if (!r.prev || !d) return `<span class="rt-ch same">—</span>`;
-  return `<span class="rt-ch ${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"} ${inr(Math.abs(d)).slice(1)}</span>`;
+const istParts = (d) => { const x = new Date(d.getTime() + 5.5 * 3600000); return { h: x.getUTCHours(), m: x.getUTCMinutes(), day: x.toISOString().slice(0, 10) }; };
+function knClock(d, onDay) {
+  const { h, m, day } = istParts(d);
+  const part = h < 4 ? "ರಾತ್ರಿ" : h < 12 ? "ಬೆಳಿಗ್ಗೆ" : h < 16 ? "ಮಧ್ಯಾಹ್ನ" : h < 19 ? "ಸಂಜೆ" : "ರಾತ್ರಿ";
+  const t = `${part} ${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")}`;
+  return onDay && day > onDay ? `${t} (ಮರುದಿನ)` : t;
 }
-function ratesBox() {
-  if (!RATES) return "";
-  const r = RATES;
-  const when = `${knDate(new Date(r.date + "T12:00:00+05:30"))}${r.session === "PM" ? ", ಸಂಜೆ" : ", ಮಧ್ಯಾಹ್ನ"}`;
-  const row = (name, unit, v, perGram) => `<li><div class="rt-name"><strong>${name}</strong><small>${unit}</small></div>
-    <div class="rt-val"><b>${inr(v.now)}</b>${rateChange(v)}${perGram ? `<small>1 ಗ್ರಾಂ: ${inr(v.now / 10)}</small>` : ""}</div></li>`;
-  return `<section class="rates-box" id="rates" data-fetched="${esc(r.fetched_at || "")}" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
-  <div class="rt-head"><span class="rt-ic">₹</span><span><strong>ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><small>${when}</small></span></div>
-  <ul class="rt-list">
-    ${row("ಚಿನ್ನ 24K", "10 ಗ್ರಾಂ (999)", r.gold24, true)}
-    ${row("ಚಿನ್ನ 22K", "10 ಗ್ರಾಂ (916)", r.gold22, true)}
-    ${row("ಬೆಳ್ಳಿ", "1 ಕೆ.ಜಿ (999)", r.silver, false)}
+const shortDate = (ymd) => knDate(new Date(ymd + "T12:00:00+05:30")).replace(/,? \d{4}$/, "");
+function change(now, prev) {
+  const d = now - prev;
+  if (!prev || !d) return `<span class="sp-ch same">—</span>`;
+  return `<span class="sp-ch ${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"} ${inr(Math.abs(d)).slice(1)}</span>`;
+}
+const row = (name, sub, val, extra = "") => `<li><div class="sp-k"><strong>${name}</strong>${sub ? `<small>${sub}</small>` : ""}</div><div class="sp-v">${val}${extra}</div></li>`;
+
+function panchangaPane(ymd, visible) {
+  const p = panchanga(ymd);
+  const until = (x) => (x.end > p.nextSunrise ? "ಇಡೀ ದಿನ" : `${knClock(x.end, ymd)}ರವರೆಗೆ`);
+  return `<div class="sp-day" data-day="${ymd}"${visible ? "" : " hidden"}>
+  <p class="sp-lead"><strong>${p.vara}, ${shortDate(ymd)}</strong><span>${p.samvatsara} ಸಂವತ್ಸರ · ${p.masa} ಮಾಸ · ${p.paksha} ಪಕ್ಷ</span></p>
+  <ul class="sp-list">
+    ${row("ತಿಥಿ", until(p.tithi), `<b>${p.tithi.name}</b>`)}
+    ${row("ನಕ್ಷತ್ರ", until(p.nakshatra), `<b>${p.nakshatra.name}</b>`)}
+    ${row("ಯೋಗ", until(p.yoga), `<b>${p.yoga.name}</b>`)}
+    ${row("ಸೂರ್ಯೋದಯ / ಅಸ್ತ", "", `<b>${knClock(p.sunrise).replace("ಬೆಳಿಗ್ಗೆ ", "")} / ${knClock(p.sunset).replace(/^\S+ /, "")}</b>`)}
+    ${row("ರಾಹು ಕಾಲ", "", `<b class="warn">${knClock(p.rahu[0]).replace(/^\S+ /, "")} – ${knClock(p.rahu[1]).replace(/^\S+ /, "")}</b>`)}
+    ${row("ಯಮಗಂಡ", "", `<b>${knClock(p.yamaganda[0]).replace(/^\S+ /, "")} – ${knClock(p.yamaganda[1]).replace(/^\S+ /, "")}</b>`)}
+    ${row("ಗುಳಿಕ ಕಾಲ", "", `<b>${knClock(p.gulika[0]).replace(/^\S+ /, "")} – ${knClock(p.gulika[1]).replace(/^\S+ /, "")}</b>`)}
   </ul>
-  <p class="rt-note">ಮೂಲ: <a href="${esc(r.source_url)}" target="_blank" rel="nofollow noopener">IBJA</a>. ಇದು ಸಗಟು ದರ — 3% GST ಮತ್ತು ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಆಭರಣ ಅಂಗಡಿಯ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p>
+</div>`;
+}
+
+let PANEL_HTML = "";
+function sidePanel() {
+  return PANEL_HTML || (PANEL_HTML = buildSidePanel());
+}
+function buildSidePanel() {
+  const today = dayKey(new Date());
+  const days = Array.from({ length: 8 }, (_, i) => new Date(Date.parse(today + "T12:00:00Z") + i * 86400000).toISOString().slice(0, 10));
+  const tabs = [];
+  tabs.push({ id: "panchanga", name: "ಪಂಚಾಂಗ", html: `${days.map((d, i) => panchangaPane(d, i === 0)).join("")}
+  <p class="sp-note">ಬೆಂಗಳೂರಿನ ಸಮಯ. ಲಾಹಿರಿ ಅಯನಾಂಶದ ಗಣನೆ; ಊರಿನಿಂದ ಊರಿಗೆ ಕೆಲವು ನಿಮಿಷ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು.</p>` });
+  const g = RATES.gold;
+  if (g) {
+    tabs.push({ id: "gold", name: "ಚಿನ್ನ", html: `<p class="sp-lead"><strong>ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><span>${shortDate(g.date)}, ${g.session === "PM" ? "ಸಂಜೆಯ" : "ಮಧ್ಯಾಹ್ನದ"} ದರ</span></p>
+  <ul class="sp-list">
+    ${row("ಚಿನ್ನ 24K", "10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ " + inr(g.gold24.now / 10), `<b>${inr(g.gold24.now)}</b>`, change(g.gold24.now, g.gold24.prev))}
+    ${row("ಚಿನ್ನ 22K", "10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ " + inr(g.gold22.now / 10), `<b>${inr(g.gold22.now)}</b>`, change(g.gold22.now, g.gold22.prev))}
+    ${row("ಬೆಳ್ಳಿ", "1 ಕೆ.ಜಿ", `<b>${inr(g.silver.now)}</b>`, change(g.silver.now, g.silver.prev))}
+  </ul>
+  <p class="sp-note">ಮೂಲ: <a href="${esc(g.source_url)}" target="_blank" rel="nofollow noopener">IBJA</a>. ಸಗಟು ದರ — 3% GST, ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಅಂಗಡಿ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p>` });
+  }
+  const a = RATES.areca;
+  if (a && a.rows.length) {
+    tabs.push({ id: "areca", name: "ಅಡಿಕೆ", html: `<p class="sp-lead"><strong>ಅಡಿಕೆ ಧಾರಣೆ</strong><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
+  <ul class="sp-list">${a.rows.map((r) => row(r.name, shortDate(r.date), `<b>${inr(r.price)}</b>`, change(r.price, r.prev))).join("")}</ul>
+  <p class="sp-note">ಮೂಲ: <a href="${esc(a.source_url)}" target="_blank" rel="nofollow noopener">Agmarknet</a> (ಭಾರತ ಸರ್ಕಾರ), APMC ವರದಿ. ದಿನಾಂಕ = ಕೊನೆಯ ವಹಿವಾಟಿನ ದಿನ.</p>` });
+  }
+  if (FUEL && FUEL.rows && FUEL.rows.length) {
+    tabs.push({ id: "fuel", name: "ಪೆಟ್ರೋಲ್", html: `<p class="sp-lead"><strong>ಪೆಟ್ರೋಲ್, ಡೀಸೆಲ್ ದರ</strong><span>ಪ್ರತಿ ಲೀಟರ್ · ${shortDate(FUEL.date)}ರಂದು ಪರಿಶೀಲಿಸಿದ್ದು</span></p>
+  <ul class="sp-list">${FUEL.rows.map((r) => row(r.name, r.sub || "", `<b>₹${Number(r.price).toFixed(2)}</b>`)).join("")}</ul>
+  <p class="sp-note">ಮೂಲ: ${esc(FUEL.source || "")}</p>` });
+  }
+  return `<section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="${esc((g && g.fetched_at) || "")}">
+  <div class="sp-top"><span class="sp-title">ಇಂದು</span><span class="sp-sub">ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು</span></div>
+  <div class="sp-tabs" role="tablist">${tabs.map((t, i) => `<button type="button" role="tab" data-tab="${t.id}" aria-selected="${i === 0}">${t.name}</button>`).join("")}</div>
+  ${tabs.map((t, i) => `<div class="sp-pane" role="tabpanel" data-pane="${t.id}"${i === 0 ? "" : ' data-later'}>${t.html}</div>`).join("")}
 </section>`;
 }
-// One line for phones, where the side panel sits far down the page.
-function ratesStrip() {
-  if (!RATES) return "";
-  const r = RATES;
-  return `<a class="rates-strip" href="#rates"><div class="wrap rs-in"><span class="rs-label">ಇಂದಿನ ದರ</span><span>ಚಿನ್ನ 22K <b>${inr(r.gold22.now / 10)}</b>/ಗ್ರಾಂ</span><span>24K <b>${inr(r.gold24.now / 10)}</b>/ಗ್ರಾಂ</span><span>ಬೆಳ್ಳಿ <b>${inr(r.silver.now)}</b>/ಕೆ.ಜಿ</span></div></a>`;
+// One line for phones, where the side panel sits further down the page.
+function panelStrip() {
+  const g = RATES.gold;
+  const ar = RATES.areca && RATES.areca.rows[0];
+  const p = panchanga(dayKey(new Date()));
+  const bits = [`<span data-strip="tithi">${p.paksha} ${p.tithi.name}</span>`];
+  if (g) bits.push(`<span>ಚಿನ್ನ 22K <b>${inr(g.gold22.now / 10)}</b>/ಗ್ರಾಂ</span>`);
+  if (ar) bits.push(`<span>ಅಡಿಕೆ ರಾಶಿ <b>${inr(ar.price)}</b>/ಕ್ವಿಂ.</span>`);
+  return `<a class="rates-strip" href="#today-panel"><div class="wrap rs-in"><span class="rs-label">ಇಂದು</span>${bits.join("")}<span class="rs-more">ಎಲ್ಲಾ ನೋಡಿ ›</span></div></a>`;
 }
 
 // ---------- layout ----------
@@ -325,13 +381,14 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
   </div>
 </nav>
 ${
-  ticker
+  // The home page already opens with the headline bar, so the ticker would only repeat it.
+  ticker && active !== "home"
     ? `<div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move">${ticker}<span class="sep">◆</span>${ticker}</div></div></div></div>`
     : ""
 }
-${ratesStrip()}
+${panelStrip()}
 <main class="wrap main">
-${body.includes('class="rates-box"') || !RATES ? body : `<div class="rail-wrap"><div class="rail-main">${body}</div><aside class="rail">${ratesBox()}</aside></div>`}
+${body.includes('id="today-panel"') ? body : `<div class="rail-wrap"><div class="rail-main">${body}</div><aside class="rail">${sidePanel()}</aside></div>`}
 </main>
 <section class="follow">
   <div class="wrap follow-in">
@@ -376,48 +433,53 @@ function homePage(posts) {
   // Between two pinned posts, the one pinned longer (the upcoming festival) comes first.
   const pinEnd = (p) => (isFeatured(p) ? String(p.featured_until) : "");
   const todaysSorted = [...todays].sort((a, b) => rank(a) - rank(b) || pinEnd(b).localeCompare(pinEnd(a)) || b.date - a.date);
-  const recent = [...todaysSorted, ...news.filter((p) => !todays.includes(p))].slice(0, Math.max(8, todays.length));
-  const lead = todaysSorted.find((p) => p.image) || recent[0] || posts[0];
-  const others = recent.filter((p) => p !== lead);
-  const otherToday = others.filter((p) => todays.includes(p));
-  const otherOld = others.filter((p) => !todays.includes(p));
+  // Every story appears on the front page only once: the headline bar first, then the lead
+  // block, then the section blocks and "more" with whatever has not been shown yet.
+  const shown = new Set();
+  const take = (list, n) => {
+    const out = [];
+    for (const p of list) {
+      if (out.length >= n) break;
+      if (!shown.has(p)) { shown.add(p); out.push(p); }
+    }
+    return out;
+  };
   const photoFirst = (list) => [...list.filter((p) => p.image), ...list.filter((p) => !p.image)];
-  const second = [...photoFirst(otherToday), ...photoFirst(otherOld)].slice(0, 2);
+  const rashiPost = posts.find(isRashi);
+  if (rashiPost) shown.add(rashiPost); // it has its own box in the side column
+
+  const headlines = take(todaysSorted, 6);
   // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
-  const tbTop = todaysSorted[0];
+  const tbTop = headlines[0];
   const tbPhoto = tbTop && tbTop.image ? `<a class="tb-photo" href="${tbTop.url}" aria-hidden="true" tabindex="-1">${cover(tbTop, "r-16x9 eager")}</a>` : "";
-  const headlineBar = todaysSorted.length
+  const headlineBar = headlines.length
     ? `<section class="today-bar${tbPhoto ? " has-photo" : ""}" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
   ${tbPhoto}<div class="tb-main">
   <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(news[0].date)}</span></div>
-  <ol class="tb-list">${todaysSorted.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a></li>`).join("")}</ol>
+  <ol class="tb-list">${headlines.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a>${p.summary ? `<p class="tb-sum">${esc(p.summary)}</p>` : ""}</li>`).join("")}</ol>
   </div>
 </section>`
     : "";
-  const latest = posts.slice(0, 6);
-  // Fill the space under the lead and the middle cards (the side list is taller) with more
-  // stories — preferring ones not already in the side list, so the front shows no repeats.
-  const used = new Set([lead, ...second]);
-  const pool = posts.filter((p) => !isRashi(p) && !used.has(p));
-  const fresh = pool.filter((p) => !latest.includes(p));
-  const more = [...fresh, ...pool.filter((p) => !fresh.includes(p))].slice(0, 8);
-  const leadMore = more.slice(0, 6);
-  const midMore = more.slice(6, 8);
+
+  const rest = news.filter((p) => !shown.has(p));
+  const lead = take(photoFirst(rest.slice(0, 4)), 1)[0];
+  const second = take(photoFirst(rest), 2);
+  const leadMore = take(rest, 4);
+  const midMore = take(rest, 3);
   let body = `${headlineBar}<section class="front">
-  <div class="front-lead">${storyLead(lead)}${leadMore.length ? `<div class="front-more">${leadMore.map((p) => storyMini(p)).join("")}</div>` : ""}</div>
+  <div class="front-lead">${lead ? storyLead(lead) : ""}${leadMore.length ? `<div class="front-more">${leadMore.map((p) => storyMini(p)).join("")}</div>` : ""}</div>
   <div class="front-mid">${second.map((p) => storyCard(p)).join("")}${midMore.length ? `<ul class="rows plain front-mid-more">${midMore.map((p) => storyRow(p)).join("")}</ul>` : ""}</div>
   <aside class="front-side">
-    ${ratesBox()}
+    ${sidePanel()}
     ${rashiBox(posts)}
-    <div class="side-box">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((p, i) => storyRow(p, i + 1)).join("")}</ol></div>
   </aside>
 </section>`;
 
-  // Section blocks. A section with only one story is shown half-width, paired with the next
-  // one-story section, so no half of the page is left empty.
+  // Section blocks, each with only stories not shown above. A section with one story is
+  // shown half-width, paired with the next one-story section, so no half of the page is empty.
   const blocks = [];
   for (const c of site.categories) {
-    const inCat = posts.filter((p) => p.category === c.slug).slice(0, 4);
+    const inCat = take(posts.filter((p) => p.category === c.slug), 4);
     if (!inCat.length) continue;
     const [first, ...others] = inCat;
     const head = sectionHead(c.name, c.color, `/category/${c.slug}/`);
@@ -450,11 +512,9 @@ function homePage(posts) {
     body += pair.length === 2 ? `<div class="cat-pair">${pair.map((b) => b.html).join("")}</div>` : pair[0].alone;
   }
 
-  if (posts.length > 3) {
-    body += `<section>${sectionHead("ಇನ್ನಷ್ಟು ಓದಿ")}<div class="grid">${posts
-      .slice(3, 3 + site.postsPerPage)
-      .map((p) => storyCard(p, { sum: true }))
-      .join("")}</div></section>`;
+  const more = take(posts, site.postsPerPage);
+  if (more.length) {
+    body += `<section>${sectionHead("ಇನ್ನಷ್ಟು ಓದಿ")}<div class="grid">${more.map((p) => storyCard(p, { sum: true })).join("")}</div></section>`;
   }
   write("index.html", layout({ url: "/", description: site.description, active: "home", body }));
 }
@@ -525,9 +585,7 @@ function postPage(p, all) {
   <div class="end-share">${share}</div>
 </article>
 <aside class="article-side">
-  ${ratesBox()}
-  <div class="side-box sticky">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((x, i) => storyRow(x, i + 1)).join("")}</ol>
-  <div class="side-cats">${site.categories.map((k) => `<a href="/category/${k.slug}/" style="--c:${k.color}">${icon(k.slug)}${esc(k.name)}</a>`).join("")}</div></div>
+  <div class="sticky">${sidePanel()}</div>
 </aside>
 </div>
 ${more.length ? `<section class="related">${sectionHead(related.length ? `ಇನ್ನಷ್ಟು ${c.name}` : "ಇನ್ನಷ್ಟು ಓದಿ", c.color)}<div class="grid">${more.map((r) => storyCard(r)).join("")}</div></section>` : ""}`;

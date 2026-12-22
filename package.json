@@ -9,6 +9,7 @@
     "publish-draft": "node publish.js"
   },
   "dependencies": {
+    "astronomy-engine": "^2.1.19",
     "marked": "^15.0.0"
   }
 }
