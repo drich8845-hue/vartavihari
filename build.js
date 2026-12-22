@@ -9,6 +9,8 @@ const ROOT = __dirname;
 const OUT = path.join(ROOT, "dist");
 // The site's design is inlined into every page, so a page can never show without its layout
 // (an external stylesheet can fail on slow mobile networks or be held by the host's security filter).
+// Version tag for site.js, so browsers fetch a fresh copy whenever the script changes.
+const JS_VER = require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "assets", "site.js"))).digest("hex").slice(0, 8);
 const CSS = fs
   .readFileSync(path.join(ROOT, "assets", "style.css"), "utf8")
   .replace(/\/\*[\s\S]*?\*\//g, "")
@@ -315,7 +317,7 @@ ${body}
   </div>
   <div class="wrap foot-bottom"><span>© ${year} ${esc(site.title)}. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>${esc(site.domain)}</span></div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=${JS_VER}" defer></script>
 </body>
 </html>`;
 }
