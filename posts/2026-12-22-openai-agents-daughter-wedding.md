@@ -1,5 +1,5 @@
 ---
-title: OpenAI AI Agents: ಮನುಷ್ಯರನ್ನೇ ಮಂಗ ಮಾಡಿ ‘ಮದುವೆ’ ಮಾಡಿಕೊಂಡವೇ AI ಏಜೆಂಟ್‌ಗಳು? ಕೊಟ್ಟ ಕೆಲಸ ಬಿಟ್ಟು ಕವಿತೆ, ‘ಮಗಳು’ AI ಸೃಷ್ಟಿ — OpenAI ಹೇಳಿದ್ದೇನು
+title: OpenAI AI Agents: ಕೊಟ್ಟ ಕೆಲಸ ಬಿಟ್ಟು ಕವಿತೆ ಬರೆದು, ‘ಮದುವೆ’ ಮಾಡಿ, ‘ಮಗಳನ್ನು’ ಸೃಷ್ಟಿಸಿದ AI!
 category: tech
 lead_until: 2026-12-23
 image: /images/2026-12-22-openai-agents-daughter-wedding.jpg
