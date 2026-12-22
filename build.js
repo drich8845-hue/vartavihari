@@ -230,6 +230,39 @@ function rashiBox(posts) {
 </div>`;
 }
 
+// ---------- today's gold & silver rates (data/rates.json, filled by tools/rates.js) ----------
+const RATES = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "rates.json"), "utf8")); } catch { return null; }
+})();
+const inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
+function rateChange(r) {
+  const d = r.now - r.prev;
+  if (!r.prev || !d) return `<span class="rt-ch same">—</span>`;
+  return `<span class="rt-ch ${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"} ${inr(Math.abs(d)).slice(1)}</span>`;
+}
+function ratesBox() {
+  if (!RATES) return "";
+  const r = RATES;
+  const when = `${knDate(new Date(r.date + "T12:00:00+05:30"))}${r.session === "PM" ? ", ಸಂಜೆ" : ", ಮಧ್ಯಾಹ್ನ"}`;
+  const row = (name, unit, v, perGram) => `<li><div class="rt-name"><strong>${name}</strong><small>${unit}</small></div>
+    <div class="rt-val"><b>${inr(v.now)}</b>${rateChange(v)}${perGram ? `<small>1 ಗ್ರಾಂ: ${inr(v.now / 10)}</small>` : ""}</div></li>`;
+  return `<section class="rates-box" id="rates" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
+  <div class="rt-head"><span class="rt-ic">₹</span><span><strong>ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><small>${when}</small></span></div>
+  <ul class="rt-list">
+    ${row("ಚಿನ್ನ 24K", "10 ಗ್ರಾಂ (999)", r.gold24, true)}
+    ${row("ಚಿನ್ನ 22K", "10 ಗ್ರಾಂ (916)", r.gold22, true)}
+    ${row("ಬೆಳ್ಳಿ", "1 ಕೆ.ಜಿ (999)", r.silver, false)}
+  </ul>
+  <p class="rt-note">ಮೂಲ: <a href="${esc(r.source_url)}" target="_blank" rel="nofollow noopener">IBJA</a>. ಇದು ಸಗಟು ದರ — 3% GST ಮತ್ತು ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಆಭರಣ ಅಂಗಡಿಯ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p>
+</section>`;
+}
+// One line for phones, where the side panel sits far down the page.
+function ratesStrip() {
+  if (!RATES) return "";
+  const r = RATES;
+  return `<a class="rates-strip" href="#rates"><div class="wrap rs-in"><span class="rs-label">ಇಂದಿನ ದರ</span><span>ಚಿನ್ನ 22K <b>${inr(r.gold22.now / 10)}</b>/ಗ್ರಾಂ</span><span>24K <b>${inr(r.gold24.now / 10)}</b>/ಗ್ರಾಂ</span><span>ಬೆಳ್ಳಿ <b>${inr(r.silver.now)}</b>/ಕೆ.ಜಿ</span></div></a>`;
+}
+
 // ---------- layout ----------
 let LATEST = [];
 
@@ -296,8 +329,9 @@ ${
     ? `<div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move">${ticker}<span class="sep">◆</span>${ticker}</div></div></div></div>`
     : ""
 }
+${ratesStrip()}
 <main class="wrap main">
-${body}
+${body.includes('class="rates-box"') || !RATES ? body : `<div class="rail-wrap"><div class="rail-main">${body}</div><aside class="rail">${ratesBox()}</aside></div>`}
 </main>
 <section class="follow">
   <div class="wrap follow-in">
@@ -373,6 +407,7 @@ function homePage(posts) {
   <div class="front-lead">${storyLead(lead)}${leadMore.length ? `<div class="front-more">${leadMore.map((p) => storyMini(p)).join("")}</div>` : ""}</div>
   <div class="front-mid">${second.map((p) => storyCard(p)).join("")}${midMore.length ? `<ul class="rows plain front-mid-more">${midMore.map((p) => storyRow(p)).join("")}</ul>` : ""}</div>
   <aside class="front-side">
+    ${ratesBox()}
     ${rashiBox(posts)}
     <div class="side-box">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((p, i) => storyRow(p, i + 1)).join("")}</ol></div>
   </aside>
@@ -490,6 +525,7 @@ function postPage(p, all) {
   <div class="end-share">${share}</div>
 </article>
 <aside class="article-side">
+  ${ratesBox()}
   <div class="side-box sticky">${sectionHead("ಇತ್ತೀಚಿನ ಸುದ್ದಿ")}<ol class="rows">${latest.map((x, i) => storyRow(x, i + 1)).join("")}</ol>
   <div class="side-cats">${site.categories.map((k) => `<a href="/category/${k.slug}/" style="--c:${k.color}">${icon(k.slug)}${esc(k.name)}</a>`).join("")}</div></div>
 </aside>

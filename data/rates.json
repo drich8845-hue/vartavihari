@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-22",
+  "gold24": {
+    "now": 123641,
+    "prev": 124890
+  },
+  "gold22": {
+    "now": 113255,
+    "prev": 114399
+  },
+  "silver": {
+    "now": 143680,
+    "prev": 148050
+  },
+  "session": "PM",
+  "source": "IBJA",
+  "source_url": "https://ibjarates.com/",
+  "fetched_at": "2026-12-22T16:22:14.134Z"
+}

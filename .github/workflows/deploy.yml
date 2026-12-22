@@ -9,6 +9,8 @@ on:
     branches: [main]
   schedule:
     - cron: "30 0 * * *" # daily 06:00 IST, so posts dated for later appear on time
+    - cron: "15 7 * * 1-5" # 12:45 IST, after IBJA's afternoon gold/silver rates
+    - cron: "15 13 * * 1-5" # 18:45 IST, after IBJA's evening gold/silver rates
   workflow_dispatch:
 
 permissions:
@@ -27,6 +29,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-audit --no-fund
+      - run: node tools/rates.js # refreshes data/rates.json; keeps the old rates if IBJA can't be read
       - run: node build.js
       - name: Publish built site to the deploy branch
         uses: peaceiris/actions-gh-pages@v4
