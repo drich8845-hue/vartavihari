@@ -455,3 +455,20 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .sl-h a:hover { color: var(--brand); }
 @media (max-width: 1080px) { .sl-track { grid-auto-columns: calc((100% - 2 * 22px) / 3); } }
 @media (max-width: 760px) { .sl-track { grid-auto-columns: 72%; gap: 16px; } .sl-btns button { width: 36px; height: 36px; } }
+
+/* weekly rashi scroller at the top of the home page */
+.rashi-strip { background: linear-gradient(90deg, #1a2260, #0b1030); border-bottom: 0; color: #fdf3d8; }
+.rashi-strip .ticker-label { background: #e9c46a; color: #1a2260; }
+.rashi-strip .ticker-label svg { width: 16px; height: 16px; }
+.rashi-strip .ticker-move a { color: #fdf3d8; font-weight: 600; }
+.rashi-strip .ticker-move a:hover { color: #e9c46a; }
+.rashi-strip .sep { color: #e9c46a; }
+
+/* laptop & gaming guide box */
+.sp-gadgets .sp-top { background: linear-gradient(135deg, #00796b, #004d40); }
+.sp-guides { list-style: none; margin: 4px 0 6px; padding: 0 16px; }
+.sp-guides li { border-bottom: 1px solid var(--line-2); }
+.sp-guides li:last-child { border-bottom: 0; }
+.sp-guides a { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; font-weight: 600; font-size: 14.5px; color: var(--ink); line-height: 1.45; }
+.sp-guides a span { color: #00796b; font-size: 20px; }
+.sp-guides a:hover { color: #00796b; }
