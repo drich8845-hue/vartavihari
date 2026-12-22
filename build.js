@@ -71,6 +71,7 @@ const ICON = {
   entertainment: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5l2 4M12 5l2 4M17 5l2 4"/><path d="m10.5 12.5 4 2-4 2z"/>',
   culture: '<path d="M12 3c1.6 2.2 2.4 3.8 2.4 5.1A2.4 2.4 0 0 1 12 10.5a2.4 2.4 0 0 1-2.4-2.4C9.6 6.8 10.4 5.2 12 3Z"/><path d="M4 13h16c-.8 3.6-4 6-8 6s-7.2-2.4-8-6Z"/><path d="M8 21h8"/>',
   farming: '<path d="M12 21V11"/><path d="M12 11c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5Z"/><path d="M12 14c0-3-2.4-5-6-5 0 3 2.4 5 6 5Z"/><path d="M4 21h16"/>',
+  gadgets: '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20M9 19l.5-3h5l.5 3"/>',
   astrology: '<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
@@ -221,6 +222,13 @@ function rashiAnchors(html) {
   });
 }
 
+// A scrolling strip at the top of the home page: this week's rashi bhavishya, one link per rashi.
+function rashiStrip(posts) {
+  const p = posts.find(isRashi);
+  if (!p || Date.now() - p.date.getTime() > 7 * 86400000) return "";
+  const items = RASHIS.map((r, i) => `<a href="${p.url}#rashi-${i + 1}">${r}</a>`).join('<span class="sep">◆</span>');
+  return `<div class="ticker rashi-strip"><div class="wrap ticker-in"><a class="ticker-label" href="${p.url}">${icon("astrology")}ವಾರ ಭವಿಷ್ಯ · ${esc(p.week || knDate(p.date))}</a><div class="ticker-track"><div class="ticker-move">${items}<span class="sep">◆</span>${items}<span class="sep">◆</span></div></div></div></div>`;
+}
 function rashiBox(posts) {
   const p = posts.find(isRashi);
   if (!p || Date.now() - p.date.getTime() > 7 * 86400000) return ""; // hide once the week is over
@@ -302,9 +310,18 @@ function buildSidePanel() {
   <ul class="sp-list">${FUEL.rows.map((r) => row(r.name, r.sub || "", `<b>₹${Number(r.price).toFixed(2)}</b>`)).join("")}</ul>
   <p class="sp-note">ಮೂಲ: ${esc(FUEL.source || "")}</p>` });
   }
+  // Laptop & gaming buying guides (posts with `panel: laptop` or `panel: gaming`).
+  const guides = (kind) => LATEST.filter((p) => p.panel === kind);
+  const guideList = (list) => `<ul class="sp-guides">${list.map((p) => `<li><a href="${p.url}">${esc(p.panel_label || p.title)}<span aria-hidden="true">›</span></a></li>`).join("")}</ul>`;
+  const lap = guides("laptop"), gam = guides("gaming");
+  if (lap.length || gam.length) {
+    tabs.push({ id: "gadgets", name: "ಗ್ಯಾಜೆಟ್", title: "ಲ್ಯಾಪ್‌ಟಾಪ್ ಮತ್ತು ಗೇಮಿಂಗ್", html: `${lap.length ? `<p class="sp-lead"><strong>ಲ್ಯಾಪ್‌ಟಾಪ್ ಖರೀದಿ ಗೈಡ್</strong><span>ಬಜೆಟ್‌ಗೆ ತಕ್ಕ ಆಯ್ಕೆ, ಬೆಲೆ ಪರಿಶೀಲಿಸಿದ ದಿನಾಂಕದೊಂದಿಗೆ</span></p>${guideList(lap)}` : ""}
+  ${gam.length ? `<p class="sp-lead"><strong>ಗೇಮಿಂಗ್</strong><span>ಗೇಮಿಂಗ್ ಲ್ಯಾಪ್‌ಟಾಪ್, ಬಿಡಿಭಾಗ, ಆಟಗಳು</span></p>${guideList(gam)}` : ""}
+  <p class="sp-note"><a href="/category/gadgets/">ಎಲ್ಲ ಗ್ಯಾಜೆಟ್ ಲೇಖನಗಳು ›</a></p>` });
+  }
   // Separate boxes, prices first, so readers see the rates at a glance (no hidden tabs).
   const box = (t) => `<section class="side-panel sp-${t.id}" aria-label="${t.name}"><div class="sp-top"><span class="sp-title">${t.title}</span></div>${t.html}</section>`;
-  const order = ["gold", "areca", "fuel", "panchanga"];
+  const order = ["gold", "areca", "fuel", "panchanga", "gadgets"];
   const sorted = order.map((id) => tabs.find((t) => t.id === id)).filter(Boolean);
   return `<div class="side-stack" id="today-panel" data-fetched="${esc((g && g.fetched_at) || "")}">${sorted.map(box).join("")}</div>`;
 }
@@ -322,7 +339,7 @@ function panelStrip() {
 // ---------- layout ----------
 let LATEST = [];
 
-function layout({ title, description, url, image, body, type = "website", jsonld, active, bodyClass = "" }) {
+function layout({ title, description, url, image, body, type = "website", jsonld, active, bodyClass = "", topStrip = "" }) {
   const fullTitle = title ? `${title} | ${site.title}` : `${site.title} — ${site.tagline}`;
   const canonical = site.url + url;
   const ogImage = image ? (image.startsWith("http") ? image : site.url + image) : `${site.url}/assets/og-default.svg`;
@@ -386,6 +403,7 @@ ${
     ? `<div class="ticker"><div class="wrap ticker-in"><span class="ticker-label"><span class="pulse"></span>ತಾಜಾ</span><div class="ticker-track"><div class="ticker-move">${ticker}<span class="sep">◆</span>${ticker}</div></div></div></div>`
     : ""
 }
+${topStrip}
 ${panelStrip()}
 <main class="wrap main">
 ${body.includes('id="today-panel"') ? body : `<div class="rail-wrap"><div class="rail-main">${body}</div><aside class="rail">${sidePanel()}</aside></div>`}
@@ -445,7 +463,8 @@ function homePage(posts) {
   };
   const photoFirst = (list) => [...list.filter((p) => p.image), ...list.filter((p) => !p.image)];
   const rashiPost = posts.find(isRashi);
-  if (rashiPost) shown.add(rashiPost); // it has its own box in the side column
+  if (rashiPost) shown.add(rashiPost); // it has its own scroller at the top
+  for (const p of posts) if (p.panel) shown.add(p); // buying guides live in the laptop & gaming box
 
   const headlines = take(todaysSorted, 6);
   // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
@@ -478,7 +497,6 @@ function homePage(posts) {
   </div>
   <aside class="front-side">
     ${sidePanel()}
-    ${rashiBox(posts)}
   </aside>
 </section>`;
 
@@ -493,7 +511,7 @@ function homePage(posts) {
   <div class="sl-track">${more.map(slide).join("")}</div>
 </section>`;
   }
-  write("index.html", layout({ url: "/", description: site.description, active: "home", body }));
+  write("index.html", layout({ url: "/", description: site.description, active: "home", body, topStrip: rashiStrip(posts) }));
 }
 
 function listPages(base, posts, cat) {
