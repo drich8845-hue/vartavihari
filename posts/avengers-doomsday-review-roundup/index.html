@@ -201,7 +201,6 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .sp-note { margin: 4px 0 0; padding: 9px 16px 13px; font-size: 11.5px; line-height: 1.6; color: var(--muted); background: var(--tint); border-top: 1px solid var(--line-2); }
 .sp-note a { color: #1d4ed8; font-weight: 600; }
 .rail-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; align-items: start; }
-.rail .side-panel, .article-side .sticky { position: sticky; top: 76px; }
 .rail-main .cat-top .lead-story { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .rail-main .cat-top .lead-story .media { margin-bottom: 12px; }
 .rates-strip { display: none; background: #fbf7ec; border-bottom: 1px solid #ecdcb0; color: var(--ink); font-size: 13.5px; }
@@ -214,7 +213,6 @@ a:hover > .cover .cover-bg { transform: rotate(-6deg) scale(1.05); }
 .rates-strip { display: block; }
 .rail-wrap { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .rail { max-width: 760px; width: 100%; margin: 0 auto; }
-.rail .side-panel, .article-side .sticky { position: static; }
 }
 .rashi-box { margin-bottom: 26px; border-radius: 10px; overflow: hidden; color: #fdf3d8;
 background: radial-gradient(120% 90% at 100% 0%, #3949ab 0%, transparent 60%), linear-gradient(160deg, #1a2260, #0b1030); }
@@ -327,7 +325,7 @@ background: radial-gradient(80% 140% at 100% 0%, color-mix(in srgb, var(--c) 50%
 .follow h2 { margin: 0 0 4px; font: 800 24px/1.4 var(--serif); color: var(--navy); }
 .follow p { margin: 0; color: var(--ink-2); }
 .footer { background: var(--navy); color: #a9b4c3; font-size: 14.5px; }
-.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.4fr; gap: 40px; padding-top: 48px; padding-bottom: 36px; }
+.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-top: 48px; padding-bottom: 36px; }
 .foot-brand p { margin: 16px 0 0; line-height: 1.8; max-width: 380px; }
 .footer h3 { margin: 6px 0 14px; font: 700 15px var(--sans); color: #fff; letter-spacing: .3px; }
 .footer ul { list-style: none; margin: 0; padding: 0; }
@@ -400,7 +398,30 @@ body { font-size: 16px; }
 .np-cols-3, .np-cols-4 { grid-template-columns: minmax(0, 1fr); }
 .np-cols .np-item, .np-cols-4 .np-item { border-left: 0; padding: 16px 0; }
 .np-h { font-size: 17px; }
-}</style>
+}
+.side-stack { display: grid; gap: 22px; margin-bottom: 26px; }
+.side-stack .side-panel { margin-bottom: 0; }
+.sp-top { padding: 11px 16px; }
+.sp-title { font-size: 17px; }
+.sp-gold .sp-top { background: linear-gradient(135deg, #b8861f, #8a6212); }
+.sp-areca .sp-top { background: linear-gradient(135deg, #2f6b3a, #1f4d28); }
+.sp-gold .sp-v b, .sp-areca .sp-v b { font-size: 16.5px; font-family: var(--latin); }
+.slider { margin: 10px 0 44px; }
+.sl-top { display: flex; align-items: center; gap: 16px; }
+.sl-top .sec-title { flex: 1; margin-bottom: 0; }
+.sl-btns { display: flex; gap: 8px; flex: none; }
+.sl-btns button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 400 26px/1 var(--latin); cursor: pointer; display: grid; place-items: center; padding: 0 0 3px; box-shadow: var(--shadow); transition: all .15s; }
+.sl-btns button:hover:not(:disabled) { background: var(--brand); border-color: var(--brand); color: #fff; }
+.sl-btns button:disabled { opacity: .35; cursor: default; box-shadow: none; }
+.sl-track { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 22px) / 4); gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 18px 2px 10px; scrollbar-width: none; }
+.sl-track::-webkit-scrollbar { display: none; }
+.sl-card { scroll-snap-align: start; min-width: 0; }
+.sl-card .media { margin-bottom: 10px; border-radius: var(--radius); }
+.sl-h { margin: 4px 0 6px; font: 700 16.5px/1.5 var(--serif); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.sl-h a { color: var(--ink); }
+.sl-h a:hover { color: var(--brand); }
+@media (max-width: 1080px) { .sl-track { grid-auto-columns: calc((100% - 2 * 22px) / 3); } }
+@media (max-width: 760px) { .sl-track { grid-auto-columns: 72%; gap: 16px; } .sl-btns button { width: 36px; height: 36px; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Avengers Doomsday Review: ವಿಮರ್ಶಕರಿಂದ ಶೇ 40, ಪ್ರೇಕ್ಷಕರಿಂದ ಶೇ 83! \"ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ\" ನೋಡಬಹುದೇ? ವಿಮರ್ಶಕರು ಹೇಳಿದ್ದೇನು","description":"ಮಾರ್ವೆಲ್‌ನ 'ಅವೆಂಜರ್ಸ್: ಡೂಮ್ಸ್‌ಡೇ' ಬಗ್ಗೆ ವಿಮರ್ಶಕರ ಅಭಿಪ್ರಾಯ ಹಂಚಿಹೋಗಿದೆ; ಡಾಕ್ಟರ್ ಡೂಮ್ ಪಾತ್ರಕ್ಕೆ ಮೆಚ್ಚುಗೆ, ಕಥೆಯ ಗೊಂದಲಕ್ಕೆ ಟೀಕೆ. ರೇಟಿಂಗ್ ಮತ್ತು ಭಾರತದ ಗಳಿಕೆಯ ವಿವರ ಇಲ್ಲಿದೆ.","datePublished":"2026-12-20T04:49:22.113Z","inLanguage":"kn","author":{"@type":"Organization","name":"ವಾರ್ತಾ ವಿಹಾರಿ"},"publisher":{"@type":"Organization","name":"ವಾರ್ತಾ ವಿಹಾರಿ","url":"https://vaartavihari.in","logo":{"@type":"ImageObject","url":"https://vaartavihari.in/assets/favicon.svg"}},"mainEntityOfPage":"https://vaartavihari.in/posts/avengers-doomsday-review-roundup/","image":"https://vaartavihari.in/images/2026-12-20-avengers-doomsday-review-roundup.jpg"}</script>
 </head>
 <body class="is-article">
@@ -505,10 +526,15 @@ body { font-size: 16px; }
 </div></div>
 </article>
 <aside class="article-side">
-  <div class="sticky"><section class="side-panel" id="today-panel" aria-label="ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು" data-fetched="2026-12-22T16:53:34.065Z">
-  <div class="sp-top"><span class="sp-title">ಇಂದು</span><span class="sp-sub">ಪಂಚಾಂಗ ಮತ್ತು ದರಗಳು</span></div>
-  <div class="sp-tabs" role="tablist"><button type="button" role="tab" data-tab="panchanga" aria-selected="true">ಪಂಚಾಂಗ</button><button type="button" role="tab" data-tab="gold" aria-selected="false">ಚಿನ್ನ</button><button type="button" role="tab" data-tab="areca" aria-selected="false">ಅಡಿಕೆ</button></div>
-  <div class="sp-pane" role="tabpanel" data-pane="panchanga"><div class="sp-day" data-day="2026-12-22">
+  <div class="sticky"><div class="side-stack" id="today-panel" data-fetched="2026-12-22T17:01:21.583Z"><section class="side-panel sp-gold" aria-label="ಚಿನ್ನ"><div class="sp-top"><span class="sp-title">ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</span></div><p class="sp-lead"><span>ಡಿಸೆಂಬರ್ 22, ಸಂಜೆಯ ದರ</span></p>
+  <ul class="sp-list">
+    <li><div class="sp-k"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹12,364</small></div><div class="sp-v"><b>₹1,23,641</b><span class="sp-ch down">▼ 1,249</span></div></li>
+    <li><div class="sp-k"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹11,326</small></div><div class="sp-v"><b>₹1,13,255</b><span class="sp-ch down">▼ 1,144</span></div></li>
+    <li><div class="sp-k"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ</small></div><div class="sp-v"><b>₹1,43,680</b><span class="sp-ch down">▼ 4,370</span></div></li>
+  </ul>
+  <p class="sp-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಸಗಟು ದರ — 3% GST, ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಅಂಗಡಿ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p></section><section class="side-panel sp-areca" aria-label="ಅಡಿಕೆ"><div class="sp-top"><span class="sp-title">ಇಂದಿನ ಅಡಿಕೆ ಧಾರಣೆ</span></div><p class="sp-lead"><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
+  <ul class="sp-list"><li><div class="sp-k"><strong>ಶಿವಮೊಗ್ಗ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 18</small></div><div class="sp-v"><b>₹42,589</b><span class="sp-ch down">▼ 500</span></div></li><li><div class="sp-k"><strong>ಚನ್ನಗಿರಿ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹43,099</b><span class="sp-ch down">▼ 316</span></div></li><li><div class="sp-k"><strong>ಶಿರಸಿ — ಚಾಲಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹36,525</b><span class="sp-ch down">▼ 1,448</span></div></li><li><div class="sp-k"><strong>ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹47,200</b><span class="sp-ch up">▲ 2,200</span></div></li></ul>
+  <p class="sp-note">ಮೂಲ: <a href="https://agmarknet.gov.in/" target="_blank" rel="nofollow noopener">Agmarknet</a> (ಭಾರತ ಸರ್ಕಾರ), APMC ವರದಿ. ದಿನಾಂಕ = ಕೊನೆಯ ವಹಿವಾಟಿನ ದಿನ.</p></section><section class="side-panel sp-panchanga" aria-label="ಪಂಚಾಂಗ"><div class="sp-top"><span class="sp-title">ಇಂದಿನ ಪಂಚಾಂಗ</span></div><div class="sp-day" data-day="2026-12-22">
   <p class="sp-lead"><strong>ಮಂಗಳವಾರ, ಡಿಸೆಂಬರ್ 22</strong><span>ಪರಾಭವ ಸಂವತ್ಸರ · ಮಾರ್ಗಶಿರ ಮಾಸ · ಶುಕ್ಲ ಪಕ್ಷ</span></p>
   <ul class="sp-list">
     <li><div class="sp-k"><strong>ತಿಥಿ</strong><small>ಮಧ್ಯಾಹ್ನ 2:24ರವರೆಗೆ</small></div><div class="sp-v"><b>ತ್ರಯೋದಶಿ</b></div></li>
@@ -597,16 +623,7 @@ body { font-size: 16px; }
     <li><div class="sp-k"><strong>ಗುಳಿಕ ಕಾಲ</strong></div><div class="sp-v"><b>12:21 – 1:46</b></div></li>
   </ul>
 </div>
-  <p class="sp-note">ಬೆಂಗಳೂರಿನ ಸಮಯ. ಲಾಹಿರಿ ಅಯನಾಂಶದ ಗಣನೆ; ಊರಿನಿಂದ ಊರಿಗೆ ಕೆಲವು ನಿಮಿಷ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು.</p></div><div class="sp-pane" role="tabpanel" data-pane="gold" data-later><p class="sp-lead"><strong>ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><span>ಡಿಸೆಂಬರ್ 22, ಸಂಜೆಯ ದರ</span></p>
-  <ul class="sp-list">
-    <li><div class="sp-k"><strong>ಚಿನ್ನ 24K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹12,364</small></div><div class="sp-v"><b>₹1,23,641</b><span class="sp-ch down">▼ 1,249</span></div></li>
-    <li><div class="sp-k"><strong>ಚಿನ್ನ 22K</strong><small>10 ಗ್ರಾಂ · 1 ಗ್ರಾಂ ₹11,326</small></div><div class="sp-v"><b>₹1,13,255</b><span class="sp-ch down">▼ 1,144</span></div></li>
-    <li><div class="sp-k"><strong>ಬೆಳ್ಳಿ</strong><small>1 ಕೆ.ಜಿ</small></div><div class="sp-v"><b>₹1,43,680</b><span class="sp-ch down">▼ 4,370</span></div></li>
-  </ul>
-  <p class="sp-note">ಮೂಲ: <a href="https://ibjarates.com/" target="_blank" rel="nofollow noopener">IBJA</a>. ಸಗಟು ದರ — 3% GST, ಮೇಕಿಂಗ್ ಶುಲ್ಕ ಸೇರಿಲ್ಲ; ಅಂಗಡಿ ದರ ಬೇರೆ ಇರಬಹುದು. ▲▼ ಹಿಂದಿನ ದಿನಕ್ಕೆ ಹೋಲಿಸಿ.</p></div><div class="sp-pane" role="tabpanel" data-pane="areca" data-later><p class="sp-lead"><strong>ಅಡಿಕೆ ಧಾರಣೆ</strong><span>ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್, ಮಾದರಿ (ಸರಾಸರಿ) ದರ</span></p>
-  <ul class="sp-list"><li><div class="sp-k"><strong>ಶಿವಮೊಗ್ಗ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 18</small></div><div class="sp-v"><b>₹42,589</b><span class="sp-ch down">▼ 500</span></div></li><li><div class="sp-k"><strong>ಚನ್ನಗಿರಿ — ರಾಶಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹43,099</b><span class="sp-ch down">▼ 316</span></div></li><li><div class="sp-k"><strong>ಶಿರಸಿ — ಚಾಲಿ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹36,525</b><span class="sp-ch down">▼ 1,448</span></div></li><li><div class="sp-k"><strong>ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ</strong><small>ಡಿಸೆಂಬರ್ 19</small></div><div class="sp-v"><b>₹47,200</b><span class="sp-ch up">▲ 2,200</span></div></li></ul>
-  <p class="sp-note">ಮೂಲ: <a href="https://agmarknet.gov.in/" target="_blank" rel="nofollow noopener">Agmarknet</a> (ಭಾರತ ಸರ್ಕಾರ), APMC ವರದಿ. ದಿನಾಂಕ = ಕೊನೆಯ ವಹಿವಾಟಿನ ದಿನ.</p></div>
-</section></div>
+  <p class="sp-note">ಬೆಂಗಳೂರಿನ ಸಮಯ. ಲಾಹಿರಿ ಅಯನಾಂಶದ ಗಣನೆ; ಊರಿನಿಂದ ಊರಿಗೆ ಕೆಲವು ನಿಮಿಷ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು.</p></section></div></div>
 </aside>
 </div>
 <section class="related"><div class="sec-title" style="--c:#8e24aa"><h2>ಇನ್ನಷ್ಟು ಮನರಂಜನೆ</h2></div><div class="grid"><article class="card">
@@ -641,10 +658,9 @@ body { font-size: 16px; }
     </div>
     <div><h3>ವಿಭಾಗಗಳು</h3><ul><li><a href="/category/news/">ಸುದ್ದಿ</a></li><li><a href="/category/tech/">ತಂತ್ರಜ್ಞಾನ</a></li><li><a href="/category/entertainment/">ಮನರಂಜನೆ</a></li><li><a href="/category/culture/">ಅಧ್ಯಾತ್ಮ-ಸಂಸ್ಕೃತಿ</a></li><li><a href="/category/farming/">ಕೃಷಿ</a></li><li><a href="/category/astrology/">ಜ್ಯೋತಿಷ್ಯ</a></li></ul></div>
     <div><h3>ವಾರ್ತಾ ವಿಹಾರಿ</h3><ul><li><a href="/about/">ನಮ್ಮ ಬಗ್ಗೆ</a></li><li><a href="/contact/">ಸಂಪರ್ಕ</a></li><li><a href="/editorial-policy/">ಸಂಪಾದಕೀಯ ನೀತಿ</a></li><li><a href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a></li><li><a href="/disclaimer/">ಹಕ್ಕು ನಿರಾಕರಣೆ</a></li></ul></div>
-    <div><h3>ಇತ್ತೀಚಿನವು</h3><ul class="foot-latest"><li><a href="/posts/chatgpt-voice-skydive-live-video/">ChatGPT Voice: ಮಾತಿನಲ್ಲೇ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಆಜ್ಞೆ! OpenAI ಹೊಸ ‘ಸ್ಕೈಡೈವ್’, ಕ್ಯಾಮೆರಾ ನೋಡಿ ಉತ್ತರಿಸುವ ವಾಯ್ಸ್ — ಯಾರಿಗೆ ಸಿಗುತ್ತದೆ, ಏನು ಮಾಡಬಹುದು?</a></li><li><a href="/posts/hanuman-jayanti-anjanadri-celebrations/">Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?</a></li><li><a href="/posts/pm-kisan-25th-installment-ekyc/">PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ</a></li><li><a href="/posts/eclipse-2027-india-dates/">Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ</a></li></ul></div>
   </div>
   <div class="wrap foot-bottom"><span>© 2026 ವಾರ್ತಾ ವಿಹಾರಿ. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span><span>vaartavihari.in</span></div>
 </footer>
-<script src="/assets/site.js?v=e9ebe540" defer></script>
+<script src="/assets/site.js?v=aa391b43" defer></script>
 </body>
 </html>
