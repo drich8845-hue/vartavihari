@@ -339,7 +339,9 @@ function homePage(posts) {
   const isFeatured = (p) => /^\d{4}-\d{2}-\d{2}$/.test(String(p.featured_until || "")) && String(p.featured_until) >= todayIST;
   const todays = news.filter((p) => dayKey(p.date) === topDay || isFeatured(p));
   const rank = (p) => (isFeatured(p) ? -1 : p.category === "news" ? 0 : 1);
-  const todaysSorted = [...todays].sort((a, b) => rank(a) - rank(b) || b.date - a.date);
+  // Between two pinned posts, the one pinned longer (the upcoming festival) comes first.
+  const pinEnd = (p) => (isFeatured(p) ? String(p.featured_until) : "");
+  const todaysSorted = [...todays].sort((a, b) => rank(a) - rank(b) || pinEnd(b).localeCompare(pinEnd(a)) || b.date - a.date);
   const recent = [...todaysSorted, ...news.filter((p) => !todays.includes(p))].slice(0, Math.max(8, todays.length));
   const lead = todaysSorted.find((p) => p.image) || recent[0] || posts[0];
   const others = recent.filter((p) => p !== lead);
