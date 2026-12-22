@@ -461,60 +461,32 @@ function homePage(posts) {
 </section>`
     : "";
 
+  // Newspaper layout: one lead story with its picture, then stories in ruled text columns
+  // (headline, summary, date) — no repeated picture-card blocks.
   const rest = news.filter((p) => !shown.has(p));
   const lead = take(photoFirst(rest.slice(0, 4)), 1)[0];
-  const second = take(photoFirst(rest), 2);
-  const leadMore = take(rest, 4);
-  const midMore = take(rest, 3);
-  let body = `${headlineBar}<section class="front">
-  <div class="front-lead">${lead ? storyLead(lead) : ""}${leadMore.length ? `<div class="front-more">${leadMore.map((p) => storyMini(p)).join("")}</div>` : ""}</div>
-  <div class="front-mid">${second.map((p) => storyCard(p)).join("")}${midMore.length ? `<ul class="rows plain front-mid-more">${midMore.map((p) => storyRow(p)).join("")}</ul>` : ""}</div>
+  const under = take(rest, 6);
+  const paper = (p, i) => `<article class="np-item">
+    ${kicker(p)}
+    <h3 class="np-h"><a href="${p.url}">${esc(p.title)}</a></h3>
+    ${p.summary ? `<p class="np-sum">${esc(p.summary)}</p>` : ""}
+    <span class="meta">${knDate(p.date)}</span>
+  </article>`;
+  let body = `${headlineBar}<section class="front np-front">
+  <div class="np-main">
+    ${lead ? storyLead(lead) : ""}
+    ${under.length ? `<div class="np-cols np-cols-3">${under.map(paper).join("")}</div>` : ""}
+  </div>
   <aside class="front-side">
     ${sidePanel()}
     ${rashiBox(posts)}
   </aside>
 </section>`;
 
-  // Section blocks, each with only stories not shown above. A section with one story is
-  // shown half-width, paired with the next one-story section, so no half of the page is empty.
-  const blocks = [];
-  for (const c of site.categories) {
-    const inCat = take(posts.filter((p) => p.category === c.slug), 4);
-    if (!inCat.length) continue;
-    const [first, ...others] = inCat;
-    const head = sectionHead(c.name, c.color, `/category/${c.slug}/`);
-    if (inCat.length === 1) {
-      blocks.push({
-        half: true,
-        html: `<section class="cat-block half">${head}${storyCard(first, { sum: true })}</section>`,
-        // used when no other one-story section is left to pair with
-        alone: `<section class="cat-block">${head}<div class="cat-grid solo">${storyCard(first, { sum: true, flat: true })}</div></section>`,
-      });
-      continue;
-    }
-    // Two stories: both as picture cards side by side (a one-line list would leave a big gap).
-    const grid =
-      inCat.length === 2
-        ? `<div class="cat-grid duo">${inCat.map((p) => storyCard(p, { sum: true })).join("")}</div>`
-        : `<div class="cat-grid">
-    ${storyCard(first, { sum: true, flat: true })}
-    <ul class="rows plain">${others.map((p) => storyRow(p)).join("")}</ul>
-  </div>`;
-    blocks.push({ half: false, html: `<section class="cat-block">
-  ${head}
-  ${grid}
-</section>` });
-  }
-  const halves = blocks.filter((b) => b.half);
-  for (const b of blocks.filter((b) => !b.half)) body += b.html;
-  for (let i = 0; i < halves.length; i += 2) {
-    const pair = halves.slice(i, i + 2);
-    body += pair.length === 2 ? `<div class="cat-pair">${pair.map((b) => b.html).join("")}</div>` : pair[0].alone;
-  }
-
-  const more = take(posts, site.postsPerPage);
+  // Everything else, newest first, in four ruled columns like the inside of a newspaper.
+  const more = take(posts.filter((p) => !isRashi(p)), 40);
   if (more.length) {
-    body += `<section>${sectionHead("ಇನ್ನಷ್ಟು ಓದಿ")}<div class="grid">${more.map((p) => storyCard(p, { sum: true })).join("")}</div></section>`;
+    body += `<section class="np-more">${sectionHead("ಇನ್ನಷ್ಟು ಸುದ್ದಿಗಳು")}<div class="np-cols np-cols-4">${more.map(paper).join("")}</div></section>`;
   }
   write("index.html", layout({ url: "/", description: site.description, active: "home", body }));
 }
