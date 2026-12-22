@@ -246,7 +246,7 @@ function ratesBox() {
   const when = `${knDate(new Date(r.date + "T12:00:00+05:30"))}${r.session === "PM" ? ", ಸಂಜೆ" : ", ಮಧ್ಯಾಹ್ನ"}`;
   const row = (name, unit, v, perGram) => `<li><div class="rt-name"><strong>${name}</strong><small>${unit}</small></div>
     <div class="rt-val"><b>${inr(v.now)}</b>${rateChange(v)}${perGram ? `<small>1 ಗ್ರಾಂ: ${inr(v.now / 10)}</small>` : ""}</div></li>`;
-  return `<section class="rates-box" id="rates" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
+  return `<section class="rates-box" id="rates" data-fetched="${esc(r.fetched_at || "")}" aria-label="ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ">
   <div class="rt-head"><span class="rt-ic">₹</span><span><strong>ಇಂದಿನ ಚಿನ್ನ, ಬೆಳ್ಳಿ ದರ</strong><small>${when}</small></span></div>
   <ul class="rt-list">
     ${row("ಚಿನ್ನ 24K", "10 ಗ್ರಾಂ (999)", r.gold24, true)}
