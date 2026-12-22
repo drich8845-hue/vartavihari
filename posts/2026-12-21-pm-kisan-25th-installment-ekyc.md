@@ -2,6 +2,7 @@
 title: PM Kisan 25th Installment: ಮುಂದಿನ ₹2,000 ತಪ್ಪದೇ ಖಾತೆಗೆ ಬರಬೇಕೇ? ಇ-ಕೆವೈಸಿ, ಸ್ಟೇಟಸ್ ಈಗಲೇ ಚೆಕ್ ಮಾಡಿ — ಅರ್ಹತೆ, ದಾಖಲೆ, ಅರ್ಜಿ ಹೇಗೆ
 date: 2026-12-21T04:27:23.769Z
 category: news
+front: hide
 image: /images/2026-12-21-pm-kisan-25th-installment-ekyc.jpg
 image_credit: ಚಿತ್ರ: Ashwin Kumar from Bangalore, India / Wikimedia Commons (CC BY-SA 2.0)
 image_source: https://commons.wikimedia.org/wiki/File:Farming_crops_rural_Karnataka_horticulture_in_India_2015.jpg

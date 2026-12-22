@@ -479,6 +479,7 @@ function homePage(posts) {
   const rashiPost = posts.find(isRashi);
   if (rashiPost) shown.add(rashiPost); // it has its own scroller at the top
   for (const p of posts) if (p.panel) shown.add(p); // buying guides live in the laptop & gaming box
+  for (const p of posts) if (p.front === "hide") shown.add(p); // owner took it off the front page (still in its section)
 
   const headlines = take(todaysSorted, 6);
   // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
@@ -495,9 +496,17 @@ function homePage(posts) {
 
   // Newspaper layout: one lead story with its picture, then stories in ruled text columns
   // (headline, summary, date) — no repeated picture-card blocks.
+  // Below the headline bar the front page changes every day: the lead is a "main interest" story
+  // (films, tech, gadgets, festivals) from the last few days, and the six stories under it rotate
+  // through the last two weeks — so a reader coming back the next day sees different topics.
+  const daySeed = Math.floor((Date.now() + 5.5 * 3600000) / 86400000);
+  const rotate = (list) => (list.length ? [...list.slice(daySeed % list.length), ...list.slice(0, daySeed % list.length)] : list);
+  const ageDays = (p) => (Date.now() - p.date.getTime()) / 86400000;
   const rest = news.filter((p) => !shown.has(p));
-  const lead = take(photoFirst(rest.slice(0, 4)), 1)[0];
-  const under = take(rest, 6);
+  const INTEREST = ["entertainment", "tech", "gadgets", "culture"];
+  const leadPool = rest.filter((p) => p.image && INTEREST.includes(p.category) && ageDays(p) <= 3);
+  const lead = take(rotate(leadPool.length ? leadPool : rest.filter((p) => p.image).slice(0, 6)), 1)[0];
+  const under = take(rotate(rest.filter((p) => !shown.has(p) && ageDays(p) <= 14)), 6);
   const paper = (p, i) => `<article class="np-item">
     ${kicker(p)}
     <h3 class="np-h"><a href="${p.url}">${esc(p.title)}</a></h3>
