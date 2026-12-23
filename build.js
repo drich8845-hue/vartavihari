@@ -454,7 +454,8 @@ function homePage(posts) {
   // a headline bar, then the lead and the cards beside it. News comes first, then the rest.
   // Weekly horoscope posts get their own box instead of competing for the lead.
   const news = posts.filter((p) => !isRashi(p));
-  const topDay = news.length ? dayKey(news[0].date) : "";
+  const topPost = news.find((p) => p.front !== "hide") || news[0]; // posts kept off the front page do not reset the headline bar
+  const topDay = topPost ? dayKey(topPost.date) : "";
   // A post with `featured_until: YYYY-MM-DD` stays at the very top (first headline and lead)
   // through that IST date, even after newer days are published — e.g. a festival article.
   const todayIST = dayKey(new Date());
@@ -491,7 +492,7 @@ function homePage(posts) {
   const headlineBar = headlines.length
     ? `<section class="today-bar${tbPhoto ? " has-photo" : ""}" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
   ${tbPhoto}<div class="tb-main">
-  <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(news[0].date)}</span></div>
+  <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(topPost.date)}</span></div>
   <ol class="tb-list">${headlines.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a>${p.summary ? `<p class="tb-sum">${esc(p.summary)}</p>` : ""}</li>`).join("")}</ol>
   </div>
 </section>`
