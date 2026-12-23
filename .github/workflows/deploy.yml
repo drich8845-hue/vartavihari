@@ -1,8 +1,8 @@
 name: Build site for Hostinger
 
 # Builds the site and commits the finished files to the "deploy" branch.
-# Hostinger (hPanel -> Advanced -> Git) pulls the "deploy" branch into public_html,
-# triggered by a webhook on this repository.
+# The live site is built by Hostinger (hPanel -> Deployments) from "main" on every push;
+# the "deploy" branch is a ready-built copy.
 
 on:
   push:
@@ -31,6 +31,19 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: node tools/rates.js # refreshes data/rates.json; keeps the old rates if IBJA can't be read
       - run: node build.js
+      # Hostinger builds the "main" branch itself, and only when something is pushed to it.
+      # So each scheduled run saves the new rates to main; that push makes Hostinger rebuild.
+      # (An empty commit is made if the rates are unchanged, so the daily front page still changes.)
+      # A push made with GITHUB_TOKEN does not start this workflow again, so there is no loop.
+      - name: Refresh the live site (scheduled, manual, or commit message with [refresh])
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[refresh]')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/rates.json
+          git commit --allow-empty -m "Auto-refresh: rates and front page"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
       - name: Publish built site to the deploy branch
         uses: peaceiris/actions-gh-pages@v4
         with:
