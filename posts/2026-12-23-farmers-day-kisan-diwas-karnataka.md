@@ -3,6 +3,7 @@ title: Farmers Day 2026: ಅನ್ನದಾತನಿಗೆ ನಮನ! ಡಿಸ�
 date: 2026-12-23T06:16:03.440Z
 category: farming
 front: hide
+lead_until: 2026-12-23
 image: /images/2026-12-23-farmers-day-kisan-diwas-karnataka.jpg
 image_ai: true
 image_alt: ಸೂರ್ಯೋದಯದ ವೇಳೆ ರಾಗಿ ಹೊಲದ ಅಂಚಿನಲ್ಲಿ ಹಸಿರು ಶಾಲು ಹೊದ್ದು ನಿಂತ ರೈತ, ಪಕ್ಕದಲ್ಲಿ ಅಲಂಕರಿಸಿದ ಎತ್ತುಗಳು ಮತ್ತು ನೇಗಿಲು
