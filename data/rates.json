@@ -1,22 +1,22 @@
 {
   "gold": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "gold24": {
-      "now": 124076,
-      "prev": 123641
+      "now": 125452,
+      "prev": 124076
     },
     "gold22": {
-      "now": 113654,
-      "prev": 113255
+      "now": 114914,
+      "prev": 113654
     },
     "silver": {
-      "now": 144900,
-      "prev": 143680
+      "now": 147800,
+      "prev": 144900
     },
-    "session": "AM",
+    "session": "PM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2026-12-24T06:35:11.703Z"
+    "fetched_at": "2026-12-24T14:51:02.444Z"
   },
   "areca": {
     "rows": [
@@ -47,6 +47,6 @@
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2026-12-24T06:35:13.971Z"
+    "fetched_at": "2026-12-24T14:51:04.487Z"
   }
 }
