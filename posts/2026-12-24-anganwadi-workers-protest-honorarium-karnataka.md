@@ -1,6 +1,7 @@
 ---
 title: Anganwadi Workers Protest: ತಿಂಗಳಿಗೆ ₹23,000 ಬೇಕು, ಲಿಖಿತ ಆದೇಶವೂ ಬೇಕು! ಫ್ರೀಡಂ ಪಾರ್ಕ್ ಅಹೋರಾತ್ರಿ ಧರಣಿ — ಈಗ ಸಿಗುವುದೆಷ್ಟು, ಸರ್ಕಾರ ಹೇಳುವುದೇನು?
 date: 2026-12-24T05:54:43.412Z
+featured_until: 2026-12-25
 category: news
 image: /images/2026-12-24-anganwadi-workers-protest-honorarium-karnataka.jpg
 image_credit: ಚಿತ್ರ: Diham / Wikimedia Commons (CC BY 3.0)

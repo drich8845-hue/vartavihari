@@ -2,7 +2,7 @@
 title: TTD Darshan Tickets: ತಿರುಮಲಕ್ಕೆ ಹೋಗುವ ಯೋಚನೆಯೇ? ಮಾರ್ಚ್ ತಿಂಗಳ ₹300 ದರ್ಶನ ಟಿಕೆಟ್ ಡಿ.24ಕ್ಕೆ ಬಿಡುಗಡೆ! ಈಗ ಹೋದರೆ ಎಷ್ಟು ಹೊತ್ತು ಕಾಯಬೇಕು?
 date: 2026-12-24T05:54:43.421Z
 category: news
-featured_until: 2026-12-24
+featured_until: 2026-12-25
 image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush.jpg
 image_credit: ಚಿತ್ರ: Raghuveer Dathu Makthal / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Tirumala_temple,_Tirupati,_Andhra_Pradesh_(2017).jpg

@@ -1,6 +1,7 @@
 ---
 title: NH 75 Kolar Highway: ಬೆಂಗಳೂರು–ಕೋಲಾರ–ಮುಳಬಾಗಿಲು ದಾರಿಯಲ್ಲಿ ಓಡಾಡುತ್ತೀರಾ? 9 ಅಪಘಾತ ತಾಣ ಸರಿಪಡಿಸಲು ₹742 ಕೋಟಿ — ಏನೇನು ಬರಲಿದೆ, ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ?
 date: 2026-12-24T05:54:43.418Z
+featured_until: 2026-12-25
 category: news
 image: /images/2026-12-24-nh-75-kolar-blackspots-nhai.jpg
 image_credit: ಚಿತ್ರ: Microrao / Wikimedia Commons (CC BY-SA 4.0)
