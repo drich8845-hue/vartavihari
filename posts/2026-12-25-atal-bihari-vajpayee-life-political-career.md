@@ -3,10 +3,10 @@ title: Atal Bihari Vajpayee: ಬೆಂಗಳೂರಿನ ಜೈಲಿನಲ್�
 date: 2026-12-25T05:34:49.624Z
 category: news
 featured_until: 2026-12-25
-image: /images/2026-12-25-atal-bihari-vajpayee-life-political-career.jpg
+image: /images/2026-12-25-atal-bihari-vajpayee-life-political-career-cover.jpg
 image_credit: ಚಿತ್ರ: Government of India / Wikimedia Commons (GODL-India)
-image_source: https://commons.wikimedia.org/wiki/File:Prime_Minister_Shri_Atal_Bihari_Vajpayee_speaking_at_a_special_session_to_commorate_200th_session_of_Rajya_Sabha_in_the_Centre_Hall_of_Parliament_on_11_December,_2003.jpg
-image_alt: ಸಂಸತ್ತಿನ ಸೆಂಟ್ರಲ್ ಹಾಲ್‌ನಲ್ಲಿ ಭಾಷಣ ಮಾಡುತ್ತಿರುವ ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ, 2003ರ ಚಿತ್ರ
+image_source: https://commons.wikimedia.org/wiki/File:Atal_Bihari_Vajpayee_(crop_2).jpg
+image_alt: ಮಾಜಿ ಪ್ರಧಾನಿ ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಅವರ ಭಾವಚಿತ್ರ
 summary: ಇಂದು ಮಾಜಿ ಪ್ರಧಾನಿ ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಅವರ 102ನೇ ಜನ್ಮದಿನ. ಶಿಕ್ಷಕರ ಮಗ ಪ್ರಧಾನಿಯಾದ ಹಾದಿ, ಪ್ರಮುಖ ಕೆಲಸಗಳು, ಸವಾಲುಗಳು ಮತ್ತು ಬೆಂಗಳೂರಿನ ನಂಟು ಇಲ್ಲಿದೆ.
 tags:
   - Atal Bihari Vajpayee
@@ -51,6 +51,8 @@ sources:
 - **1999–2004:** ಮೂರನೇ ಬಾರಿ ಪ್ರಧಾನಿ. ಪೂರ್ಣ ಅವಧಿ ಮುಗಿಸಿದ ಮೊದಲ ಕಾಂಗ್ರೆಸ್ಸೇತರ ಪ್ರಧಾನಿ
 
 ಲೋಕಸಭೆಗೆ ಹತ್ತು ಬಾರಿ, ರಾಜ್ಯಸಭೆಗೆ ಎರಡು ಬಾರಿ ಆಯ್ಕೆಯಾಗಿದ್ದರು.
+
+<figure class="inline-fig"><img src="/images/2026-12-25-atal-bihari-vajpayee-life-political-career.jpg" alt="ಸಂಸತ್ತಿನ ಸೆಂಟ್ರಲ್ ಹಾಲ್‌ನಲ್ಲಿ ಭಾಷಣ ಮಾಡುತ್ತಿರುವ ವಾಜಪೇಯಿ" loading="lazy" decoding="async"><figcaption>ರಾಜ್ಯಸಭೆಯ 200ನೇ ಅಧಿವೇಶನದ ಸಮಾರಂಭದಲ್ಲಿ ವಾಜಪೇಯಿ, ಡಿಸೆಂಬರ್ 11, 2003. <a href="https://commons.wikimedia.org/wiki/File:Prime_Minister_Shri_Atal_Bihari_Vajpayee_speaking_at_a_special_session_to_commorate_200th_session_of_Rajya_Sabha_in_the_Centre_Hall_of_Parliament_on_11_December,_2003.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Government of India / Wikimedia Commons (GODL-India)</a></figcaption></figure>
 
 ## ಪ್ರಧಾನಿಯಾಗಿ ಮಾಡಿದ ಪ್ರಮುಖ ಕೆಲಸಗಳು
 

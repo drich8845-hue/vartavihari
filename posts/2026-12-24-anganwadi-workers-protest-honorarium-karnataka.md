@@ -1,7 +1,6 @@
 ---
 title: Anganwadi Workers Protest: ತಿಂಗಳಿಗೆ ₹23,000 ಬೇಕು, ಲಿಖಿತ ಆದೇಶವೂ ಬೇಕು! ಫ್ರೀಡಂ ಪಾರ್ಕ್ ಅಹೋರಾತ್ರಿ ಧರಣಿ — ಈಗ ಸಿಗುವುದೆಷ್ಟು, ಸರ್ಕಾರ ಹೇಳುವುದೇನು?
 date: 2026-12-24T05:54:43.412Z
-featured_until: 2026-12-25
 category: news
 image: /images/2026-12-24-anganwadi-workers-protest-honorarium-karnataka.jpg
 image_credit: ಚಿತ್ರ: Diham / Wikimedia Commons (CC BY 3.0)
@@ -65,7 +64,9 @@ sources:
 
 ## ಮುಂದೇನು?
 
-**ಶುಕ್ರವಾರ (ಡಿ.25) ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ** ಮುಖ್ಯಮಂತ್ರಿಗಳ ಅಧಿಕೃತ ನಿವಾಸ "ಕೃಷ್ಣಾ"ದಲ್ಲಿ ಎಲ್ಲ ಅಂಗನವಾಡಿ ಸಂಘಟನೆಗಳ ಪ್ರತಿನಿಧಿಗಳ ಸಭೆ ಕರೆಯಲಾಗಿದೆ. ಅಲ್ಲಿ ಅಂತಿಮ ತೀರ್ಮಾನವಾಗುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ.
+**ಶುಕ್ರವಾರ (ಡಿ.25)** ಮುಖ್ಯಮಂತ್ರಿಗಳ ಅಧಿಕೃತ ನಿವಾಸ "ಕೃಷ್ಣಾ"ದಲ್ಲಿ ಎಲ್ಲ ಅಂಗನವಾಡಿ ಸಂಘಟನೆಗಳ ಪ್ರತಿನಿಧಿಗಳ ಸಭೆ ಕರೆಯಲಾಗಿದೆ. ಅಲ್ಲಿ ಅಂತಿಮ ತೀರ್ಮಾನವಾಗುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ.
+
+**ತಿದ್ದುಪಡಿ (ಡಿ.25):** ಸಭೆ ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ ಎಂದು ಮೊದಲು ಬರೆದಿದ್ದೆವು. ನಂತರದ ವರದಿಗಳು ಸಂಜೆ ಎಂದು ಹೇಳಿವೆ. ಸಭೆಯ ಫಲಿತಾಂಶ ಈ ತಿದ್ದುಪಡಿ ಮಾಡುವ ವೇಳೆಗೆ ವರದಿಯಾಗಿರಲಿಲ್ಲ.
 
 <figure class="inline-fig"><img src="/images/2026-12-24-anganwadi-workers-protest-honorarium-karnataka-4.jpg" alt="ಮರಗಳ ನಡುವೆ ಇರುವ ಒಂದು ಗ್ರಾಮದ ಅಂಗನವಾಡಿ ಕಟ್ಟಡ" loading="lazy" decoding="async"><figcaption>ಸೇರಿಗುಡ ಗ್ರಾಮದ ಅಂಗನವಾಡಿ ಕೇಂದ್ರ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ, ಕರ್ನಾಟಕದ್ದಲ್ಲ). <a href="https://commons.wikimedia.org/wiki/File:Anganwadi_centre,_Seriguda_village.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Bhaskaranaidu / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
