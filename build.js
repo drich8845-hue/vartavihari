@@ -356,7 +356,7 @@ let LATEST = [];
 function layout({ title, description, url, image, body, type = "website", jsonld, active, bodyClass = "", topStrip = "" }) {
   const fullTitle = title ? `${title} | ${site.title}` : `${site.title} — ${site.tagline}`;
   const canonical = site.url + url;
-  const ogImage = image ? (image.startsWith("http") ? image : site.url + image) : `${site.url}/assets/og-default.svg`;
+  const ogImage = image ? (image.startsWith("http") ? image : site.url + image) : `${site.url}/assets/og-default.png`; // PNG: WhatsApp and Facebook do not show SVG
   const nav = site.categories
     .map((c) => `<a href="/category/${c.slug}/" style="--c:${c.color}"${active === c.slug ? ' class="on"' : ""}>${esc(c.name)}</a>`)
     .join("");
@@ -538,7 +538,18 @@ function homePage(posts) {
   <div class="sl-track">${more.map(slide).join("")}</div>
 </section>`;
   }
-  write("index.html", layout({ url: "/", description: site.description, active: "home", body, topStrip: rashiStrip(posts) }));
+  // Search engines only: a main heading that is read by screen readers but not drawn, and
+  // structured data that names the site and its publisher.
+  const h1 = `<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">${esc(site.title)} — ${esc(site.tagline)}</h1>`;
+  const org = { "@type": "NewsMediaOrganization", "@id": `${site.url}/#publisher`, name: site.title, alternateName: site.titleLatin, url: `${site.url}/`, logo: { "@type": "ImageObject", url: `${site.url}/assets/logo.png`, width: 512, height: 512 }, publishingPrinciples: `${site.url}/editorial-policy/` };
+  const jsonld = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebSite", "@id": `${site.url}/#website`, url: `${site.url}/`, name: site.title, alternateName: [site.titleLatin, site.domain], description: site.description, inLanguage: site.lang, publisher: { "@id": org["@id"] } },
+      org
+    ]
+  };
+  write("index.html", layout({ url: "/", description: site.description, active: "home", body: h1 + body, jsonld, topStrip: rashiStrip(posts) }));
 }
 
 function listPages(base, posts, cat) {
@@ -619,7 +630,7 @@ ${more.length ? `<section class="related">${sectionHead(related.length ? `ಇನ
     datePublished: p.date.toISOString(),
     inLanguage: "kn",
     author: { "@type": "Organization", name: p.author || site.title },
-    publisher: { "@type": "Organization", name: site.title, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/assets/favicon.svg` } },
+    publisher: { "@type": "Organization", name: site.title, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/assets/logo.png` } },
     mainEntityOfPage: site.url + p.url,
     ...(p.image ? { image: p.image.startsWith("http") ? p.image : site.url + p.image } : {})
   };
@@ -678,7 +689,8 @@ function build() {
   const items = posts.slice(0, 30).map((p) => `<item><title>${esc(p.title)}</title><link>${site.url}${p.url}</link><guid>${site.url}${p.url}</guid><pubDate>${p.date.toUTCString()}</pubDate><category>${esc(catBySlug[p.category].name)}</category><description>${esc(p.summary || "")}</description></item>`).join("");
   write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(site.title)}</title><link>${site.url}</link><description>${esc(site.description)}</description><language>kn</language>${items}</channel></rss>`);
 
-  // Sitemap
+  // Sitemap (each article also lists its photos, for Google Images)
+  const postImages = (p) => [...new Set([p.image, ...[...p.html.matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) => m[1])])].filter((s) => s && !/\.svg$/i.test(s)).map((s) => (s.startsWith("http") ? s : site.url + s));
   const newest = posts.length ? posts[0].date.toISOString() : new Date().toISOString();
   const urls = [
     { u: "/", m: newest },
@@ -687,10 +699,13 @@ function build() {
       return { u: `/category/${c.slug}/`, m: p ? p.date.toISOString() : newest };
     }),
     ...pages.map((p) => ({ u: p.url })),
-    ...posts.map((p) => ({ u: p.url, m: p.date.toISOString() }))
+    ...posts.map((p) => ({ u: p.url, m: p.date.toISOString(), img: postImages(p) }))
   ];
-  write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(({ u, m }) => `<url><loc>${site.url}${u}</loc>${m ? `<lastmod>${m}</lastmod>` : ""}</url>`).join("")}</urlset>`);
-  write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
+  write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${urls.map(({ u, m, img = [] }) => `<url><loc>${site.url}${u}</loc>${m ? `<lastmod>${m}</lastmod>` : ""}${img.map((i) => `<image:image><image:loc>${esc(i)}</image:loc></image:image>`).join("")}</url>`).join("")}</urlset>`);
+  // Google News sitemap: only stories from the last two days are allowed in it.
+  const fresh = posts.filter((p) => !isRashi(p) && Date.now() - p.date.getTime() < 2 * 86400000);
+  write("news-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">${fresh.map((p) => `<url><loc>${site.url}${p.url}</loc><news:news><news:publication><news:name>${esc(site.title)}</news:name><news:language>${site.lang}</news:language></news:publication><news:publication_date>${p.date.toISOString()}</news:publication_date><news:title>${esc(p.title)}</news:title></news:news></url>`).join("")}</urlset>`);
+  write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/news-sitemap.xml\n`);
   // Web server settings for Hostinger (Apache): HTTPS, 404 page, caching
   fs.copyFileSync(path.join(ROOT, "htaccess.txt"), path.join(OUT, ".htaccess"));
 
