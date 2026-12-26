@@ -16,7 +16,7 @@
     "session": "AM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2026-12-25T19:19:07.366Z"
+    "fetched_at": "2026-12-26T06:29:51.610Z"
   },
   "areca": {
     "rows": [
@@ -28,25 +28,25 @@
       },
       {
         "name": "ಚನ್ನಗಿರಿ — ರಾಶಿ",
-        "date": "2026-12-22",
-        "price": 42714,
-        "prev": 43099
+        "date": "2026-12-24",
+        "price": 39883,
+        "prev": 42714
       },
       {
         "name": "ಶಿರಸಿ — ಚಾಲಿ",
-        "date": "2026-12-23",
-        "price": 38952,
-        "prev": 37849
+        "date": "2026-12-24",
+        "price": 39591,
+        "prev": 38952
       },
       {
         "name": "ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ",
-        "date": "2026-12-19",
-        "price": 47200,
-        "prev": null
+        "date": "2026-12-24",
+        "price": 44000,
+        "prev": 47200
       }
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2026-12-25T19:19:09.633Z"
+    "fetched_at": "2026-12-26T06:29:53.406Z"
   }
 }
