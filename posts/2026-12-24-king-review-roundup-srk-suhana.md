@@ -2,7 +2,7 @@
 title: King Movie Review: ಒಬ್ಬರಿಗೆ ‘ಹಬ್ಬ’, ಇನ್ನೊಬ್ಬರಿಗೆ ‘ಸುಸ್ತು’! ಶಾರುಖ್ ‘ಕಿಂಗ್’ ಹೇಗಿದೆ? 3 ಗಂಟೆ 17 ನಿಮಿಷದ ಚಿತ್ರದ ಬಗ್ಗೆ ವಿಮರ್ಶಕರು ಏನು ಹೇಳುತ್ತಾರೆ
 date: 2026-12-24T05:54:43.417Z
 category: entertainment
-lead_until: 2026-12-24
+front: hide
 image: /images/2026-12-24-king-review-roundup-srk-suhana.jpg
 image_credit: ಚಿತ್ರ: ಅಧಿಕೃತ ಪೋಸ್ಟರ್ — Red Chillies Entertainment
 image_source: https://www.redchillies.com/movies/king

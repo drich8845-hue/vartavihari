@@ -2,6 +2,7 @@
 title: UPI Failed Payment Refund: ಹಣ ಕಟ್ ಆಯಿತು, ಪಾವತಿ ಆಗಲಿಲ್ಲವೇ? ತಡವಾದರೆ ದಿನಕ್ಕೆ ₹100 ಪರಿಹಾರ! — RBI ನಿಯಮ, ಗಡುವು, ದೂರು ನೀಡುವುದು ಹೇಗೆ?
 date: 2026-12-26T06:13:14.606Z
 category: news
+lead_until: 2026-12-28
 image: /images/2026-12-26-upi-failed-payment-refund-100-per-day-rbi.jpg
 image_credit: ಚಿತ್ರ: SHVETS production / Pexels
 image_source: https://www.pexels.com/photo/hand-with-cellphone-over-payment-terminal-7561698/
