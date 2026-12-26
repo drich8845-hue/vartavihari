@@ -3,10 +3,10 @@ title: Bengaluru Traffic Jam: ಟೋಲ್ ತಡೆಗಂಬವನ್ನೇ ತ
 date: 2026-12-26T05:22:36.679Z
 category: news
 featured_until: 2026-12-27
-image: /images/2026-12-26-bengaluru-long-weekend-traffic-jam.jpg
-image_credit: ಚಿತ್ರ: psubhashish / Wikimedia Commons (CC BY-SA 3.0)
-image_source: https://commons.wikimedia.org/wiki/File:Vehicles_stuck_in_traffic_at_Egipura_signal,_Bangalore.jpg
-image_alt: ಬೆಂಗಳೂರಿನ ಈಜಿಪುರ ಸಿಗ್ನಲ್ ಬಳಿ ಸಂಜೆ ದಟ್ಟಣೆಯಲ್ಲಿ ನಿಂತ ವಾಹನಗಳು (ಸಂಗ್ರಹ ಚಿತ್ರ)
+image: /images/2026-12-26-bengaluru-long-weekend-traffic-jam-5.jpg
+image_credit: ಚಿತ್ರ: grayom / Pexels
+image_source: https://www.pexels.com/photo/heavy-traffic-jam-in-bengaluru-city-streets-29848581/
+image_alt: ವಾಹನದೊಳಗಿನಿಂದ ಕಂಡ ಬೆಂಗಳೂರಿನ ಟ್ರಾಫಿಕ್ ಜಾಮ್ (ಸಂಗ್ರಹ ಚಿತ್ರ)
 summary: ಕ್ರಿಸ್‌ಮಸ್ ಮತ್ತು ವಾರಾಂತ್ಯದ ರಜೆಗೆ ಜನ ಊರಿನತ್ತ ಹೊರಟಿದ್ದರಿಂದ ಬೆಂಗಳೂರಿನ ಹೊರವಲಯದ ಟೋಲ್‌ಗಳಲ್ಲಿ ಕಿಲೋಮೀಟರ್‌ಗಟ್ಟಲೆ ಸಾಲು. ವಾಪಸ್ ಬರುವವರಿಗೆ ಉಪಯುಕ್ತ ಮಾಹಿತಿ ಇಲ್ಲಿದೆ.
 tags:
   - Bengaluru Traffic Jam
@@ -50,6 +50,8 @@ sources:
 ## ಮುಂದಿನ ಪರೀಕ್ಷೆ ಭಾನುವಾರ
 
 ಹೊರಟವರೆಲ್ಲ ಒಟ್ಟಿಗೆ ವಾಪಸ್ ಬರುವುದು ರಜೆಯ ಕೊನೆಯ ದಿನ. ಇದೇ ವರ್ಷ ಜನವರಿ 26ರಂದು, ಮೂರು ದಿನಗಳ ರಜೆ ಮುಗಿದಾಗ, ನೆಲಮಂಗಲ–ಕುಣಿಗಲ್ ರಸ್ತೆಯಲ್ಲಿ ಸುಮಾರು **4 ಕಿ.ಮೀ.** ಜಾಮ್ ಆಗಿತ್ತು. ಹಾಗಾಗಿ ಭಾನುವಾರ (ಡಿ. 27) ಸಂಜೆ ನಗರದ ಪ್ರವೇಶ ದಾರಿಗಳಲ್ಲಿ ಮತ್ತೆ ದಟ್ಟಣೆ ಆಗುವ ಸಾಧ್ಯತೆ ಇದೆ.
+
+<figure class="inline-fig"><img src="/images/2026-12-26-bengaluru-long-weekend-traffic-jam.jpg" alt="ಬೆಂಗಳೂರಿನ ಈಜಿಪುರ ಸಿಗ್ನಲ್ ಬಳಿ ಸಂಜೆ ದಟ್ಟಣೆಯಲ್ಲಿ ನಿಂತ ವಾಹನಗಳು (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನ ಈಜಿಪುರ ಸಿಗ್ನಲ್ ಬಳಿ ಸಂಜೆಯ ದಟ್ಟಣೆ (ಹಳೆಯ ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Vehicles_stuck_in_traffic_at_Egipura_signal,_Bangalore.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: psubhashish / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
 ## ವಾಪಸ್ ಬರುವವರಿಗೆ ಸಲಹೆಗಳು
 
