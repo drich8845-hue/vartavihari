@@ -28,6 +28,8 @@ sources:
 
 ವರದಿಗಳ ಪ್ರಕಾರ, ಗುರುವಾರ (ಡಿ. 24) ಮಧ್ಯಾಹ್ನದ ನಂತರವೇ ನಗರದಿಂದ ಹೊರಹೋಗುವ ರಸ್ತೆಗಳು ತುಂಬಿದವು. ನೆಲಮಂಗಲ ಟೋಲ್, ಅತ್ತಿಬೆಲೆ ಮತ್ತು ಮೈಸೂರು ರಸ್ತೆಯಲ್ಲಿ ವಾಹನಗಳು ಸಾಲುಗಟ್ಟಿ ನಿಂತವು.
 
+<figure class="inline-fig"><img src="/images/2026-12-26-bengaluru-long-weekend-traffic-jam-8.jpg" alt="ಬೆಂಗಳೂರಿನ ಮೇಲ್ಸೇತುವೆ ಬಳಿ ದಟ್ಟವಾಗಿ ನಿಂತ ವಾಹನಗಳು" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮೇಲ್ಸೇತುವೆ ಬಳಿಯ ವಾಹನ ದಟ್ಟಣೆ (ಹಳೆಯ ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Trafic_In_Bangalore.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Diptiprakashpalai / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+
 ## ತಡೆಗಂಬ ತೆಗೆದು ದಾರಿ ಬಿಟ್ಟ ಪೊಲೀಸರು
 
 ಬೆಂಗಳೂರು–ತುಮಕೂರು ಹೆದ್ದಾರಿಯ ನೆಲಮಂಗಲ ಟೋಲ್ ಬಳಿ ಕಿಲೋಮೀಟರ್‌ಗಟ್ಟಲೆ ಸಾಲು ಇತ್ತು. ಫಾಸ್ಟ್‌ಟ್ಯಾಗ್ ಇದ್ದರೂ ಗಂಟೆಗಟ್ಟಲೆ ಕಾಯಬೇಕಾಯಿತು ಎಂದು ಒನ್‌ಇಂಡಿಯಾ ಕನ್ನಡ ವರದಿ ಮಾಡಿದೆ.
@@ -51,7 +53,7 @@ sources:
 
 ಹೊರಟವರೆಲ್ಲ ಒಟ್ಟಿಗೆ ವಾಪಸ್ ಬರುವುದು ರಜೆಯ ಕೊನೆಯ ದಿನ. ಇದೇ ವರ್ಷ ಜನವರಿ 26ರಂದು, ಮೂರು ದಿನಗಳ ರಜೆ ಮುಗಿದಾಗ, ನೆಲಮಂಗಲ–ಕುಣಿಗಲ್ ರಸ್ತೆಯಲ್ಲಿ ಸುಮಾರು **4 ಕಿ.ಮೀ.** ಜಾಮ್ ಆಗಿತ್ತು. ಹಾಗಾಗಿ ಭಾನುವಾರ (ಡಿ. 27) ಸಂಜೆ ನಗರದ ಪ್ರವೇಶ ದಾರಿಗಳಲ್ಲಿ ಮತ್ತೆ ದಟ್ಟಣೆ ಆಗುವ ಸಾಧ್ಯತೆ ಇದೆ.
 
-<figure class="inline-fig"><img src="/images/2026-12-26-bengaluru-long-weekend-traffic-jam.jpg" alt="ಬೆಂಗಳೂರಿನ ಈಜಿಪುರ ಸಿಗ್ನಲ್ ಬಳಿ ಸಂಜೆ ದಟ್ಟಣೆಯಲ್ಲಿ ನಿಂತ ವಾಹನಗಳು (ಸಂಗ್ರಹ ಚಿತ್ರ)" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನ ಈಜಿಪುರ ಸಿಗ್ನಲ್ ಬಳಿ ಸಂಜೆಯ ದಟ್ಟಣೆ (ಹಳೆಯ ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Vehicles_stuck_in_traffic_at_Egipura_signal,_Bangalore.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: psubhashish / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+<figure class="inline-fig"><img src="/images/2026-12-26-bengaluru-long-weekend-traffic-jam-6.jpg" alt="ಆಟೋ, ಕಾರು, ಬೈಕ್‌ಗಳಿಂದ ತುಂಬಿದ ಬೆಂಗಳೂರಿನ ರಸ್ತೆ" loading="lazy" decoding="async"><figcaption>ಆಟೋ, ಕಾರು, ಲಾರಿಗಳಿಂದ ತುಂಬಿದ ಬೆಂಗಳೂರಿನ ರಸ್ತೆ (ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://www.pexels.com/photo/heavy-traffic-jam-with-auto-rickshaws-in-bengaluru-36997696/" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Aditya Oberai / Pexels</a></figcaption></figure>
 
 ## ವಾಪಸ್ ಬರುವವರಿಗೆ ಸಲಹೆಗಳು
 
@@ -61,7 +63,7 @@ sources:
 4. **ನೀರು, ತಿಂಡಿ, ಔಷಧ ಜೊತೆಗಿರಲಿ.** ಮಕ್ಕಳು, ಹಿರಿಯರು ಇದ್ದರೆ ಇದು ಇನ್ನೂ ಮುಖ್ಯ.
 5. **ಆಂಬುಲೆನ್ಸ್‌ಗೆ ದಾರಿ ಬಿಡಿ.** ರಸ್ತೆ ಬದಿಯ ಶೋಲ್ಡರ್‌ನಲ್ಲಿ ನುಗ್ಗಬೇಡಿ.
 
-<figure class="inline-fig"><img src="/images/2026-12-26-bengaluru-long-weekend-traffic-jam-4.jpg" alt="ಹೆದ್ದಾರಿ ಬದಿಯಲ್ಲಿ ಬೆಂಗಳೂರು ಸಂಚಾರ ಪೊಲೀಸರ ಇಂಟರ್‌ಸೆಪ್ಟರ್ ವಾಹನ" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರು ಸಂಚಾರ ಪೊಲೀಸರ ಇಂಟರ್‌ಸೆಪ್ಟರ್ ವಾಹನ (ಹಳೆಯ ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Interceptor_of_Bangalore_Traffic_Police.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Bharathiya / Wikimedia Commons (CC0)</a></figcaption></figure>
+<figure class="inline-fig"><img src="/images/2026-12-26-bengaluru-long-weekend-traffic-jam-7.jpg" alt="ಬೆಂಗಳೂರಿನ ಮುಖ್ಯ ರಸ್ತೆಯಲ್ಲಿ ಸಾಲುಗಟ್ಟಿದ ವಾಹನಗಳು" loading="lazy" decoding="async"><figcaption>ಬೆಂಗಳೂರಿನ ಮುಖ್ಯ ರಸ್ತೆಯೊಂದರಲ್ಲಿ ವಾಹನಗಳ ಸಾಲು (ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:TRAFFIC_VIEW_IN_BANGALORE.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Divya Chinnasamy / Wikimedia Commons (CC0)</a></figcaption></figure>
 
 ## ಬಸ್‌ನಲ್ಲಿ ಬರುವವರಿಗೆ
 
