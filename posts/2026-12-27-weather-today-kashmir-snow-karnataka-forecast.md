@@ -3,10 +3,10 @@ title: Weather Today: ಶ್ರೀನಗರದಲ್ಲಿ ದಶಕದ ದಾ�
 date: 2026-12-27T04:45:05.625Z
 featured_until: 2026-12-29
 category: news
-image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast.jpg
-image_credit: ಚಿತ್ರ: Didier Lamouche / Wikimedia Commons (CC BY-SA 4.0)
-image_source: https://commons.wikimedia.org/wiki/File:Shankaracharya_Temple_in_Srinagar,_India,_under_snow.jpg
-image_alt: ಹಿಮದಿಂದ ಆವೃತವಾದ ಶ್ರೀನಗರದ ಶಂಕರಾಚಾರ್ಯ ದೇವಸ್ಥಾನ (ಸಂಗ್ರಹ ಚಿತ್ರ)
+image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-5.jpg
+image_credit: ಚಿತ್ರ: Skywayman9 / Wikimedia Commons (CC BY-SA 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:Gulmarg_Gondola,_Cable_Car.JPG
+image_alt: ದಟ್ಟ ಹಿಮ ಹೊದ್ದ ಗುಲ್ಮಾರ್ಗ್ ಮತ್ತು ಕೇಬಲ್ ಕಾರ್ (2013ರ ಸಂಗ್ರಹ ಚಿತ್ರ)
 summary: ಕಾಶ್ಮೀರದಲ್ಲಿ ಭಾರಿ ಹಿಮಪಾತದಿಂದ ವಿಮಾನ, ಹೆದ್ದಾರಿ ಸಂಚಾರ ಸ್ಥಗಿತವಾಗಿದೆ. ಉತ್ತರ ಭಾರತದಲ್ಲಿ ದಟ್ಟ ಮಂಜು. ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮುಂಜಾನೆ ಮಂಜು, ಕನಿಷ್ಠ ಸುಮಾರು 17 ಡಿಗ್ರಿ.
 tags:
   - Weather Today
@@ -42,7 +42,7 @@ sources:
 
 **ಯಾವಾಗ ಸುಧಾರಣೆ?** ಮಂಗಳವಾರದಿಂದ (ಡಿ. 29) ಹವಾಮಾನ ಸುಧಾರಿಸಬಹುದು, ಜನವರಿ 3ರವರೆಗೆ ಒಣಹವೆ ಇರಬಹುದು ಎಂದು ಶ್ರೀನಗರ ಹವಾಮಾನ ಕೇಂದ್ರದ ನಿರ್ದೇಶಕರು ತಿಳಿಸಿದ್ದಾರೆ. ಆದರೆ ರಸ್ತೆ ತೆರೆಯಲು ಇನ್ನಷ್ಟು ಸಮಯ ಬೇಕಾಗಬಹುದು.
 
-<figure class="inline-fig"><img src="/images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-2.jpg" alt="ಹಿಮ ಹೊದ್ದ ಗುಲ್ಮಾರ್ಗ್ ಇಳಿಜಾರು ಮತ್ತು ಕೇಬಲ್ ಕಾರ್" loading="lazy" decoding="async"><figcaption>ಕಾಶ್ಮೀರದ ಗುಲ್ಮಾರ್ಗ್‌ನಲ್ಲಿ ಹಿಮ (2013ರ ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Snow_in_Gulmarg,_Kashmir.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Nitin Ticku / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+<figure class="inline-fig"><img src="/images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast.jpg" alt="ಹಿಮದಿಂದ ಆವೃತವಾದ ಶ್ರೀನಗರದ ಶಂಕರಾಚಾರ್ಯ ದೇವಸ್ಥಾನ" loading="lazy" decoding="async"><figcaption>ಹಿಮ ಹೊದ್ದ ಶ್ರೀನಗರದ ಶಂಕರಾಚಾರ್ಯ ದೇವಸ್ಥಾನ (ಸಂಗ್ರಹ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Shankaracharya_Temple_in_Srinagar,_India,_under_snow.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Didier Lamouche / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
 ## ದೆಹಲಿ, ಪಂಜಾಬ್, ಉತ್ತರ ಪ್ರದೇಶ: ಮಂಜಿನ ಕಾಟ
 
