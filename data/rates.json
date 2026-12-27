@@ -16,7 +16,7 @@
     "session": "AM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2026-12-26T06:29:51.610Z"
+    "fetched_at": "2026-12-27T06:20:02.017Z"
   },
   "areca": {
     "rows": [
@@ -47,6 +47,6 @@
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2026-12-26T06:29:53.406Z"
+    "fetched_at": "2026-12-27T06:20:04.268Z"
   }
 }
