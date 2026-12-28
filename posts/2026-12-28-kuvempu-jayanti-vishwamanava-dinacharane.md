@@ -2,6 +2,7 @@
 title: Kuvempu Jayanti 2026: “ಪ್ರತಿ ಮಗುವೂ ಹುಟ್ಟುತ್ತಲೇ ವಿಶ್ವಮಾನವ” ಎಂದ ಕವಿ! ಡಿ.29ರ ವಿಶ್ವಮಾನವ ದಿನದ ಅರ್ಥವೇನು? ಪಂಚಮಂತ್ರ, ಕುಪ್ಪಳಿ ಕವಿಮನೆ ವಿವರ
 date: 2026-12-28T05:12:36.644Z
 category: culture
+featured_until: 2026-12-29
 image: /images/2026-12-25-kuvempu-jayanti-vishwamanava-dinacharane.jpg
 image_credit: ಚಿತ್ರ: Vivek Urs / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Kuvempu%27s_House_In_Kuppalli.jpg
