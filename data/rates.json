@@ -1,30 +1,30 @@
 {
   "gold": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "gold24": {
-      "now": 125452,
-      "prev": 124076
+      "now": 124745,
+      "prev": 125452
     },
     "gold22": {
-      "now": 114914,
-      "prev": 113654
+      "now": 114266,
+      "prev": 114914
     },
     "silver": {
-      "now": 147800,
-      "prev": 144900
+      "now": 146864,
+      "prev": 147800
     },
-    "session": "AM",
+    "session": "PM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2026-12-27T06:20:02.017Z"
+    "fetched_at": "2026-12-28T17:48:56.213Z"
   },
   "areca": {
     "rows": [
       {
         "name": "ಶಿವಮೊಗ್ಗ — ರಾಶಿ",
-        "date": "2026-12-23",
-        "price": 43509,
-        "prev": 43299
+        "date": "2026-12-24",
+        "price": 42009,
+        "prev": 43509
       },
       {
         "name": "ಚನ್ನಗಿರಿ — ರಾಶಿ",
@@ -34,9 +34,9 @@
       },
       {
         "name": "ಶಿರಸಿ — ಚಾಲಿ",
-        "date": "2026-12-24",
-        "price": 39591,
-        "prev": 38952
+        "date": "2026-12-26",
+        "price": 37611,
+        "prev": 36555
       },
       {
         "name": "ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ",
@@ -47,6 +47,6 @@
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2026-12-28T07:15:08.299Z"
+    "fetched_at": "2026-12-28T17:48:58.274Z"
   }
 }
