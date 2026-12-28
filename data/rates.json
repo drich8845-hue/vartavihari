@@ -13,10 +13,10 @@
       "now": 146864,
       "prev": 147800
     },
-    "session": "PM",
+    "session": "AM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2026-12-28T17:48:56.213Z"
+    "fetched_at": "2026-12-28T23:22:12.011Z"
   },
   "areca": {
     "rows": [
@@ -47,6 +47,6 @@
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2026-12-28T17:48:58.274Z"
+    "fetched_at": "2026-12-28T23:22:14.557Z"
   }
 }
