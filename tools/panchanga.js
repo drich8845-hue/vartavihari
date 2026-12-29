@@ -57,8 +57,9 @@ function panchanga(ymd) {
   const sPrev = rashiOfSun(prevNew), sNext = rashiOfSun(nextNew);
   const masa = (sPrev + 1) % 12;
   const adhika = sPrev === sNext;
-  // The samvatsara turns at Ugadi (start of Chaitra).
-  const year = Number(ymd.slice(0, 4)) - (Number(ymd.slice(5, 7)) <= 4 && masa >= 9 ? 1 : 0);
+  // The samvatsara turns at Ugadi (start of Chaitra), so January to Ugadi belongs to the previous
+  // year. Margashira (8) counts too: it can run into early January, as in 2027.
+  const year = Number(ymd.slice(0, 4)) - (Number(ymd.slice(5, 7)) <= 4 && masa >= 8 ? 1 : 0);
   const samvatsara = SAMVATSARA[(((year - 1987) % 60) + 60) % 60];
 
   const dayLen = set.ut - rise.ut;
