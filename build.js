@@ -128,6 +128,13 @@ function loadPages() {
     });
 }
 
+// ---------- analytics ----------
+// Google Analytics 4. Runs only on the live domain, so local previews are not counted.
+// Advertising features stay off: it only counts visits.
+const ANALYTICS = site.gaId
+  ? `<script>if(["${site.domain}","www.${site.domain}"].includes(location.hostname)){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${site.gaId}",{allow_google_signals:false,allow_ad_personalization_signals:false});var gs=document.createElement("script");gs.async=true;gs.src="https://www.googletagmanager.com/gtag/js?id=${site.gaId}";document.head.appendChild(gs)}</script>`
+  : "";
+
 // ---------- components ----------
 // AI-generated illustrations are always labelled (front matter: image_ai: true).
 const isAI = (p) => String(p.image_ai || "").toLowerCase() === "true";
@@ -388,6 +395,7 @@ function layout({ title, description, url, image, body, type = "website", jsonld
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
+${ANALYTICS}
 </head>
 <body class="${bodyClass}">
 <div class="topbar">
