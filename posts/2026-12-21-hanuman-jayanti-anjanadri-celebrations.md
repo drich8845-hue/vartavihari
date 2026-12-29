@@ -1,6 +1,7 @@
 ---
 title: Hanuman Jayanti 2026: ಡಿ.22ರಂದು ಹನುಮದ್ ವ್ರತ! ಅಂಜನಾದ್ರಿಯಲ್ಲಿ ಲಕ್ಷಾಂತರ ಭಕ್ತರ ಹನುಮಮಾಲೆ ವಿಸರ್ಜನೆ — ಹಂಪಿ, ರಾಗಿಗುಡ್ಡ, ಅಯೋಧ್ಯೆ ಸೇರಿ ಎಲ್ಲೆಲ್ಲಿ ಸಂಭ್ರಮ?
 date: 2026-12-21T17:34:29.244Z
+front: hide
 category: culture
 featured_until: 2026-12-22
 image: /images/2026-12-21-hanuman-jayanti-cover-2.jpg

@@ -1,6 +1,7 @@
 ---
 title: Crop Insurance Karnataka: ಕಡಲೆ, ಗೋಧಿ, ಭತ್ತ ಬೆಳೆದಿದ್ದೀರಾ? ಬೆಳೆ ವಿಮೆಗೆ ಡಿ.31 ಕೊನೆಯ ದಿನ! — ಯಾವ ಜಿಲ್ಲೆಗೆ ಯಾವ ಬೆಳೆ, ನೋಂದಣಿ ಹೇಗೆ?
 date: 2026-12-26T05:22:36.682Z
+featured_until: 2026-12-31
 category: farming
 image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31.jpg
 image_credit: ಚಿತ್ರ: Dinesh Valke from Thane, India / Wikimedia Commons (CC BY-SA 2.0)

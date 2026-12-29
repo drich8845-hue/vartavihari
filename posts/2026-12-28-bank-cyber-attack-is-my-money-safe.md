@@ -1,6 +1,7 @@
 ---
 title: Bank Cyber Attack: ಎರಡು ವಾರದಲ್ಲಿ ಕನಿಷ್ಠ 7 ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಸೈಬರ್ ಘಟನೆ! ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಪಟ್ಟಿಯಲ್ಲಿದೆಯೇ? — ಎಲ್ಲಿ ಏನಾಯಿತು, ಹಣ ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಹೇಗೆ
 date: 2026-12-28T05:04:04.239Z
+featured_until: 2026-12-30
 category: news
 image: /images/2026-12-28-bank-cyber-attack-is-my-money-safe.jpg
 image_credit: ಚಿತ್ರ: Gauravyawalkar.2012 / Wikimedia Commons (CC BY-SA 3.0)
@@ -15,6 +16,9 @@ tags:
   - ಸೈಬರ್ ಸುರಕ್ಷತೆ
   - 1930
 sources:
+  - https://openthemagazine.com/business/explained-axis-bank-reports-cyberattack-why-are-indian-banks-shutting-down-digital-banking-services
+  - https://theprint.in/tech/regulators-agencies-meet-after-9-banks-targeted-it-secy-says-cybersecurity-highest-priority/3138524/
+  - https://news24online.com/india/saraswat-bank-cyber-incident-digital-banking-restoration/966595
   - https://www.thestatesman.com/business/axis-bank-reports-cyber-incident-amid-spate-of-indian-banking-cyber-threats-1503679399.html
   - https://www.deccanchronicle.com/nation/in-other-news/axis-bank-detects-cybersecurity-incident-amid-spate-of-attacks-on-indian-banks-2017962
   - https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html
@@ -25,6 +29,12 @@ sources:
 ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ಭಾನುವಾರ (ಡಿ.27) ತನ್ನಲ್ಲಿ ಸೈಬರ್ ಭದ್ರತಾ ಘಟನೆ ಪತ್ತೆಯಾಗಿದೆ ಎಂದು ಷೇರು ವಿನಿಮಯ ಕೇಂದ್ರಕ್ಕೆ ತಿಳಿಸಿದೆ. ಅದೇ ದಿನ ಸಾರಸ್ವತ್ ಸಹಕಾರಿ ಬ್ಯಾಂಕ್ ತನ್ನ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಿತು. *ದಿ ಸ್ಟೇಟ್ಸ್‌ಮನ್* ವರದಿಯ ಪ್ರಕಾರ, ಡಿಸೆಂಬರ್ 14ರಿಂದ ಕನಿಷ್ಠ **ಏಳು ಬ್ಯಾಂಕ್‌ಗಳು** ಇಂಥ ಘಟನೆಗಳನ್ನು ವರದಿ ಮಾಡಿವೆ.
 
 ಗಾಬರಿ ಬೇಡ. ಎಲ್ಲ ಘಟನೆಗಳೂ ಹಣ ಕಳವಾದ ಪ್ರಕರಣಗಳಲ್ಲ. ಇವೆಲ್ಲ ಒಂದೇ ಸಂಘಟಿತ ದಾಳಿ ಎಂಬುದಕ್ಕೆ ಪುರಾವೆ ಸಿಕ್ಕಿಲ್ಲ ಎಂದೂ *ಮಿಂಟ್* ವರದಿ ಹೇಳಿದೆ.
+
+## ಡಿಸೆಂಬರ್ 29ರ ಅಪ್‌ಡೇಟ್
+
+- **ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್:** ಶಾಖೆಗಳ ಕೆಲಸ ಮತ್ತೆ ಆರಂಭವಾಗಿದೆ. ಆನ್‌ಲೈನ್ ಸೇವೆ ಸೋಮವಾರ ಸಂಜೆಯೊಳಗೆ ಮರಳುವ ನಿರೀಕ್ಷೆ ಇತ್ತು ಎಂದು ಅಧಿಕಾರಿಯೊಬ್ಬರು PTIಗೆ ತಿಳಿಸಿದ್ದರು. ಮರಳಿದೆ ಎಂಬ ದೃಢೀಕರಣ ನಮಗೆ ಸಿಕ್ಕಿಲ್ಲ.
+- **ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ:** ಹಣ ಕಳೆದುಕೊಂಡ ಖಾತೆದಾರರಿಗೆ ಬ್ಯಾಂಕ್ ಹಣ ಮರಳಿಸಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಪುಣೆ ಪೊಲೀಸರ ತನಿಖೆ ಮುಂದುವರಿದಿದೆ.
+- **ಸರ್ಕಾರ:** ಬ್ಯಾಂಕ್‌ಗಳ ಮೇಲಿನ ಸೈಬರ್ ಘಟನೆಗಳ ಬಗ್ಗೆ ನಿಯಂತ್ರಕರು ಮತ್ತು ಸೈಬರ್ ಸಂಸ್ಥೆಗಳು ಸೋಮವಾರ ಸಭೆ ನಡೆಸಿವೆ. *ದಿ ಪ್ರಿಂಟ್* ಒಂಬತ್ತು ಬ್ಯಾಂಕ್‌ಗಳ ಲೆಕ್ಕ ನೀಡಿದೆ.
 
 ## ಯಾವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಏನಾಯಿತು?
 
@@ -50,7 +60,7 @@ sources:
 
 **ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ:** ಆನ್‌ಲೈನ್ ಹಣ ವರ್ಗಾವಣೆ ಮತ್ತು ಹೊಸ ಫಲಾನುಭವಿ ಸೇರ್ಪಡೆಯನ್ನು ಡಿ.24ರಂದು ನಿಲ್ಲಿಸಲಾಯಿತು. ಸೇವೆ ಮರಳಿದೆಯೇ ಎಂಬ ಬಗ್ಗೆ ವರದಿಗಳಲ್ಲಿ ಗೊಂದಲವಿದೆ. ಬ್ಯಾಂಕ್‌ನ ಅಧಿಕೃತ ಆ್ಯಪ್, ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಶಾಖೆಯಲ್ಲಿ ವಿಚಾರಿಸಿ. ಉಳಿದ ಸೇವೆಗಳು ಎಂದಿನಂತಿವೆ ಎಂದು ಬ್ಯಾಂಕ್ ಡಿ.25ರಂದು ತಿಳಿಸಿತ್ತು.
 
-**ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್:** ಸುರಕ್ಷತಾ ಕ್ರಮ ಮುಗಿದ ಬಳಿಕ ಸೇವೆ ಶೀಘ್ರ ಮರಳಲಿದೆ ಎಂದು ಹೇಳಿದೆ; ದಿನಾಂಕ ತಿಳಿಸಿಲ್ಲ.
+**ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್:** ಸುರಕ್ಷತಾ ಕ್ರಮ ಮುಗಿದ ಬಳಿಕ ಸೇವೆ ಶೀಘ್ರ ಮರಳಲಿದೆ ಎಂದು ಡಿ.27ರಂದು ಹೇಳಿತ್ತು. ಈಗಿನ ಸ್ಥಿತಿಗೆ ಮೇಲಿನ ಅಪ್‌ಡೇಟ್ ನೋಡಿ.
 
 <figure class="inline-fig"><img src="/images/2026-12-28-bank-cyber-attack-is-my-money-safe-3.jpg" alt="ಪುಣೆಯ ಎಫ್‌ಸಿ ರಸ್ತೆಯ ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್ ಶಾಖೆ" loading="lazy" decoding="async"><figcaption>ಪುಣೆಯ ಎಫ್‌ಸಿ ರಸ್ತೆಯ ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್ ಶಾಖೆ (ಹಳೆಯ ಚಿತ್ರ). <a href="https://commons.wikimedia.org/wiki/File:Saraswat_bank_on_FC_road_Pune_-_panoramio.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: Deepak Patil / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
 
@@ -70,4 +80,4 @@ sources:
 - ಡಿಸೆಂಬರ್ 31ರವರೆಗಿನ ವಹಿವಾಟಿಗೆ ಹಳೆಯ ನಿಯಮ ಅನ್ವಯ: ಬ್ಯಾಂಕ್‌ನ ಸಂದೇಶ ಬಂದ **ಮೂರು ಕೆಲಸದ ದಿನದೊಳಗೆ** ದೂರು ನೀಡುವುದು ಮುಖ್ಯ.
 - ಜನವರಿ 1ರಿಂದ ಹೊಸ ನಿಯಮ ಬರುತ್ತಿದೆ. ವಿವರಗಳಿಗೆ ನಮ್ಮ [RBI ವಂಚನೆ ಪರಿಹಾರ ಲೇಖನ](/posts/rbi-digital-fraud-compensation-rules/) ಓದಿ.
 
-*ಈ ಮಾಹಿತಿ ಡಿಸೆಂಬರ್ 28ರ ಬೆಳಗಿನವರೆಗಿನ ವರದಿಗಳನ್ನು ಆಧರಿಸಿದೆ; ಪರಿಸ್ಥಿತಿ ಬದಲಾಗುತ್ತಿದೆ. ನಿಮ್ಮ ಬ್ಯಾಂಕ್‌ನ ಅಧಿಕೃತ ಪ್ರಕಟಣೆಯನ್ನು ನೋಡಿ.*
+*ಈ ಮಾಹಿತಿ ಡಿಸೆಂಬರ್ 29ರ ಬೆಳಗಿನವರೆಗಿನ ವರದಿಗಳನ್ನು ಆಧರಿಸಿದೆ; ಪರಿಸ್ಥಿತಿ ಬದಲಾಗುತ್ತಿದೆ. ನಿಮ್ಮ ಬ್ಯಾಂಕ್‌ನ ಅಧಿಕೃತ ಪ್ರಕಟಣೆಯನ್ನು ನೋಡಿ.*

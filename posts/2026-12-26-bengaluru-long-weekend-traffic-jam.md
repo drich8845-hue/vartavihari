@@ -1,6 +1,7 @@
 ---
 title: Bengaluru Traffic Jam: ಟೋಲ್ ತಡೆಗಂಬವನ್ನೇ ತೆಗೆದ ಪೊಲೀಸರು! ಲಾಂಗ್ ವೀಕೆಂಡ್‌ಗೆ ನೆಲಮಂಗಲ, ಅತ್ತಿಬೆಲೆ, ಮೈಸೂರು ರಸ್ತೆ ಜಾಮ್ — ಭಾನುವಾರ ವಾಪಸ್ ಬರುವವರು ಏನು ಮಾಡಬೇಕು?
 date: 2026-12-26T05:22:36.679Z
+front: hide
 category: news
 featured_until: 2026-12-27
 image: /images/2026-12-26-bengaluru-long-weekend-traffic-jam-5.jpg

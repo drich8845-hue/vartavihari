@@ -1,6 +1,7 @@
 ---
 title: King Movie Release: ಡಿ.24ಕ್ಕೆ ಶಾರುಖ್ ಖಾನ್ ‘ಕಿಂಗ್’ ತೆರೆಗೆ — ಸುಹಾನಾ ಖಾನ್ ಚಿತ್ರಮಂದಿರಕ್ಕೆ ಪದಾರ್ಪಣೆ, ಅಭಿಷೇಕ್ ಖಳನಾಯಕ! ತಾರಾಗಣ, ಭಾಷೆ, ಸೆನ್ಸಾರ್, ಬುಕಿಂಗ್ ವಿವರ
 date: 2026-12-22T18:04:31.151Z
+front: hide
 category: entertainment
 image: /images/2026-12-22-king-srk-release-december-24.jpg
 image_credit: ಚಿತ್ರ: ಅಧಿಕೃತ ಪೋಸ್ಟರ್ — Red Chillies Entertainment

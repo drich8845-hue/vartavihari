@@ -1,5 +1,6 @@
 ---
 title: Movies This Week: ಕ್ರಿಸ್‌ಮಸ್ ವಾರ ಚಿತ್ರಮಂದಿರ, OTTಯಲ್ಲಿ ಯಾವ ಸಿನಿಮಾ? ಕಿಂಗ್, ಬಾಲಯ್ಯನ ‘ದಾದಾ’, ಪ್ರಭುದೇವ–ರೆಹಮಾನ್ ‘ಮೂನ್‌ವಾಕ್’, ಜುಮಾಂಜಿ — ಕನ್ನಡದಲ್ಲೂ ನೋಡಬಹುದಾದ 4 OTT ಚಿತ್ರಗಳು
+front: hide
 category: entertainment
 image: /images/2026-12-22-movies-this-week-theatre-ott.jpg
 image_credit: ಅಧಿಕೃತ ಪೋಸ್ಟರ್‌ಗಳು: Red Chillies Entertainment, Vriddhi Cinemas, Behindwoods Productions, Sathya Jyothi Films, Columbia Pictures

@@ -1,6 +1,7 @@
 ---
 title: Datta Jayanti 2026: ಬ್ರಹ್ಮ-ವಿಷ್ಣು-ಮಹೇಶ್ವರ ಒಂದೇ ರೂಪದಲ್ಲಿ! ಡಿಸೆಂಬರ್ 23ರ ದತ್ತ ಜಯಂತಿ ಮತ್ತು ಗಾಣಗಾಪುರ ಕ್ಷೇತ್ರದ ಮಹಿಮೆ
 date: 2026-12-20T04:49:26.368Z
+front: hide
 category: culture
 featured_until: 2026-12-23
 image: /images/2026-12-20-datta-jayanti-ganagapura.jpg

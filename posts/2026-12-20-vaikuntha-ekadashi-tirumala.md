@@ -1,6 +1,7 @@
 ---
 title: Vaikunta Ekadashi 2026: ವರ್ಷಕ್ಕೊಮ್ಮೆ ಮಾತ್ರ ತೆರೆಯುವ ವೈಕುಂಠ ದ್ವಾರ! ತಿರುಮಲದಲ್ಲಿ 10 ದಿನಗಳ ದರ್ಶನ ಆರಂಭ — ವೈಕುಂಠ ಏಕಾದಶಿಯ ಮಹತ್ವ
 date: 2026-12-20T04:49:32.675Z
+front: hide
 category: news
 image: /images/2026-12-20-vaikuntha-ekadashi-tirumala.jpg
 image_credit: ಚಿತ್ರ: Nikhilb239 / Wikimedia Commons (CC BY-SA 4.0)
