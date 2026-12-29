@@ -1,7 +1,7 @@
 ---
 title: Bank Cyber Attack: ಎರಡು ವಾರದಲ್ಲಿ ಕನಿಷ್ಠ 7 ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಸೈಬರ್ ಘಟನೆ! ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಪಟ್ಟಿಯಲ್ಲಿದೆಯೇ? — ಎಲ್ಲಿ ಏನಾಯಿತು, ಹಣ ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಹೇಗೆ
 date: 2026-12-28T05:04:04.239Z
-featured_until: 2026-12-30
+featured_until: 2026-12-29
 category: news
 image: /images/2026-12-28-bank-cyber-attack-is-my-money-safe.jpg
 image_credit: ಚಿತ್ರ: Gauravyawalkar.2012 / Wikimedia Commons (CC BY-SA 3.0)
