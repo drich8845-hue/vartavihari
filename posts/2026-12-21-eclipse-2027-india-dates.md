@@ -1,5 +1,5 @@
 ---
-title: Eclipse 2027: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಕಾಣುವ ಸೂರ್ಯಗ್ರಹಣ ಒಂದೇ! ಆಗಸ್ಟ್ 2ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಂಜೆ 3:58ರಿಂದ — ಗ್ರಹಣಗಳ ಪೂರ್ಣ ಪಟ್ಟಿ
+title: 2027 Grahan List in Kannada: ಮುಂದಿನ ವರ್ಷ 5 ಗ್ರಹಣ, ಭಾರತದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವುದು ಒಂದೇ! — ದಿನಾಂಕ, ಬೆಂಗಳೂರಿನ ಸಮಯ, ಪೂರ್ಣ ಪಟ್ಟಿ
 date: 2026-12-21T04:27:23.768Z
 category: astrology
 image: /images/2026-12-21-eclipse-2027-india-dates.jpg
@@ -8,6 +8,8 @@ image_source: https://commons.wikimedia.org/wiki/File:Partial_Solar_Eclipse_Indi
 image_alt: ಭಾರತದಲ್ಲಿ ಫಿಲ್ಟರ್ ಮೂಲಕ ಕಂಡ ಖಂಡಗ್ರಾಸ ಸೂರ್ಯಗ್ರಹಣ, ಅರ್ಧಚಂದ್ರಾಕಾರದ ಸೂರ್ಯ
 summary: 2027ರಲ್ಲಿ ಎರಡು ಸೂರ್ಯಗ್ರಹಣ, ಮೂರು ಚಂದ್ರಗ್ರಹಣ. ಭಾರತದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವುದು ಆಗಸ್ಟ್ 2ರ ಖಂಡಗ್ರಾಸ ಸೂರ್ಯಗ್ರಹಣ. ದಿನಾಂಕ, ಬೆಂಗಳೂರಿನ ಸಮಯ, ಸೂತಕ ನಿಯಮ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ನೋಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.
 tags:
+  - 2027 Grahan List
+  - Grahan 2027 Kannada
   - Eclipse 2027
   - Surya Grahan 2027
   - Chandra Grahan 2027
