@@ -3,7 +3,7 @@ title: Weather Today: ಕಾಶ್ಮೀರಕ್ಕೆ ವಿಮಾನ ಮತ�
 date: 2026-12-27T04:45:05.625Z
 featured_until: 2026-12-31
 category: news
-image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-poster.jpg
+image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-poster-2.jpg
 home_image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-5.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Skywayman9 / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Gulmarg_Gondola,_Cable_Car.JPG

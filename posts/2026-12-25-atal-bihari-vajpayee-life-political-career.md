@@ -3,7 +3,7 @@ title: Atal Bihari Vajpayee: ಬೆಂಗಳೂರಿನ ಜೈಲಿನಲ್�
 date: 2026-12-25T05:34:49.624Z
 category: news
 featured_until: 2026-12-25
-image: /images/2026-12-25-atal-bihari-vajpayee-life-political-career-poster.jpg
+image: /images/2026-12-25-atal-bihari-vajpayee-life-political-career-poster-2.jpg
 home_image: /images/2026-12-25-atal-bihari-vajpayee-life-political-career-cover.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Government of India / Wikimedia Commons (GODL-India)
 image_source: https://commons.wikimedia.org/wiki/File:Atal_Bihari_Vajpayee_(crop_2).jpg

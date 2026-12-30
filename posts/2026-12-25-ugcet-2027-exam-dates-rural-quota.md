@@ -2,7 +2,7 @@
 title: UGCET 2027: ಏಪ್ರಿಲ್ 16, 17ಕ್ಕೆ ಸಿಇಟಿ! ಹಳ್ಳಿ ಸರ್ಕಾರಿ ಶಾಲೆ ಮಕ್ಕಳಿಗೆ ಹೊಸ 7.5% ಮೀಸಲು — ಅರ್ಜಿ ದಿನಾಂಕ, ಪೂರ್ಣ ವೇಳಾಪಟ್ಟಿ
 date: 2026-12-25T05:45:25.240Z
 category: news
-image: /images/2026-12-25-ugcet-2027-exam-dates-rural-quota-poster.jpg
+image: /images/2026-12-25-ugcet-2027-exam-dates-rural-quota-poster-2.jpg
 home_image: /images/2026-12-25-ugcet-2027-exam-dates-rural-quota.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Rahul Sandhli Ramesh / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:UVCE_Main_Building.jpg

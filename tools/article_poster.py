@@ -5,6 +5,7 @@
 #       --line "[ಮೇ] ನಂತರ ಎಲ್ ನಿನೊ ಇಳಿಕೆ" --line "..." [--foot "..."] [--focus 50] [--side right]
 #
 # "|" starts a new title line; [words] are highlighted. Text shrinks by itself until it fits.
+# Text keeps 86px from the edge: the site trims 64px each side of a section's top picture.
 # Saves images/<draft name>-poster.jpg and a small phone-size preview in drafts/poster-previews/.
 import argparse, html, pathlib, re, subprocess, sys, tempfile
 from PIL import Image
@@ -24,6 +25,7 @@ a = argparse.ArgumentParser()
 a.add_argument("name"); a.add_argument("--photo", default="", help="leave out for a text-only poster"); a.add_argument("--theme", choices=THEMES, required=True)
 a.add_argument("--badge", required=True); a.add_argument("--title", required=True); a.add_argument("--line", action="append", default=[])
 a.add_argument("--foot", default=""); a.add_argument("--focus", type=int, default=50); a.add_argument("--side", choices=["left", "right"], default="left")
+a.add_argument("--version", default="", help="2, 3...: new file name when replacing a poster that is already live")
 o = a.parse_args()
 if not re.fullmatch(r"[a-z0-9-]+", o.name): sys.exit("Draft name: lowercase letters, digits and hyphens only.")
 if not 1 <= len(o.line) <= 3: sys.exit("Give 1 to 3 --line items: a poster with more is unreadable on a phone.")
@@ -38,11 +40,11 @@ css = f"""*{{box-sizing:border-box;margin:0}}body{{width:1280px;height:720px;ove
 background:radial-gradient(circle at {'85% 10%' if left else '15% 10%'},{bg2},{bg} 68%)}}
 .ph{{position:absolute;top:0;{'left' if left else 'right'}:0;width:640px;height:720px;background:url("{photo.as_uri()}") {o.focus}% 50%/cover;
 -webkit-mask-image:linear-gradient({fade},#000 58%,rgba(0,0,0,.7) 72%,rgba(0,0,0,.2) 90%,transparent)}}
-.t{{position:absolute;{'left:90px;right:90px' if not o.photo else 'left:560px;right:46px' if left else 'left:46px;right:560px'};top:50px;height:560px;display:flex;flex-direction:column;justify-content:center}}
+.t{{position:absolute;{'left:90px;right:90px' if not o.photo else 'left:548px;right:86px' if left else 'left:86px;right:548px'};top:50px;height:560px;display:flex;flex-direction:column;justify-content:center}}
 .l{{white-space:nowrap;width:max-content}}.badge{{background:{hi};color:{bg};font-size:32px;padding:4px 20px 8px;border-radius:8px;margin-bottom:12px}}
 .h{{font-size:{92 if o.photo else 124}px;line-height:1.25;text-shadow:0 3px 14px rgba(0,0,0,.45)}}b{{color:{hi}}}
 .p{{font-size:46px;line-height:1.3;padding:7px 0 9px 22px;border-left:7px solid {hi};margin-top:14px;text-shadow:0 2px 8px rgba(0,0,0,.4)}}
-.f{{font-size:32px;color:{hi};margin-top:20px}}.b{{position:absolute;{'right' if left else 'left'}:46px;bottom:28px;font-size:26px}}"""
+.f{{font-size:32px;color:{hi};margin-top:20px}}.b{{position:absolute;{'right' if left else 'left'}:86px;bottom:28px;font-size:26px}}"""
 titles = "".join(f'<div class="l h">{mark(x.strip())}</div>' for x in o.title.split("|"))
 lines = "".join(f'<div class="l p">{mark(x)}</div>' for x in o.line)
 foot = f'<div class="l f">{mark(o.foot)}</div>' if o.foot else ""
@@ -54,7 +56,7 @@ document.title=[g(document.querySelector('.h')),g(document.querySelector('.p'))]
 ph = '<div class="ph"></div>' if o.photo else ""
 page = f'<!doctype html><meta charset="utf-8"><style>{css}</style>{ph}<div class="t"><div class="l badge">{mark(o.badge)}</div>{titles}{lines}{foot}</div><div class="b">ವಾರ್ತಾ ವಿಹಾರಿ · vaartavihari.in</div><script>{js}</script>'
 
-out = ROOT / "images" / f"{o.name}-poster.jpg"
+out = ROOT / "images" / f"{o.name}-poster{'-' + o.version if o.version else ''}.jpg"
 with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
     d = pathlib.Path(d); f = d / "p.html"; f.write_text(page, encoding="utf8"); png = d / "p.png"
     base = [EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files", f"--user-data-dir={d / 'u'}", "--window-size=1280,900"]

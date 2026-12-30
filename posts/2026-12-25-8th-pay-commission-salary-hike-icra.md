@@ -2,7 +2,7 @@
 title: 8th Pay Commission: ಸಂಬಳ 40% ಏರುತ್ತದೆಯೇ? ICRA ವರದಿ ಹೇಳಿದ್ದೇ ಬೇರೆ! — ಯಾವಾಗ ಜಾರಿ, ಬಾಕಿ ಎಷ್ಟು ತಿಂಗಳು, ಅಸಲಿ ಲೆಕ್ಕ ಇಲ್ಲಿದೆ
 date: 2026-12-25T05:45:24.121Z
 category: news
-image: /images/2026-12-25-8th-pay-commission-salary-hike-icra-poster.jpg
+image: /images/2026-12-25-8th-pay-commission-salary-hike-icra-poster-2.jpg
 home_image: /images/2026-12-25-8th-pay-commission-salary-hike-icra.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Delhi,_India,_Secretariat_Building_(Central_Secretariat).jpg

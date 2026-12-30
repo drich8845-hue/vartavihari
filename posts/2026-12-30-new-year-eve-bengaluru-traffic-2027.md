@@ -3,7 +3,7 @@ title: New Year Eve Bengaluru Traffic: ಎಂ.ಜಿ. ರಸ್ತೆ ರಾತ�
 date: 2026-12-30T00:10:00+05:30
 featured_until: 2026-12-31
 category: news
-image: /images/2026-12-30-new-year-eve-bengaluru-traffic-2027-poster.jpg
+image: /images/2026-12-30-new-year-eve-bengaluru-traffic-2027-poster-2.jpg
 home_image: /images/2026-12-30-new-year-eve-bengaluru-traffic-2027.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Amit / Wikimedia Commons (CC BY-SA 2.0)
 image_source: https://commons.wikimedia.org/wiki/File:Brigade_Road_Bangalore.jpg

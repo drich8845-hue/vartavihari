@@ -3,7 +3,7 @@ title: TTD Darshan Tickets: ತಿರುಮಲಕ್ಕೆ ಹೋಗುವ ಯ�
 date: 2026-12-24T05:54:43.421Z
 category: news
 featured_until: 2026-12-24
-image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush-poster.jpg
+image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush-poster-2.jpg
 home_image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Raghuveer Dathu Makthal / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Tirumala_temple,_Tirupati,_Andhra_Pradesh_(2017).jpg

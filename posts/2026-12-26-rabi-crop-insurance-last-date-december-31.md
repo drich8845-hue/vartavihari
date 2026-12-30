@@ -3,7 +3,7 @@ title: Crop Insurance Karnataka: ಕಡಲೆ, ಗೋಧಿ, ಭತ್ತ ಬೆ
 date: 2026-12-26T05:22:36.682Z
 featured_until: 2026-12-31
 category: farming
-image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31-poster.jpg
+image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31-poster-2.jpg
 home_image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Dinesh Valke from Thane, India / Wikimedia Commons (CC BY-SA 2.0)
 image_source: https://commons.wikimedia.org/wiki/File:Cicer_arietinum_(4217744781).jpg
