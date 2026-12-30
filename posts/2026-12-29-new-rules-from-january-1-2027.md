@@ -3,10 +3,11 @@ title: New Rules From January 1 2027: ಬ್ಯಾಂಕ್ SMSನಿಂದ What
 date: 2026-12-29T06:36:40.139Z
 featured_until: 2027-01-01
 category: news
-image: /images/2026-12-29-new-rules-from-january-1-2027.jpg
-image_credit: ಚಿತ್ರ: Dennis Cortés cortes / Wikimedia Commons (CC0)
+image: /images/2026-12-29-new-rules-from-january-1-2027-poster.jpg
+home_image: /images/2026-12-29-new-rules-from-january-1-2027.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Dennis Cortés cortes / Wikimedia Commons (CC0)
 image_source: https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg
-image_alt: ಕೈಯಲ್ಲಿ ಹಿಡಿದ ಸ್ಮಾರ್ಟ್‌ಫೋನ್
+image_alt: ಪೋಸ್ಟರ್: ಜನವರಿ 1ರಿಂದ 7 ಬದಲಾವಣೆ, ಬ್ಯಾಂಕ್ SMS, WhatsApp ಸಿಮ್, ವೈರಲ್ ಪೋಸ್ಟ್ ನಿಜವೇ?
 summary: ಬ್ಯಾಂಕ್ SMS, ವಂಚನೆ ಪರಿಹಾರ, WhatsApp ಸಿಮ್, ಸಾಲ ವಸೂಲಿ, ಫೋನ್ ಲಾಕ್, ಹಳೆ ವಾಹನ, ನೆಟ್‌ವರ್ಕ್ ಸ್ಥಗಿತ: ಜನವರಿ 1ರ 7 ನಿಯಮಗಳ ನಿಜ ವಿವರ. ವೈರಲ್ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ತಪ್ಪೇನು?
 tags:
   - New Rules From January 1 2027

@@ -3,10 +3,11 @@ title: Crop Insurance Karnataka: ಕಡಲೆ, ಗೋಧಿ, ಭತ್ತ ಬೆ
 date: 2026-12-26T05:22:36.682Z
 featured_until: 2026-12-31
 category: farming
-image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31.jpg
-image_credit: ಚಿತ್ರ: Dinesh Valke from Thane, India / Wikimedia Commons (CC BY-SA 2.0)
+image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31-poster.jpg
+home_image: /images/2026-12-26-rabi-crop-insurance-last-date-december-31.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Dinesh Valke from Thane, India / Wikimedia Commons (CC BY-SA 2.0)
 image_source: https://commons.wikimedia.org/wiki/File:Cicer_arietinum_(4217744781).jpg
-image_alt: ಹೂ ಬಿಟ್ಟಿರುವ ಕಡಲೆ ಗಿಡ
+image_alt: ಪೋಸ್ಟರ್: ಬೆಳೆ ವಿಮೆಗೆ ಡಿ.31 ಕೊನೆಯ ದಿನ, 14 ಜಿಲ್ಲೆ, ಕೆಲವು ಬೆಳೆಗಳು, ಕಡಲೆ · ಗೋಧಿ · ಭತ್ತ
 summary: 14 ಜಿಲ್ಲೆಗಳ ಕೆಲವು ಹಿಂಗಾರು ಬೆಳೆಗಳಿಗೆ ಫಸಲ್ ಬಿಮಾ ನೋಂದಣಿ ಡಿಸೆಂಬರ್ 31ಕ್ಕೆ ಮುಗಿಯುತ್ತದೆ. ಬೇಸಿಗೆ ಬೆಳೆಗೆ ಫೆಬ್ರವರಿ 26ರವರೆಗೆ ಅವಕಾಶ. ಜಿಲ್ಲಾವಾರು ಪಟ್ಟಿ ಇಲ್ಲಿದೆ.
 tags:
   - Crop Insurance Karnataka

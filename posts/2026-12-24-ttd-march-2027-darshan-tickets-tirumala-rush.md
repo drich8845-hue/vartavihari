@@ -3,10 +3,11 @@ title: TTD Darshan Tickets: ತಿರುಮಲಕ್ಕೆ ಹೋಗುವ ಯ�
 date: 2026-12-24T05:54:43.421Z
 category: news
 featured_until: 2026-12-24
-image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush.jpg
-image_credit: ಚಿತ್ರ: Raghuveer Dathu Makthal / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush-poster.jpg
+home_image: /images/2026-12-24-ttd-march-2027-darshan-tickets-tirumala-rush.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Raghuveer Dathu Makthal / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Tirumala_temple,_Tirupati,_Andhra_Pradesh_(2017).jpg
-image_alt: ರಾತ್ರಿ ದೀಪಾಲಂಕಾರದಲ್ಲಿ ತಿರುಮಲ ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ ದೇವಾಲಯ, ಮುಂದೆ ಭಕ್ತರು (ಸಂಗ್ರಹ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ₹300 ಟಿಕೆಟ್ ಮಾರ್ಚ್ 2027, ಬುಕಿಂಗ್ ಹೇಗೆ?, ಎಷ್ಟು ಹೊತ್ತು ಕಾಯಬೇಕು?
 summary: ಮಾರ್ಚ್ 2027ರ ₹300 ವಿಶೇಷ ಪ್ರವೇಶ ದರ್ಶನ ಟಿಕೆಟ್ ಡಿ.24ರ ಬೆಳಿಗ್ಗೆ 10ಕ್ಕೆ, ವಸತಿ ಮಧ್ಯಾಹ್ನ 3ಕ್ಕೆ. ವೈಕುಂಠ ದ್ವಾರ ದರ್ಶನ ಡಿ.29ರವರೆಗೆ; ಕಾಯುವ ಸಮಯ, ಬುಕಿಂಗ್ ವಿವರ ಇಲ್ಲಿದೆ.
 tags:
   - TTD Darshan Tickets

@@ -2,10 +2,11 @@
 title: Monsoon 2027: ಬರದ ನಂತರ ಮುಂದಿನ ವರ್ಷ ಒಳ್ಳೆಯ ಮಳೆಯೇ? ಹವಾಮಾನ ಇಲಾಖೆ ಕೊಟ್ಟ ಮೊದಲ ಸುಳಿವು — ಎಲ್ ನಿನೊ ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ, ರೈತರು ಈಗ ಏನು ಮಾಡಬೇಕು?
 date: 2026-12-30T05:14:53.310Z
 category: farming
-image: /images/2026-12-30-monsoon-2027-imd-el-nino-forecast.jpg
-image_credit: ಚಿತ್ರ: Vraj Acharya, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-30-monsoon-2027-imd-el-nino-forecast-poster.jpg
+home_image: /images/2026-12-30-monsoon-2027-imd-el-nino-forecast.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Vraj Acharya, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Women_Farmers_Sowing_in_Karnataka,_India.jpg
-image_alt: ಕರ್ನಾಟಕದ ಕೆಂಪು ಮಣ್ಣಿನ ಹೊಲದಲ್ಲಿ ಬಿತ್ತನೆ ಮಾಡುತ್ತಿರುವ ರೈತ ಮಹಿಳೆಯರು (2025)
+image_alt: ಪೋಸ್ಟರ್: ಮುಂದಿನ ವರ್ಷ ಒಳ್ಳೆಯ ಮಳೆಯೇ?, ಇಲಾಖೆಯ ಮೊದಲ ಸುಳಿವು, ಮುನ್ಸೂಚನೆ: ಏಪ್ರಿಲ್‌ನಲ್ಲಿ
 summary: 2027ರ ಮುಂಗಾರು ವಾಡಿಕೆಯಷ್ಟು ಅಥವಾ ಹೆಚ್ಚು ಇರಬಹುದು ಎಂದಿದ್ದಾರೆ ಹವಾಮಾನ ಇಲಾಖೆ ಮುಖ್ಯಸ್ಥರು. ಆದರೆ ಅದಕ್ಕೂ ಮುನ್ನ ಬಿಸಿ ಬೇಸಿಗೆ. ಅಧಿಕೃತ ಮುನ್ಸೂಚನೆ ಯಾವಾಗ, ರೈತರ ಸಿದ್ಧತೆ ಹೇಗೆ?
 tags:
   - Monsoon 2027

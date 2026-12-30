@@ -2,10 +2,11 @@
 title: RBI Fraud Compensation: ಆನ್‌ಲೈನ್ ವಂಚನೆಯಲ್ಲಿ ಹಣ ಹೋಯಿತೇ? ಜನವರಿ 1ರಿಂದ ₹25,000ವರೆಗೆ ಪರಿಹಾರ! 5 ದಿನದೊಳಗೆ ಈ ಎರಡು ಕಡೆ ದೂರು ಕಡ್ಡಾಯ
 date: 2026-12-24T05:54:43.420Z
 category: news
-image: /images/2026-12-24-rbi-digital-fraud-compensation-rules.jpg
-image_credit: ಚಿತ್ರ: Biswarup Ganguly / Wikimedia Commons (CC BY 3.0)
+image: /images/2026-12-24-rbi-digital-fraud-compensation-rules-poster.jpg
+home_image: /images/2026-12-24-rbi-digital-fraud-compensation-rules.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Biswarup Ganguly / Wikimedia Commons (CC BY 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Entrance_-_Reserve_Bank_of_India_-_8_Council_House_Street_-_Kolkata_2014-09-29_7502.JPG
-image_alt: ಕೋಲ್ಕತ್ತಾದ ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಕಚೇರಿಯ ಪ್ರವೇಶ ದ್ವಾರ
+image_alt: ಪೋಸ್ಟರ್: ₹25,000ವರೆಗೆ ಪರಿಹಾರ, ಜ.1ರಿಂದ ಹೊಸ ನಿಯಮ, 5 ದಿನದೊಳಗೆ ದೂರು ಕಡ್ಡಾಯ
 summary: ಜನವರಿ 1, 2027ರಿಂದ ₹50,000ವರೆಗಿನ ಡಿಜಿಟಲ್ ವಂಚನೆಗೆ ನಷ್ಟದ ಶೇ 85 ಅಥವಾ ₹25,000, ಯಾವುದು ಕಡಿಮೆಯೋ ಅಷ್ಟು ಪರಿಹಾರ. RBI ನಿಯಮದ ಷರತ್ತು, ದೂರು ನೀಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.
 tags:
   - RBI Fraud Compensation

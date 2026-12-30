@@ -3,6 +3,7 @@ title: Kodi Shree Prediction 2027: ಸಂಕ್ರಾಂತಿ ಬಳಿಕ ಮ�
 date: 2026-12-30T00:05:00+05:30
 category: news
 image: /images/2026-12-30-kodi-shree-prediction-2027-poster-2.jpg
+home_image: /images/2026-12-30-kodi-shree-prediction-2027.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ
 image_alt: ಕೋಡಿಮಠದ ಶ್ರೀಗಳ ಚಿತ್ರವಿರುವ ಕೋಡಿಶ್ರೀ ಭವಿಷ್ಯ 2027 ಪೋಸ್ಟರ್
 summary: ಸಂಕ್ರಾಂತಿ ಬಳಿಕ ಮಳೆ, ಯುಗಾದಿ ನಂತರ ಉತ್ತಮ ಬೆಳೆ, ನಗರಗಳಲ್ಲಿ ಭೂಕಂಪ: ಕೋಡಿಮಠದ ಶ್ರೀಗಳು ಸೊರಬದಲ್ಲಿ ಹೇಳಿದ್ದೇನು? ಹಿಂದಿನ ಮಾತು ಎಷ್ಟು ನಿಜವಾಯಿತು, ಹವಾಮಾನ ಇಲಾಖೆ ಏನೆನ್ನುತ್ತದೆ?

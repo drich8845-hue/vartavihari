@@ -2,10 +2,11 @@
 title: Karnataka Farm Loan: ಬರದಲ್ಲಿ ಬೆಳೆ ಹೋಯಿತು, ಬ್ಯಾಂಕ್ ನೋಟಿಸ್ ಬಂತೇ? ಸಾಲ ವಸೂಲಿ ನಿಲ್ಲಿಸಲು ಸರ್ಕಾರದ ಪತ್ರ — ರೈತರು ಈಗ ಏನು ಮಾಡಬೇಕು?
 date: 2026-12-25T05:45:23.000Z
 category: farming
-image: /images/2026-12-25-karnataka-drought-farm-loan-recovery.jpg
-image_credit: ಚಿತ್ರ: Nanditha Gogate, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-25-karnataka-drought-farm-loan-recovery-poster.jpg
+home_image: /images/2026-12-25-karnataka-drought-farm-loan-recovery.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Nanditha Gogate, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Dry_lateral_irrigation_canal_in_Raichur,_Karnataka,_India_%E2%80%93_November_2026.jpg
-image_alt: ರಾಯಚೂರು ಜಿಲ್ಲೆಯಲ್ಲಿ ನೀರಿಲ್ಲದೆ ಒಣಗಿದ ಕಾಲುವೆ
+image_alt: ಪೋಸ್ಟರ್: ಸಾಲ ವಸೂಲಿ ನಿಲ್ಲಿಸಲು ಪತ್ರ, 226 ಬರಪೀಡಿತ ತಾಲ್ಲೂಕು, ಇದು ಸಾಲ ಮನ್ನಾ ಅಲ್ಲ
 summary: 226 ಬರಪೀಡಿತ ತಾಲ್ಲೂಕುಗಳಲ್ಲಿ ಕೃಷಿ ಸಾಲ ವಸೂಲಿ ನಿಲ್ಲಿಸುವಂತೆ ಸರ್ಕಾರ ಬ್ಯಾಂಕರ್‌ಗಳ ಸಮಿತಿಗೆ ಪತ್ರ ಬರೆದಿದೆ. ಇದು ಸಾಲ ಮನ್ನಾ ಅಲ್ಲ. ಯಾರಿಗೆ ಏನು ಅನುಕೂಲ?
 tags:
   - Karnataka Farm Loan

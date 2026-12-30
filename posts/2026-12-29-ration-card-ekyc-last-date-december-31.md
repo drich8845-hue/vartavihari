@@ -3,10 +3,11 @@ title: Ration Card eKYC Last Date: ಪಡಿತರ ಚೀಟಿ ಇ-ಕೆವೈ
 date: 2026-12-29T05:33:33.011Z
 featured_until: 2026-12-31
 category: news
-image: /images/2026-12-29-ration-card-ekyc-last-date-december-31.jpg
-image_credit: ಚಿತ್ರ: Gpkp / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-29-ration-card-ekyc-last-date-december-31-poster.jpg
+home_image: /images/2026-12-29-ration-card-ekyc-last-date-december-31.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Gpkp / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Banashankari_CCS,_Fair_price_shop_(Ration_shop)_Bengaluru_(2026).jpg
-image_alt: ಬೆಂಗಳೂರಿನ ಬನಶಂಕರಿಯ ಸರ್ಕಾರಿ ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯ ಫಲಕ
+image_alt: ಪೋಸ್ಟರ್: ಡಿ.31 ಕೊನೆಯ ದಿನ!, 33 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಜನ ಬಾಕಿ, ಮೊಬೈಲ್‌ನಲ್ಲೇ ಹೇಗೆ?
 summary: ಕರ್ನಾಟಕದ ಪಡಿತರ ಚೀಟಿದಾರರು ಡಿಸೆಂಬರ್ 31ರೊಳಗೆ ಇ-ಕೆವೈಸಿ ಮುಗಿಸಬೇಕು; ಇದೇ ಅಂತಿಮ ವಿಸ್ತರಣೆ ಎಂದಿದೆ ಆಹಾರ ಇಲಾಖೆ. ಆ್ಯಪ್ ಮತ್ತು ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ ಮಾಡುವ ಕ್ರಮ ಇಲ್ಲಿದೆ.
 tags:
   - Ration Card eKYC Last Date

@@ -3,10 +3,11 @@ title: New Year Eve Bengaluru Traffic: ಎಂ.ಜಿ. ರಸ್ತೆ ರಾತ�
 date: 2026-12-30T00:10:00+05:30
 featured_until: 2026-12-31
 category: news
-image: /images/2026-12-30-new-year-eve-bengaluru-traffic-2027.jpg
-image_credit: ಚಿತ್ರ: Amit / Wikimedia Commons (CC BY-SA 2.0)
+image: /images/2026-12-30-new-year-eve-bengaluru-traffic-2027-poster.jpg
+home_image: /images/2026-12-30-new-year-eve-bengaluru-traffic-2027.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Amit / Wikimedia Commons (CC BY-SA 2.0)
 image_source: https://commons.wikimedia.org/wiki/File:Brigade_Road_Bangalore.jpg
-image_alt: ರಾತ್ರಿ ದೀಪಗಳಲ್ಲಿ ಬೆಂಗಳೂರಿನ ಬ್ರಿಗೇಡ್ ರಸ್ತೆ (ಸಂಗ್ರಹ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ಎಂ.ಜಿ. ರಸ್ತೆ ರಾತ್ರಿ 8ರಿಂದ ಬಂದ್, ಮೆಟ್ರೋ ನಸುಕಿನ 3ರವರೆಗೆ, ಮನೆಗೆ ಮರಳುವುದು ಹೇಗೆ?
 summary: ಡಿ.31ರ ರಾತ್ರಿ 8ರಿಂದ ಎಂ.ಜಿ. ರಸ್ತೆ, ಬ್ರಿಗೇಡ್ ರಸ್ತೆ, ಚರ್ಚ್ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿ ವಾಹನ ಸಂಚಾರ ಬಂದ್. ಮೆಟ್ರೋ ನಸುಕಿನ 3ರವರೆಗೆ. ಕೋರಮಂಗಲ, ಇಂದಿರಾನಗರ, ಬಸ್, ಪಾರ್ಕಿಂಗ್ ವಿವರ ಇಲ್ಲಿದೆ.
 tags:
   - New Year Eve Bengaluru Traffic

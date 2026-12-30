@@ -495,8 +495,9 @@ function homePage(posts) {
 
   const headlines = take(todaysSorted, 6);
   // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
+  // That slot is tall on computers and would cut off a poster's text: home_image is the plain photo to show there.
   const tbTop = headlines[0];
-  const tbPhoto = tbTop && tbTop.image ? `<a class="tb-photo" href="${tbTop.url}" aria-hidden="true" tabindex="-1">${cover(tbTop, "r-16x9 eager")}</a>` : "";
+  const tbPhoto = tbTop && tbTop.image ? `<a class="tb-photo" href="${tbTop.url}" aria-hidden="true" tabindex="-1">${cover({ ...tbTop, image: tbTop.home_image || tbTop.image }, "r-16x9 eager")}</a>` : "";
   const headlineBar = headlines.length
     ? `<section class="today-bar${tbPhoto ? " has-photo" : ""}" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
   ${tbPhoto}<div class="tb-main">

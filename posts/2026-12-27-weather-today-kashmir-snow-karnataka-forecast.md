@@ -3,10 +3,11 @@ title: Weather Today: ಕಾಶ್ಮೀರಕ್ಕೆ ವಿಮಾನ ಮತ�
 date: 2026-12-27T04:45:05.625Z
 featured_until: 2026-12-31
 category: news
-image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-5.jpg
-image_credit: ಚಿತ್ರ: Skywayman9 / Wikimedia Commons (CC BY-SA 3.0)
+image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-poster.jpg
+home_image: /images/2026-12-27-weather-today-kashmir-snow-karnataka-forecast-5.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Skywayman9 / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Gulmarg_Gondola,_Cable_Car.JPG
-image_alt: ದಟ್ಟ ಹಿಮ ಹೊದ್ದ ಗುಲ್ಮಾರ್ಗ್ ಮತ್ತು ಕೇಬಲ್ ಕಾರ್ (2013ರ ಸಂಗ್ರಹ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ಕಾಶ್ಮೀರದಲ್ಲಿ ಜ.3ರಿಂದ ಮತ್ತೆ ಹಿಮ, ದೆಹಲಿಯಲ್ಲಿ ಚಳಿ, ಮಂಜು, ಕರ್ನಾಟಕದಲ್ಲಿ ಹೇಗಿದೆ?
 summary: ಶ್ರೀನಗರ ವಿಮಾನ ನಿಲ್ದಾಣ ಮೂರು ದಿನಗಳ ನಂತರ ತೆರೆದಿದೆ; ಹೆದ್ದಾರಿ ಭಾಗಶಃ ಮುಕ್ತ. ಉತ್ತರ ಭಾರತದಲ್ಲಿ ದಟ್ಟ ಮಂಜು, ಚಳಿ. ಬೆಂಗಳೂರಿನಲ್ಲಿ ಒಣಹವೆ, 17ರಿಂದ 30 ಡಿಗ್ರಿ.
 tags:
   - Weather Today
