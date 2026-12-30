@@ -2,10 +2,11 @@
 title: EPFO New Rules: PF ಹಣ ಪಡೆಯುವುದು ಇನ್ನಷ್ಟು ಸುಲಭ! ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 10ಕ್ಕೆ ಇಳಿಕೆ, ನಿವೃತ್ತರಿಗೆ ತಿಂಗಳ ಕಂತು — EPFO ಮಂಡಳಿ ಒಪ್ಪಿಗೆ
 date: 2026-12-19T14:18:01.503Z
 category: news
-image: /images/2026-12-19-epfo-withdrawal-rules-swp.jpg
-image_credit: ಲೋಗೋ: EPFO · ಸಾಂಕೇತಿಕ ಚಿತ್ರಣ: ವಾರ್ತಾ ವಿಹಾರಿ
+image: /images/2026-12-19-epfo-withdrawal-rules-swp-poster.jpg
+home_image: /images/2026-12-19-epfo-withdrawal-rules-swp.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಲೋಗೋ: EPFO
 image_source: https://en.wikipedia.org/wiki/File:EPFO_official_logo.gif
-image_alt: EPFO ಲಾಂಛನ ಮತ್ತು ನಾಣ್ಯ ತುಂಬಿದ ಉಳಿತಾಯ ಜಾಡಿಯಿಂದ ಕ್ಯಾಲೆಂಡರ್ ಕಡೆಗೆ ಹರಿಯುವ ರೂಪಾಯಿ ನಾಣ್ಯಗಳು — ನಿಯಮಿತ PF ಪಾವತಿಯ ಸಾಂಕೇತಿಕ ಚಿತ್ರ
+image_alt: ಪೋಸ್ಟರ್: ಕನಿಷ್ಠ ಬಾಕಿ 25% → 10%, ಕಾಯುವ ಅವಧಿ 2 ತಿಂಗಳು, ನಿವೃತ್ತರಿಗೆ ತಿಂಗಳ ಕಂತು
 summary: PF ಖಾತೆಯಲ್ಲಿ ಕಡ್ಡಾಯ ಕನಿಷ್ಠ ಬಾಕಿ ಶೇ 25ರಿಂದ ಶೇ 10ಕ್ಕೆ, ಅಂತಿಮ ಹಿಂಪಡೆಯುವಿಕೆಯ ಕಾಯುವ ಅವಧಿ 12ರಿಂದ 2 ತಿಂಗಳಿಗೆ ಇಳಿಕೆ. ನಿವೃತ್ತರಿಗೆ SWP ಸೌಲಭ್ಯ. ಏನು, ಯಾವಾಗ?
 tags:
   - EPFO New Rules

@@ -2,10 +2,11 @@
 title: NH 75 Kolar Highway: ಬೆಂಗಳೂರು–ಕೋಲಾರ–ಮುಳಬಾಗಿಲು ದಾರಿಯಲ್ಲಿ ಓಡಾಡುತ್ತೀರಾ? 9 ಅಪಘಾತ ತಾಣ ಸರಿಪಡಿಸಲು ₹742 ಕೋಟಿ — ಏನೇನು ಬರಲಿದೆ, ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ?
 date: 2026-12-24T05:54:43.418Z
 category: news
-image: /images/2026-12-24-nh-75-kolar-blackspots-nhai.jpg
-image_credit: ಚಿತ್ರ: Microrao / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-24-nh-75-kolar-blackspots-nhai-poster.jpg
+home_image: /images/2026-12-24-nh-75-kolar-blackspots-nhai.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Microrao / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Four-lane_highway_kolar.jpg
-image_alt: ಕೋಲಾರ ಬಳಿಯ ನಾಲ್ಕು ಪಥದ ಹೆದ್ದಾರಿ, ಮಧ್ಯೆ ತಡೆಗೋಡೆ
+image_alt: ಪೋಸ್ಟರ್: 9 ಅಪಘಾತ ತಾಣ ಸರಿಪಡಿಸಲು, ₹742 ಕೋಟಿ ಯೋಜನೆ, 2 ಮೇಲ್ಸೇತುವೆ, ಅಂಡರ್‌ಪಾಸ್
 summary: ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿ 75ರ 9 ಅಪಘಾತ ತಾಣಗಳನ್ನು ₹741.82 ಕೋಟಿ ವೆಚ್ಚದಲ್ಲಿ ಸರಿಪಡಿಸಲು NHAI ಮುಂದಾಗಿದೆ. 2 ಮೇಲ್ಸೇತುವೆ, ಅಂಡರ್‌ಪಾಸ್, 36 ಕಿ.ಮೀ. ಸರ್ವಿಸ್ ರಸ್ತೆಯ ವಿವರ.
 tags:
   - NH 75 Karnataka

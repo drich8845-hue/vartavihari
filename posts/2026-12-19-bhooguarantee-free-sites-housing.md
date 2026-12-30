@@ -2,10 +2,11 @@
 title: Bhoo Guarantee: ಸ್ವಂತ ನಿವೇಶನ ಇಲ್ಲವೇ? 15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ, ಮನೆ ಕಟ್ಟಲು ₹2 ಲಕ್ಷ ನೆರವು — "ಭೂ ಗ್ಯಾರಂಟಿ" ಪೂರ್ಣ ವಿವರ
 date: 2026-12-19T03:40:46.600Z
 category: news
-image: /images/2026-12-19-bhooguarantee-free-sites-housing.jpg
-image_credit: ಚಿತ್ರ: Pramodv1993 / Wikimedia Commons (CC BY-SA 4.0)
-image_source: https://commons.wikimedia.org/wiki/File:House_in_Karnataka,_India,_2016.jpg
-image_alt: ಹಸಿರು ಬೆಟ್ಟದ ತಪ್ಪಲಿನ ಬಯಲಿನಲ್ಲಿರುವ ಸಣ್ಣ ಹಳ್ಳಿ ಮನೆ — ಕರ್ನಾಟಕದ ಗ್ರಾಮೀಣ ನೋಟ
+image: /images/2026-12-19-bhooguarantee-free-sites-housing-poster.jpg
+home_image: /images/2026-12-19-bhooguarantee-free-sites-housing.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Deepak Patil / Wikimedia Commons (CC BY-SA 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:Bungalow_under_construction_at_Anandvan_-_panoramio.jpg
+image_alt: ಪೋಸ್ಟರ್: 15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ, ಮನೆ ಕಟ್ಟಲು ₹2 ಲಕ್ಷ ನೆರವು, ಯಾರಿಗೆ ಆದ್ಯತೆ?
 summary: ನಿವೇಶನರಹಿತ ಬಡ ಕುಟುಂಬಗಳಿಗೆ 15 ಲಕ್ಷ ಉಚಿತ ನಿವೇಶನ ಮತ್ತು 2026-27ರಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಮನೆ ನಿರ್ಮಾಣಕ್ಕೆ ರಾಜ್ಯ ಸಂಪುಟ ಒಪ್ಪಿಗೆ. ಅರ್ಹತೆ, ಆದ್ಯತೆ ಮತ್ತು ಅರ್ಜಿ ಪ್ರಕ್ರಿಯೆಯ ವಿವರ.
 tags:
   - Bhoo Guarantee

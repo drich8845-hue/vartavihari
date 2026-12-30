@@ -2,10 +2,11 @@
 title: Soil Health Card: ರೈತರೇ, ಗೊಬ್ಬರದ ಖರ್ಚು ಉಳಿಸಬೇಕೇ? ಉಚಿತ ಮಣ್ಣು ಪರೀಕ್ಷೆ, ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಪಡೆಯುವುದು ಹೇಗೆ
 date: 2026-12-18T20:00:00+05:30
 category: farming
-image: /images/2026-12-18-soil-testing-soil-health-card.jpg
-image_credit: ಚಿತ್ರ: Balaji Kasirajan / Wikimedia Commons (CC BY-SA 3.0)
-image_source: https://commons.wikimedia.org/wiki/File:Soil_test.JPG
-image_alt: ಮಣ್ಣು ಪರೀಕ್ಷಾ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಮಣ್ಣಿನ ಮಾದರಿ ವಿಶ್ಲೇಷಣೆ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)
+image: /images/2026-12-18-soil-testing-soil-health-card-poster.jpg
+home_image: /images/2026-12-18-soil-testing-soil-health-card.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Oregon Department of Transportation / Wikimedia Commons (CC BY 2.0)
+image_source: https://commons.wikimedia.org/wiki/File:Soil_Samples_(10699533006).jpg
+image_alt: ಪೋಸ್ಟರ್: ಗೊಬ್ಬರದ ಖರ್ಚು ಉಳಿಸಬೇಕೇ?, ಉಚಿತ ಮಣ್ಣು ಪರೀಕ್ಷೆ, ಕಾರ್ಡ್ ಪಡೆಯುವುದು ಹೇಗೆ?
 summary: ಗೊಬ್ಬರಕ್ಕೆ ಹೆಚ್ಚು ಹಣ ಖರ್ಚು ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಹೊಲದ ಮಣ್ಣಿಗೆ ನಿಜವಾಗಿ ಏನು ಬೇಕು ಎಂದು ತಿಳಿಯಿರಿ. 12 ಅಂಶಗಳ ಪರೀಕ್ಷೆ ನೀಡುವ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಉಚಿತ — ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂಬ ಪೂರ್ಣ ಮಾಹಿತಿ.
 tags:
   - Soil Health Card

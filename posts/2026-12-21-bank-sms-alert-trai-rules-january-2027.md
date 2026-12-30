@@ -2,10 +2,11 @@
 title: Bank SMS Alert Rules: ₹500ರೊಳಗಿನ UPI ಪಾವತಿಗೆ ಇನ್ನು SMS ಬರದಿರಬಹುದು! ಜನವರಿಯಿಂದ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮಗಳಲ್ಲಿ ಏನು ಬದಲಾವಣೆ?
 date: 2026-12-21T04:27:23.766Z
 category: tech
-image: /images/2026-12-21-bank-sms-alert-trai-rules-january-2027.jpg
-image_credit: ಚಿತ್ರ: Rakesh from Bangalore / Wikimedia Commons (CC BY-SA 2.0)
-image_source: https://commons.wikimedia.org/wiki/File:ICICI_Bank_ATM_(300878628).jpg
-image_alt: ಐಸಿಐಸಿಐ ಬ್ಯಾಂಕ್ ಶಾಖೆಯೊಂದರ ಮುಂಭಾಗ
+image: /images/2026-12-21-bank-sms-alert-trai-rules-january-2027-poster.jpg
+home_image: /images/2026-12-21-bank-sms-alert-trai-rules-january-2027.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Adityamadhav83 / Wikimedia Commons (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Mobile_communication_tower_in_Western_ghats_near_Kollur.jpg
+image_alt: ಪೋಸ್ಟರ್: ಇನ್ನು SMS ಬರದಿರಬಹುದು!, ಜನವರಿಯಿಂದ ಏನು ಬದಲು?, ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ನಿಯಮ
 summary: ₹500 ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಮೊತ್ತದ ಡಿಜಿಟಲ್ ವಹಿವಾಟುಗಳಿಗೆ SMS ಕಳುಹಿಸಬೇಕೇ ಬೇಡವೇ ಎಂಬುದನ್ನು ಬ್ಯಾಂಕುಗಳೇ ನಿರ್ಧರಿಸಬಹುದು ಎಂದು ವರದಿಯಾಗಿದೆ. ಜನವರಿಯಿಂದ ಮೊಬೈಲ್ ಸೇವೆಯ ಗುಣಮಟ್ಟದ ಹೊಸ TRAI ನಿಯಮಗಳೂ ಜಾರಿಗೆ ಬರುತ್ತಿವೆ.
 tags:
   - Bank SMS Alert Rules

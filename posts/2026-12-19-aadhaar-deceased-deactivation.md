@@ -2,10 +2,11 @@
 title: Aadhaar Update: ಮನೆಯಲ್ಲಿ ಯಾರಾದರೂ ನಿಧನರಾದರೆ ಅವರ ಆಧಾರ್ ಏನು ಮಾಡಬೇಕು? 3 ಕೋಟಿ ಆಧಾರ್ ನಿಷ್ಕ್ರಿಯ — ಮನೆಯಿಂದಲೇ ವರದಿ ಮಾಡುವ ವಿಧಾನ
 date: 2026-12-19T14:18:01.429Z
 category: news
-image: /images/2026-12-19-aadhaar-deceased-deactivation.jpg
-image_credit: ಚಿತ್ರ: Suyash.dwivedi / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-19-aadhaar-deceased-deactivation-poster.jpg
+home_image: /images/2026-12-19-aadhaar-deceased-deactivation.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Suyash.dwivedi / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg
-image_alt: ಭೋಪಾಲ್‌ನ ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರದ ಮುಂದೆ ಸರತಿಯಲ್ಲಿ ನಿಂತಿರುವ ಜನರು (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ನಿಧನರಾದವರ ಆಧಾರ್ ಏನಾಗುತ್ತದೆ?, 3 ಕೋಟಿ ಆಧಾರ್ ನಿಷ್ಕ್ರಿಯ, ಮನೆಯಿಂದಲೇ ವರದಿ ಹೇಗೆ?
 summary: ಮೃತಪಟ್ಟವರ 3 ಕೋಟಿಗೂ ಹೆಚ್ಚು ಆಧಾರ್ ಸಂಖ್ಯೆಗಳನ್ನು UIDAI ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದೆ. ಕುಟುಂಬದವರು myAadhaar ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮರಣ ವರದಿ ಮಾಡುವ ಸೌಲಭ್ಯದ ವಿವರ ಇಲ್ಲಿದೆ.
 tags:
   - Aadhaar Update

@@ -2,10 +2,11 @@
 title: Sabarimala Tirumala Rush: ಪಾಸ್ ಇಲ್ಲದಿದ್ದರೆ ಶಬರಿಮಲೆಗೆ ಪ್ರವೇಶವಿಲ್ಲ, ತಿರುಮಲದಲ್ಲಿ 48 ಗಂಟೆ ಕಾಯುವಿಕೆ! — ರಜೆಗೆ ಹೊರಟ ಭಕ್ತರು ಮೊದಲು ಇದನ್ನು ಓದಿ
 date: 2026-12-26T05:49:54.220Z
 category: news
-image: /images/2026-12-26-sabarimala-tirumala-rush-entry-rules.jpg
-image_credit: ಚಿತ್ರ: Avsnarayan / Wikimedia Commons (CC0)
+image: /images/2026-12-26-sabarimala-tirumala-rush-entry-rules-poster.jpg
+home_image: /images/2026-12-26-sabarimala-tirumala-rush-entry-rules.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Avsnarayan / Wikimedia Commons (CC0)
 image_source: https://commons.wikimedia.org/wiki/File:SabarimalaRush2010.JPG
-image_alt: ಶಬರಿಮಲೆ ಸನ್ನಿಧಾನದಲ್ಲಿ ಸೇರಿದ ಅಪಾರ ಅಯ್ಯಪ್ಪ ಭಕ್ತರು (2010ರ ಸಂಗ್ರಹ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ಹೊರಡುವ ಮುನ್ನ ಪಾಸ್ ಇದೆಯೇ?, ಶಬರಿಮಲೆ ಪ್ರವೇಶ ನಿಯಮ, ತಿರುಮಲ ಕಾಯುವ ಸಮಯ
 summary: ಶಬರಿಮಲೆಯಲ್ಲಿ ಸ್ಪಾಟ್ ಬುಕಿಂಗ್ ಬಂದ್, ಆನ್‌ಲೈನ್ ಪಾಸ್ ಇಲ್ಲದವರು ವಾಪಸ್. ತಿರುಮಲಕ್ಕೆ ಎರಡು–ಮೂರು ದಿನ ಬಿಟ್ಟು ಬನ್ನಿ ಎಂದು TTD ಮನವಿ. ಪೂರ್ಣ ವಿವರ.
 tags:
   - Sabarimala Rush

@@ -2,10 +2,11 @@
 title: Ragi MSP: ರಾಗಿಗೆ ಕ್ವಿಂಟಾಲ್‌ಗೆ ₹5,205 ಬೆಂಬಲ ಬೆಲೆ! ಕಟಾವು, ಒಣಗಿಸುವಿಕೆ, ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಈ ತಪ್ಪು ಮಾಡಬೇಡಿ
 date: 2026-12-20T04:49:24.258Z
 category: farming
-image: /images/2026-12-20-ragi-harvest-storage-msp.jpg
-image_credit: ಚಿತ್ರ: Superbmust / Wikimedia Commons (CC BY-SA 3.0)
-image_source: https://commons.wikimedia.org/wiki/File:Finger_millet_field.jpg
-image_alt: ತೆಂಗಿನ ಮರಗಳ ನಡುವೆ ಹಸಿರಾಗಿ ಬೆಳೆದ ರಾಗಿ ಹೊಲ, ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಹಳ್ಳಿಯ ಮನೆಗಳು
+image: /images/2026-12-20-ragi-harvest-storage-msp-poster.jpg
+home_image: /images/2026-12-20-ragi-harvest-storage-msp.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Sengai Podhuvan / Wikimedia Commons (CC BY-SA 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:Food_grain_finger_millet.jpg
+image_alt: ಪೋಸ್ಟರ್: ಕ್ವಿಂಟಾಲ್‌ಗೆ ₹5,205, ಕಟಾವು, ಸಂಗ್ರಹಣೆಯಲ್ಲಿ, ಈ ತಪ್ಪು ಮಾಡಬೇಡಿ
 summary: ರಾಗಿ ಕಟಾವು ಯಾವಾಗ, ಕಾಳನ್ನು ಎಷ್ಟು ಒಣಗಿಸಬೇಕು, ಹುಳ ಬಾರದಂತೆ ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು ಮತ್ತು 2026-27ರ ₹5,205 ಬೆಂಬಲ ಬೆಲೆಯಲ್ಲಿ ಮಾರಾಟಕ್ಕೆ ಏನು ಸಿದ್ಧತೆ ಬೇಕು — ಸರಳ ಮಾಹಿತಿ.
 tags:
   - Ragi MSP

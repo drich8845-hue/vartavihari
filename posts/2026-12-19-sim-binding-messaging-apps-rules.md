@@ -2,10 +2,11 @@
 title: SIM Binding: ಜನವರಿ 1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ? "ಸಿಮ್ ಬೈಂಡಿಂಗ್" ನಿಯಮ ಸಡಿಲ — ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕಾದ್ದು
 date: 2026-12-19T03:40:46.602Z
 category: tech
-image: /images/2026-12-19-sim-binding-messaging-apps-rules.jpg
-image_credit: ಚಿತ್ರ: BwDraco / Wikimedia Commons (CC BY-SA 3.0)
+image: /images/2026-12-19-sim-binding-messaging-apps-rules-poster.jpg
+home_image: /images/2026-12-19-sim-binding-messaging-apps-rules.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: BwDraco / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Nano_SIM_card_and_tray.jpg
-image_alt: ಮೊಬೈಲ್ ಫೋನ್ ಪಕ್ಕದಲ್ಲಿ ನ್ಯಾನೋ ಸಿಮ್ ಕಾರ್ಡ್ ಮತ್ತು ಸಿಮ್ ಟ್ರೇ
+image_alt: ಪೋಸ್ಟರ್: ಜ.1ರಿಂದ WhatsApp ಬಂದ್ ಆಗುತ್ತಾ?, ಸರ್ಕಾರದ ನಿಯಮ ಸಡಿಲ, ನೀವು ತಿಳಿಯಬೇಕಾದ್ದು
 summary: ಮೆಸೇಜಿಂಗ್ ಆ್ಯಪ್‌ಗಳ ಖಾತೆ ಫೋನ್‌ನಲ್ಲಿರುವ ಸಕ್ರಿಯ ಸಿಮ್‌ಗೆ ಜೋಡಣೆಯಾಗಿರಬೇಕೆಂಬ ನಿಯಮವನ್ನು ದೂರಸಂಪರ್ಕ ಇಲಾಖೆ ಸಡಿಲಿಸಿದೆ. ಜನವರಿ 1ರಂದು ಯಾರ ಖಾತೆಯೂ ತಕ್ಷಣ ಸ್ಥಗಿತವಾಗುವುದಿಲ್ಲ.
 tags:
   - SIM Binding
