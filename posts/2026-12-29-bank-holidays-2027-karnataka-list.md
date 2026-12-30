@@ -2,10 +2,11 @@
 title: Bank Holidays 2027: ಹೊಸ ವರ್ಷದಂದು ಬ್ಯಾಂಕ್ ರಜೆ ಇದೆಯೇ? ಕರ್ನಾಟಕಕ್ಕೆ RBI ಪಟ್ಟಿಯಲ್ಲಿ 21 ದಿನ! — ಸಂಕ್ರಾಂತಿಯಿಂದ ಕ್ರಿಸ್‌ಮಸ್‌ವರೆಗೆ ಪೂರ್ಣ ಪಟ್ಟಿ
 date: 2026-12-29T05:33:32.936Z
 category: news
-image: /images/2026-12-29-bank-holidays-2027-karnataka-list.jpg
-image_credit: ಚಿತ್ರ: Rajaramraok / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-29-bank-holidays-2027-karnataka-list-poster.jpg
+home_image: /images/2026-12-29-bank-holidays-2027-karnataka-list.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Rajaramraok / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Karnataka_Bank_Limited_branch.jpg
-image_alt: ಕರ್ಣಾಟಕ ಬ್ಯಾಂಕ್‌ನ ಶಾಖೆಯೊಂದರ ಮುಂಭಾಗ (2024)
+image_alt: ಪೋಸ್ಟರ್: ಕರ್ನಾಟಕಕ್ಕೆ 21 ದಿನ ರಜೆ!, ಜನವರಿ 1ಕ್ಕೆ ರಜೆ ಇದೆಯೇ?, RBI ಪೂರ್ಣ ಪಟ್ಟಿ
 summary: 2027ರಲ್ಲಿ ಕರ್ನಾಟಕದಲ್ಲಿ ಬ್ಯಾಂಕ್‌ಗಳು ಯಾವ ದಿನ ಮುಚ್ಚಿರುತ್ತವೆ? RBI ಬೆಂಗಳೂರು ಕಚೇರಿಯ 21 ದಿನಗಳ ಪಟ್ಟಿ, ಎರಡು-ನಾಲ್ಕನೇ ಶನಿವಾರಗಳು ಮತ್ತು ಸತತ ರಜೆಗಳ ವಿವರ.
 tags:
   - Bank Holidays 2027

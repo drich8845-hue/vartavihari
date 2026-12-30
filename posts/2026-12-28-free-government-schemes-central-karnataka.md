@@ -2,10 +2,11 @@
 title: Free Government Schemes: ಉಚಿತ ಅಕ್ಕಿ, ಬಸ್ ಪ್ರಯಾಣ, ವಿದ್ಯುತ್, ₹5 ಲಕ್ಷದ ಚಿಕಿತ್ಸೆ! ನಿಮ್ಮ ಮನೆಗೆ ಯಾವುದು ಸಿಗುತ್ತದೆ? — ಕೇಂದ್ರ, ಕರ್ನಾಟಕದ 8 ಯೋಜನೆಗಳ ಪಟ್ಟಿ
 date: 2026-12-28T05:11:18.283Z
 category: news
-image: /images/2026-12-28-free-government-schemes-central-karnataka.jpg
-image_credit: ಚಿತ್ರ: WikicommonsRTC / Wikimedia Commons (Public domain)
+image: /images/2026-12-28-free-government-schemes-central-karnataka-poster.jpg
+home_image: /images/2026-12-28-free-government-schemes-central-karnataka.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: WikicommonsRTC / Wikimedia Commons (Public domain)
 image_source: https://commons.wikimedia.org/wiki/File:Dharwar_(KSRTC)_central_bus_terminal_on_15_December_2022.jpg
-image_alt: ಸಂಜೆ ವೇಳೆ ಧಾರವಾಡದ ಕೇಂದ್ರ ಬಸ್ ನಿಲ್ದಾಣ
+image_alt: ಪೋಸ್ಟರ್: 8 ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು, ಅಕ್ಕಿ · ಬಸ್ · ವಿದ್ಯುತ್ · ಚಿಕಿತ್ಸೆ, ನಿಮಗೆ ಯಾವುದು ಸಿಗುತ್ತದೆ?
 summary: ಉಚಿತ ಅಕ್ಕಿ, ಗ್ಯಾಸ್ ಸಂಪರ್ಕ, ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ, ಬಸ್ ಪ್ರಯಾಣ, ವಿದ್ಯುತ್, ತಿಂಗಳ ನೆರವು: ಕೇಂದ್ರ ಮತ್ತು ಕರ್ನಾಟಕದ 8 ಯೋಜನೆಗಳಿಗೆ ಯಾರು ಅರ್ಹರು, ಅರ್ಜಿ ಎಲ್ಲಿ?
 tags:
   - Free Government Schemes

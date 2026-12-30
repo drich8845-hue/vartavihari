@@ -3,10 +3,11 @@ title: UPI Failed Payment Refund: ಹಣ ಕಟ್ ಆಯಿತು, ಪಾವತ
 date: 2026-12-26T06:13:14.606Z
 category: news
 lead_until: 2026-12-28
-image: /images/2026-12-26-upi-failed-payment-refund-100-per-day-rbi.jpg
-image_credit: ಚಿತ್ರ: SHVETS production / Pexels
+image: /images/2026-12-26-upi-failed-payment-refund-100-per-day-rbi-poster.jpg
+home_image: /images/2026-12-26-upi-failed-payment-refund-100-per-day-rbi.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: SHVETS production / Pexels
 image_source: https://www.pexels.com/photo/hand-with-cellphone-over-payment-terminal-7561698/
-image_alt: ಪಾವತಿ ಯಂತ್ರದ ಮೇಲೆ ಮೊಬೈಲ್ ಹಿಡಿದು ಹಣ ಪಾವತಿಸುತ್ತಿರುವ ಕೈ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ಹಣ ಬಂದಿಲ್ಲವೇ? ದಿನಕ್ಕೆ ₹100, ಗಡುವು ಮೀರಿದರೆ ಪರಿಹಾರ, ದೂರು ನೀಡುವುದು ಹೇಗೆ?
 summary: UPI, ATM, ಕಾರ್ಡ್ ವ್ಯವಹಾರ ವಿಫಲವಾಗಿ ಹಣ ಗಡುವಿನೊಳಗೆ ವಾಪಸ್ ಬರದಿದ್ದರೆ ದಿನಕ್ಕೆ ₹100 ಪರಿಹಾರ. ಯಾವುದಕ್ಕೆ ಎಷ್ಟು ದಿನ, ಸಿಗದಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?
 tags:
   - UPI Failed Payment Refund

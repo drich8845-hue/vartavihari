@@ -3,10 +3,11 @@ title: Kuvempu Jayanti 2026: “ಪ್ರತಿ ಮಗುವೂ ಹುಟ್ಟ�
 date: 2026-12-28T05:12:36.644Z
 category: culture
 featured_until: 2026-12-29
-image: /images/2026-12-25-kuvempu-jayanti-vishwamanava-dinacharane.jpg
-image_credit: ಚಿತ್ರ: Vivek Urs / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-28-kuvempu-jayanti-vishwamanava-dinacharane-poster.jpg
+home_image: /images/2026-12-25-kuvempu-jayanti-vishwamanava-dinacharane.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Vivek Urs / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Kuvempu%27s_House_In_Kuppalli.jpg
-image_alt: ಕಾಡಿನ ನಡುವೆ ಹೆಂಚಿನ ಮಾಡಿನ ಕುಪ್ಪಳಿಯ ಕವಿಮನೆ
+image_alt: ಪೋಸ್ಟರ್: ಪ್ರತಿ ಮಗುವೂ ವಿಶ್ವಮಾನವ, ಪಂಚಮಂತ್ರ ಎಂದರೇನು?, ಕುಪ್ಪಳಿ ಕವಿಮನೆ ನೋಟ
 summary: ಡಿಸೆಂಬರ್ 29 ರಾಷ್ಟ್ರಕವಿ ಕುವೆಂಪು ಅವರ 122ನೇ ಜನ್ಮದಿನ. ವಿಶ್ವಮಾನವ ಸಂದೇಶದ ಐದು ಮಂತ್ರಗಳು, ಕವಿಯ ಬದುಕು ಮತ್ತು ಕುಪ್ಪಳಿಗೆ ಭೇಟಿ ನೀಡುವ ಮಾಹಿತಿ ಇಲ್ಲಿದೆ.
 tags:
   - Kuvempu Jayanti 2026

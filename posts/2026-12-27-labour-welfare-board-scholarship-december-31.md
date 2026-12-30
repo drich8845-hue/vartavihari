@@ -3,10 +3,11 @@ title: Labour Welfare Board Scholarship: ಖಾಸಗಿ ಕಂಪನಿ, ಅಂ
 date: 2026-12-27T04:45:01.213Z
 featured_until: 2026-12-27
 category: news
-image: /images/2026-12-27-labour-welfare-board-scholarship-december-31.jpg
-image_credit: ಚಿತ್ರ: Mak2407 / Wikimedia Commons (CC BY-SA 3.0)
+image: /images/2026-12-27-labour-welfare-board-scholarship-december-31-poster.jpg
+home_image: /images/2026-12-27-labour-welfare-board-scholarship-december-31.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Mak2407 / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Drawing_MECH.JPG
-image_alt: ಇಂಜಿನಿಯರಿಂಗ್ ಡ್ರಾಯಿಂಗ್ ಬಿಡಿಸುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: ವಿದ್ಯಾರ್ಥಿ ನೆರವು ₹20,000ವರೆಗೆ, ಡಿ.31 ಕೊನೆಯ ದಿನ, ಯಾರು ಅರ್ಹರು? ಅರ್ಜಿ ಹೇಗೆ?
 summary: ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿಯ 2026-27ರ ಶೈಕ್ಷಣಿಕ ಪ್ರೋತ್ಸಾಹ ಧನಕ್ಕೆ ಡಿಸೆಂಬರ್ 31ರವರೆಗೆ ಅರ್ಜಿ. 8ನೇ ತರಗತಿಯಿಂದ ಇಂಜಿನಿಯರಿಂಗ್‌ವರೆಗೆ ಯಾರಿಗೆ ಎಷ್ಟು ಸಿಗುತ್ತದೆ ಎಂಬ ವಿವರ ಇಲ್ಲಿದೆ.
 tags:
   - Labour Welfare Board Scholarship

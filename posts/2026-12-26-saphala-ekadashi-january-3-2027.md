@@ -2,10 +2,11 @@
 title: Saphala Ekadashi 2027: ಹೊಸ ವರ್ಷದ ಮೊದಲ ಏಕಾದಶಿ ಜನವರಿ 3ಕ್ಕೆ! ಬೆಂಗಳೂರಿನಲ್ಲಿ ಪಾರಣೆ ಸಮಯ ಎಷ್ಟು? — ತಿಥಿ, ಆಚರಣೆ, ಲುಂಪಕನ ಕಥೆ
 date: 2026-12-26T05:22:36.682Z
 category: astrology
-image: /images/2026-12-26-saphala-ekadashi-january-3-2027.jpg
-image_credit: ಚಿತ್ರ: Quietsong / Wikimedia Commons (CC BY-SA 3.0)
+image: /images/2026-12-26-saphala-ekadashi-january-3-2027-poster.jpg
+home_image: /images/2026-12-26-saphala-ekadashi-january-3-2027.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Quietsong / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Vishnu_sculpture,Somnathpur,_Karnataka.jpg
-image_alt: ಸೋಮನಾಥಪುರದ ದೇವಾಲಯದಲ್ಲಿರುವ ವಿಷ್ಣುವಿನ ಶಿಲ್ಪ
+image_alt: ಪೋಸ್ಟರ್: ಸಫಲಾ ಏಕಾದಶಿ, ಪಾರಣೆ: ಜ.4, 6:43–8:59, ತಿಥಿ, ಆಚರಣೆ, ಕಥೆ
 summary: 2027ರ ಮೊದಲ ಏಕಾದಶಿ ಜನವರಿ 3, ಭಾನುವಾರ. ಬೆಂಗಳೂರಿಗೆ ಪಾರಣೆ ಸಮಯ ಜ.4ರ ಬೆಳಿಗ್ಗೆ 6:43ರಿಂದ 8:59. ತಿಥಿ, ಆಹಾರ ಕ್ರಮ ಮತ್ತು ಕಥೆ ಇಲ್ಲಿದೆ.
 tags:
   - Saphala Ekadashi 2027

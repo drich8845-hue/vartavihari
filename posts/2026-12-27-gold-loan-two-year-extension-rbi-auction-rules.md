@@ -3,10 +3,11 @@ title: Gold Loan: ಅಡವಿಟ್ಟ ಚಿನ್ನ ಹರಾಜಿಗೆ �
 date: 2026-12-27T04:45:03.417Z
 featured_until: 2026-12-27
 category: news
-image: /images/2026-12-27-gold-loan-two-year-extension-rbi-auction-rules.jpg
-image_credit: ಚಿತ್ರ: Bhaskaranaidu / Wikimedia Commons (CC BY-SA 3.0)
+image: /images/2026-12-27-gold-loan-two-year-extension-rbi-auction-rules-poster.jpg
+home_image: /images/2026-12-27-gold-loan-two-year-extension-rbi-auction-rules.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Bhaskaranaidu / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:A_beautiful_big_chain_with_locket.JPG
-image_alt: ಕೆಂಪು ಹರಳಿನ ಪದಕವಿರುವ ಚಿನ್ನದ ಸರ
+image_alt: ಪೋಸ್ಟರ್: ಅಡವಿಟ್ಟ ಚಿನ್ನ ಹರಾಜಾಗುತ್ತಾ?, 2 ವರ್ಷ ಸಮಯ: ಪ್ರಸ್ತಾವ ಮಾತ್ರ, ನಿಮ್ಮ ಹಕ್ಕುಗಳೇನು?
 summary: ಚಿನ್ನದ ಬೆಲೆ ಇಳಿದಿದ್ದರಿಂದ ಸಾಲಗಾರರಿಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕಟ್ಟುವಂತೆ ಕರೆ ಬರುತ್ತಿದೆ. ಅವಧಿ ವಿಸ್ತರಣೆ ಇನ್ನೂ ಪ್ರಸ್ತಾವ ಮಾತ್ರ. ಹರಾಜಿಗೆ ಮುನ್ನ RBI ನಿಯಮ ಏನು ಹೇಳುತ್ತದೆ?
 tags:
   - Gold Loan

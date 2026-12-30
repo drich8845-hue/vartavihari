@@ -2,10 +2,11 @@
 title: Atal Pension Yojana: 60ರ ನಂತರ ತಿಂಗಳಿಗೆ ₹5,000 ಪಿಂಚಣಿ ಬೇಕೇ? 18ರಲ್ಲಿ ಸೇರಿದರೆ ಕಂತು ₹210, 40ರಲ್ಲಿ ₹1,454! — ಯಾರು ಅರ್ಹರು, ಅರ್ಜಿ ಹೇಗೆ?
 date: 2026-12-28T05:04:04.234Z
 category: news
-image: /images/2026-12-28-atal-pension-yojana-10-crore-how-to-apply.jpg
-image_credit: ಚಿತ್ರ: Kalakki at Malayalam Wikipedia / Wikimedia Commons (CC BY-SA 2.5)
+image: /images/2026-12-28-atal-pension-yojana-10-crore-how-to-apply-poster.jpg
+home_image: /images/2026-12-28-atal-pension-yojana-10-crore-how-to-apply.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Kalakki at Malayalam Wikipedia / Wikimedia Commons (CC BY-SA 2.5)
 image_source: https://commons.wikimedia.org/wiki/File:2_GPO_Bangalooru.JPG
-image_alt: ಬೆಂಗಳೂರಿನ ಪ್ರಧಾನ ಅಂಚೆ ಕಚೇರಿ ಕಟ್ಟಡ
+image_alt: ಪೋಸ್ಟರ್: 60ರ ನಂತರ ₹5,000 ಪಿಂಚಣಿ, 18ರಲ್ಲಿ ಸೇರಿದರೆ ₹210, 40ರಲ್ಲಿ ಸೇರಿದರೆ ₹1,454
 summary: ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆಯ ನೋಂದಣಿ 10 ಕೋಟಿ ದಾಟಿದೆ. ವಯಸ್ಸಿಗೆ ತಕ್ಕಂತೆ ಕಂತು ಎಷ್ಟು, ಯಾರು ಸೇರುವಂತಿಲ್ಲ, ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ಹೇಗೆ ಎಂಬ ವಿವರ ಇಲ್ಲಿದೆ.
 tags:
   - Atal Pension Yojana

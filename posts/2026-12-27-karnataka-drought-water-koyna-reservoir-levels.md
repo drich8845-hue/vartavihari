@@ -3,10 +3,11 @@ title: Karnataka Drought: 226 ತಾಲ್ಲೂಕುಗಳಲ್ಲಿ ಬರ,
 date: 2026-12-27T04:45:02.312Z
 featured_until: 2026-12-27
 category: news
-image: /images/2026-12-27-karnataka-drought-water-koyna-reservoir-levels.jpg
-image_credit: ಚಿತ್ರ: Prasanth Kanna / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-27-karnataka-drought-water-koyna-reservoir-levels-poster.jpg
+home_image: /images/2026-12-27-karnataka-drought-water-koyna-reservoir-levels.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Prasanth Kanna / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Dried_river_in_India.jpg
-image_alt: ನೀರಿಲ್ಲದೆ ಒಣಗಿದ ನದಿಯ ಪಾತ್ರ (ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ)
+image_alt: ಪೋಸ್ಟರ್: 226 ತಾಲ್ಲೂಕು ಬರಪೀಡಿತ, ಬರುತ್ತಾ 8 TMC ನೀರು?, ಜಲಾಶಯಗಳ ಸ್ಥಿತಿ ಏನು?
 summary: ಬೆಳಗಾವಿ, ವಿಜಯಪುರ, ಕಲಬುರಗಿಗೆ ಕುಡಿಯುವ ನೀರಿಗಾಗಿ 8 TMC ನೀರು ಬಿಡುವಂತೆ ಕರ್ನಾಟಕ ಕೇಳಿದೆ. ತಕ್ಷಣ ಸಾಧ್ಯವಿಲ್ಲ ಎಂದಿದೆ ಮಹಾರಾಷ್ಟ್ರ. ರಾಜ್ಯದ ಅಂತರ್ಜಲವೂ ಕುಸಿದಿದೆ.
 tags:
   - Karnataka Drought

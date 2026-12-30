@@ -2,10 +2,11 @@
 title: Tur MSP 2026-27: ತೊಗರಿಗೆ ಕ್ವಿಂಟಾಲ್‌ಗೆ ₹8,450 ಬೆಂಬಲ ಬೆಲೆ! ಕೊಯ್ಲು, ಒಣಗಿಸುವಿಕೆ, ಹುಳು ತಡೆ — ಮಾರುವ ಮುನ್ನ ರೈತರು ತಿಳಿಯಬೇಕಾದದ್ದು
 date: 2026-12-29T05:33:32.860Z
 category: farming
-image: /images/2026-12-29-tur-msp-harvest-storage-karnataka.jpg
-image_credit: ಚಿತ್ರ: Naveenr9481 / Wikimedia Commons (CC BY-SA 4.0)
-image_source: https://commons.wikimedia.org/wiki/File:Toor_dal.jpg
-image_alt: ಕೊಯ್ದ ತೊಗರಿ ಗಿಡಗಳನ್ನು ಬಿಸಿಲಿಗೆ ಜೋಡಿಸಿಟ್ಟಿರುವುದು
+image: /images/2026-12-29-tur-msp-harvest-storage-karnataka-poster.jpg
+home_image: /images/2026-12-29-tur-msp-harvest-storage-karnataka.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Wibowo Djatmiko ( Wie146 ) / Wikimedia Commons (CC BY-SA 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:Cajanus_caja_080716-1078_ayot.jpg
+image_alt: ಪೋಸ್ಟರ್: ಕ್ವಿಂಟಾಲ್‌ಗೆ ₹8,450, ಕಳೆದ ವರ್ಷಕ್ಕಿಂತ ₹450 ಹೆಚ್ಚು, ಮಾರುವ ಮುನ್ನ ಇದು ತಿಳಿಯಿರಿ
 summary: ಈ ಹಂಗಾಮಿಗೆ ತೊಗರಿ ಬೆಂಬಲ ಬೆಲೆ ₹450 ಏರಿ ₹8,450 ಆಗಿದೆ. ಯಾವಾಗ ಕೊಯ್ಯಬೇಕು, ಎಷ್ಟು ಒಣಗಿಸಬೇಕು, ಕಾಳು ಹುಳು ತಡೆಯುವುದು ಹೇಗೆ, ಸರ್ಕಾರಿ ಖರೀದಿಗೆ ಯಾವ ತಯಾರಿ ಬೇಕು?
 tags:
   - Tur MSP

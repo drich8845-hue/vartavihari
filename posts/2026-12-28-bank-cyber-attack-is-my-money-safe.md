@@ -3,10 +3,10 @@ title: Bank Cyber Attack: ಎರಡು ವಾರದಲ್ಲಿ ಕನಿಷ್�
 date: 2026-12-28T05:04:04.239Z
 featured_until: 2026-12-29
 category: news
-image: /images/2026-12-28-bank-cyber-attack-is-my-money-safe.jpg
-image_credit: ಚಿತ್ರ: Gauravyawalkar.2012 / Wikimedia Commons (CC BY-SA 3.0)
-image_source: https://commons.wikimedia.org/wiki/File:Bank_of_maharastra_lokamandgal.JPG
-image_alt: ಪುಣೆಯ ಶಿವಾಜಿನಗರದಲ್ಲಿರುವ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ಕಟ್ಟಡ
+image: /images/2026-12-28-bank-cyber-attack-is-my-money-safe-poster.jpg
+home_image: /images/2026-12-28-bank-cyber-attack-is-my-money-safe.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ
+image_alt: ಪೋಸ್ಟರ್: ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವೇ?, 2 ವಾರ, ಕನಿಷ್ಠ 7 ಬ್ಯಾಂಕ್‌ಗಳು, ಗ್ರಾಹಕರು ಈಗ ಏನು ಮಾಡಬೇಕು?
 summary: ಆಕ್ಸಿಸ್, ಸಾರಸ್ವತ್, ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಸೇರಿ ಕನಿಷ್ಠ ಏಳು ಬ್ಯಾಂಕ್‌ಗಳು ಡಿ.14ರಿಂದ ಸೈಬರ್ ಘಟನೆ ವರದಿ ಮಾಡಿವೆ. ಯಾವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಏನಾಯಿತು, ಗ್ರಾಹಕರು ಈಗ ಏನು ಮಾಡಬೇಕು?
 tags:
   - Bank Cyber Attack

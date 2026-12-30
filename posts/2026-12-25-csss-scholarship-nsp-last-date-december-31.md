@@ -2,10 +2,11 @@
 title: CSSS Scholarship 2026-27: ಪಿಯುಸಿಯಲ್ಲಿ ಒಳ್ಳೆಯ ಅಂಕ ಬಂದಿದೆಯೇ? ವರ್ಷಕ್ಕೆ ₹12,000 ಕೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿವೇತನ, ಡಿ.31 ಕೊನೆಯ ದಿನ! — ಅರ್ಹತೆ, NSP ಅರ್ಜಿ ಹೇಗೆ?
 date: 2026-12-25T05:45:26.370Z
 category: news
-image: /images/2026-12-25-csss-scholarship-nsp-last-date-december-31.jpg
-image_credit: ಚಿತ್ರ: Rkkrupa / Wikimedia Commons (CC BY-SA 3.0)
+image: /images/2026-12-25-csss-scholarship-nsp-last-date-december-31-poster.jpg
+home_image: /images/2026-12-25-csss-scholarship-nsp-last-date-december-31.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Rkkrupa / Wikimedia Commons (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Maharaja%27s_College,_Mysore_University.jpg
-image_alt: ಮೈಸೂರಿನ ಮಹಾರಾಜ ಕಾಲೇಜಿನ ಹಳೆಯ ಕಟ್ಟಡ ಮತ್ತು ಮುಂದಿನ ಉದ್ಯಾನ
+image_alt: ಪೋಸ್ಟರ್: ವರ್ಷಕ್ಕೆ ₹12,000, ಪಿಯುಸಿಯಲ್ಲಿ ಒಳ್ಳೆಯ ಅಂಕ?, ಡಿ.31 ಕೊನೆಯ ದಿನ
 summary: ಪದವಿ ಓದುತ್ತಿರುವ ಪ್ರತಿಭಾವಂತರಿಗೆ ಕೇಂದ್ರದ PM-USP CSSS ವಿದ್ಯಾರ್ಥಿವೇತನ. ಯಾರು ಅರ್ಹರು, ಎಷ್ಟು ಹಣ, ಯಾವ ದಾಖಲೆ ಬೇಕು, ಡಿ.31ರೊಳಗೆ ಅರ್ಜಿ ಹಾಕುವುದು ಹೇಗೆ?
 tags:
   - CSSS Scholarship 2026-27
