@@ -1,22 +1,22 @@
 {
   "gold": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "gold24": {
-      "now": 124505,
-      "prev": 124745
+      "now": 122846,
+      "prev": 124505
     },
     "gold22": {
-      "now": 114047,
-      "prev": 114266
+      "now": 112527,
+      "prev": 114047
     },
     "silver": {
-      "now": 148028,
-      "prev": 146864
+      "now": 144230,
+      "prev": 148028
     },
     "session": "PM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2026-12-29T20:47:02.676Z"
+    "fetched_at": "2026-12-30T15:09:44.489Z"
   },
   "areca": {
     "rows": [
@@ -28,9 +28,9 @@
       },
       {
         "name": "ಚನ್ನಗಿರಿ — ರಾಶಿ",
-        "date": "2026-12-24",
-        "price": 39883,
-        "prev": 42714
+        "date": "2026-12-28",
+        "price": 41407,
+        "prev": 39883
       },
       {
         "name": "ಶಿರಸಿ — ಚಾಲಿ",
@@ -47,6 +47,6 @@
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2026-12-30T07:02:12.456Z"
+    "fetched_at": "2026-12-30T15:09:46.682Z"
   }
 }
