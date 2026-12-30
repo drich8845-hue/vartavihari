@@ -2,10 +2,10 @@
 title: Kodi Shree Prediction 2027: ಸಂಕ್ರಾಂತಿ ಬಳಿಕ ಮಳೆ, ಯುಗಾದಿ ನಂತರ ಉತ್ತಮ ಬೆಳೆ! ಕೋಡಿಶ್ರೀ ಭವಿಷ್ಯ ಏನು, ವಿಜ್ಞಾನ ಏನು ಹೇಳುತ್ತದೆ?
 date: 2026-12-30T00:05:00+05:30
 category: news
-image: /images/2026-12-30-kodi-shree-prediction-2027.jpg
-image_credit: ಚಿತ್ರ: Nanditha Gogate, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)
+image: /images/2026-12-30-kodi-shree-prediction-2027-poster.jpg
+image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Nanditha Gogate, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Bullock_ploughing_sowing_groundnut_blackeyed_peas_Raichur_Karnataka_India.jp.jpg
-image_alt: ರಾಯಚೂರು ಜಿಲ್ಲೆಯ ಹೊಲದಲ್ಲಿ ಎತ್ತುಗಳಿಂದ ಬಿತ್ತನೆ ಮಾಡುತ್ತಿರುವ ರೈತರು
+image_alt: ಕೋಡಿಶ್ರೀ ಭವಿಷ್ಯ 2027 ಪೋಸ್ಟರ್: ಸಂಕ್ರಾಂತಿ ಬಳಿಕ ಮಳೆ, ಯುಗಾದಿ ನಂತರ ಉತ್ತಮ ಬೆಳೆ, ನಗರಗಳಲ್ಲಿ ಭೂಕಂಪದ ಭೀತಿ
 summary: ಸಂಕ್ರಾಂತಿ ಬಳಿಕ ಮಳೆ, ಯುಗಾದಿ ನಂತರ ಉತ್ತಮ ಬೆಳೆ, ನಗರಗಳಲ್ಲಿ ಭೂಕಂಪ: ಕೋಡಿಮಠದ ಶ್ರೀಗಳು ಸೊರಬದಲ್ಲಿ ಹೇಳಿದ್ದೇನು? ಹಿಂದಿನ ಮಾತು ಎಷ್ಟು ನಿಜವಾಯಿತು, ಹವಾಮಾನ ಇಲಾಖೆ ಏನೆನ್ನುತ್ತದೆ?
 tags:
   - Kodi Shree Prediction 2027
