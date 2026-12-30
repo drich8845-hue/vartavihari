@@ -73,6 +73,6 @@ sources:
 
 <figure class="inline-fig"><img src="/images/2026-12-30-monsoon-2027-imd-el-nino-forecast-3.jpg" alt="ಹೊಲದ ಮಧ್ಯೆ ನಿಲ್ಲಿಸಿರುವ ತುಂತುರು ನೀರಾವರಿ ಸಾಧನ" loading="lazy" decoding="async"><figcaption>ರಾಯಚೂರಿನ ಹೊಲದಲ್ಲಿ ತುಂತುರು ನೀರಾವರಿ ಸಾಧನ (2025). <a href="https://commons.wikimedia.org/wiki/File:Sprinkler_head_in_a_cultivated_field_in_Raichur.jpg" target="_blank" rel="nofollow noopener">ಚಿತ್ರ: User: Vraj Acharya, WELL Labs / Wikimedia Commons (CC BY-SA 4.0)</a></figcaption></figure>
 
-ಹಿಂಗಾರು ಬೆಳೆ ಇದ್ದು ವಿಮೆ ಮಾಡಿಸದಿದ್ದರೆ, ಹಲವು ಬೆಳೆಗಳಿಗೆ **ನಾಳೆ, ಡಿಸೆಂಬರ್ 31 ಕೊನೆಯ ದಿನ**: [ಬೆಳೆ ವಿಮೆ ವಿವರ](/posts/rabi-crop-insurance-last-date-december-31/).
+ಹಿಂಗಾರು ಬೆಳೆ ಇದ್ದು ವಿಮೆ ಮಾಡಿಸದಿದ್ದರೆ, ಹಲವು ಬೆಳೆಗಳಿಗೆ **ಡಿಸೆಂಬರ್ 31 ಕೊನೆಯ ದಿನ**: [ಬೆಳೆ ವಿಮೆ ವಿವರ](/posts/rabi-crop-insurance-last-date-december-31/).
 
 *ಮಣ್ಣು ಮತ್ತು ನೀರಿನ ಲಭ್ಯತೆ ಊರಿಂದ ಊರಿಗೆ ಬೇರೆ. ಯಾವುದೇ ಕ್ರಮಕ್ಕೆ ಮುನ್ನ ನಿಮ್ಮ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ (KVK) ಸಲಹೆ ಪಡೆಯಿರಿ. ಹವಾಮಾನದ ಅಧಿಕೃತ ಮಾಹಿತಿಗೆ mausam.imd.gov.in ನೋಡಿ.*
