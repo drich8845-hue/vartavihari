@@ -396,6 +396,7 @@ function layout({ title, description, url, image, body, type = "website", jsonld
 <style>${CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 ${ANALYTICS}
+${site.adsenseId ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${site.adsenseId}" crossorigin="anonymous"></script>` : ""}
 </head>
 <body class="${bodyClass}">
 <div class="topbar">
@@ -714,6 +715,7 @@ function build() {
   // Google News sitemap: only stories from the last two days are allowed in it.
   const fresh = posts.filter((p) => !isRashi(p) && Date.now() - p.date.getTime() < 2 * 86400000);
   write("news-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">${fresh.map((p) => `<url><loc>${site.url}${p.url}</loc><news:news><news:publication><news:name>${esc(site.title)}</news:name><news:language>${site.lang}</news:language></news:publication><news:publication_date>${p.date.toISOString()}</news:publication_date><news:title>${esc(p.title)}</news:title></news:news></url>`).join("")}</urlset>`);
+  if (site.adsenseId) write("ads.txt", `google.com, ${site.adsenseId}, DIRECT, f08c47fec0942fa0\n`);
   write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/news-sitemap.xml\n`);
   // Web server settings for Hostinger (Apache): HTTPS, 404 page, caching
   fs.copyFileSync(path.join(ROOT, "htaccess.txt"), path.join(OUT, ".htaccess"));

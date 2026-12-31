@@ -10,6 +10,7 @@ module.exports = {
   lang: "kn",
   postsPerPage: 12,
   gaId: "G-ZX4WHWQ13S", // Google Analytics 4 Measurement ID; set to "" to switch analytics off
+  adsenseId: "pub-9402441123545817", // Google AdSense publisher ID; set to "" to remove the ad code and ads.txt
   categories: [
     { slug: "news", name: "ಸುದ್ದಿ", desc: "ಭಾರತ ಮತ್ತು ಜಗತ್ತಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು", color: "#b3261e" },
     { slug: "tech", name: "ತಂತ್ರಜ್ಞಾನ", desc: "ಗ್ಯಾಜೆಟ್, ಆ್ಯಪ್, AI ಮತ್ತು ಸ್ಟಾರ್ಟಪ್", color: "#0b57d0" },
