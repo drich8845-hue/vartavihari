@@ -2,6 +2,7 @@
 title: Post Office FD Interest Rate 2027: ₹1 ಲಕ್ಷ ಇಟ್ಟರೆ ವರ್ಷಕ್ಕೆ ಎಷ್ಟು ಬಡ್ಡಿ? ಮಾರ್ಚ್ 31ರವರೆಗೆ ದರ ಬದಲಿಲ್ಲ — FD, MIS, ಹಿರಿಯರ ಯೋಜನೆ, PPF ಪೂರ್ಣ ಪಟ್ಟಿ
 date: 2027-01-01T05:17:44.584Z
 category: news
+featured_until: 2027-01-02
 image: /images/2027-01-01-post-office-fd-interest-rate-january-march-2027-poster.jpg
 home_image: /images/2027-01-01-post-office-fd-interest-rate-january-march-2027.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Kiran Gopi at Malayalam Wikipedia / Wikimedia Commons (CC BY-SA 3.0)

@@ -1,7 +1,6 @@
 ---
 title: Ugadi 2027: ಜನವರಿ 1 ಕ್ಯಾಲೆಂಡರ್‌ನ ಹೊಸ ವರ್ಷ, ನಮ್ಮ ಯುಗಾದಿ ಏಪ್ರಿಲ್ 7ಕ್ಕೆ! ‘ಪ್ಲವಂಗ’ ಸಂವತ್ಸರ, ಬೇವು-ಬೆಲ್ಲದ ಅರ್ಥ ಗೊತ್ತೇ?
 date: 2026-12-31T06:08:57.073Z
-featured_until: 2027-01-01
 category: culture
 image: /images/2026-12-31-ugadi-2027-hindu-new-year-poster.jpg
 home_image: /images/2026-12-31-ugadi-2027-hindu-new-year.jpg

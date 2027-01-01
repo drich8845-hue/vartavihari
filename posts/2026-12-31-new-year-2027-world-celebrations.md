@@ -1,7 +1,6 @@
 ---
 title: New Year 2027 World: ಮಧ್ಯಾಹ್ನ 3.30ಕ್ಕೇ ಅಲ್ಲಿ ಹೊಸ ವರ್ಷ! ಸಿಡ್ನಿ, ದುಬೈ, ಲಂಡನ್, ನ್ಯೂಯಾರ್ಕ್‌ಗೆ 2027 ಯಾವಾಗ? — ಭಾರತದ ಸಮಯದಲ್ಲಿ ಪೂರ್ಣ ಪಟ್ಟಿ
 date: 2026-12-31T06:08:58.205Z
-featured_until: 2027-01-01
 category: news
 image: /images/2026-12-31-new-year-2027-world-celebrations-poster.jpg
 home_image: /images/2026-12-31-new-year-2027-world-celebrations.jpg

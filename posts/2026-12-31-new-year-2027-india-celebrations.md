@@ -1,7 +1,6 @@
 ---
 title: New Year 2027 India: ನಾಲ್ಕು ನಗರಗಳಲ್ಲೇ 77,000 ಸಿಬ್ಬಂದಿ ಕಾವಲು! ದೆಹಲಿ, ಮುಂಬೈ, ಚೆನ್ನೈ, ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ಹೊಸ ವರ್ಷದ ನಿಯಮ ಏನು?
 date: 2026-12-31T06:08:59.336Z
-featured_until: 2027-01-01
 category: news
 image: /images/2026-12-31-new-year-2027-india-celebrations-poster.jpg
 home_image: /images/2026-12-31-new-year-2027-india-celebrations.jpg

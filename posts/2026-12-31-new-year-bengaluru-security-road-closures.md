@@ -1,7 +1,6 @@
 ---
 title: New Year 2027 Bengaluru: ರಾತ್ರಿ 11ರಿಂದ ಎಲ್ಲ ಫ್ಲೈಓವರ್ ಬಂದ್! 20,000 ಪೊಲೀಸರು, AI ಕ್ಯಾಮೆರಾ, 41 ಡ್ರೋನ್ — ಯಾವ ರಸ್ತೆ ಮುಚ್ಚಿದೆ, ಭದ್ರತೆ ಹೇಗಿದೆ?
 date: 2026-12-31T06:09:00.474Z
-featured_until: 2027-01-01
 category: news
 image: /images/2026-12-31-new-year-bengaluru-security-road-closures-poster.jpg
 home_image: /images/2026-12-31-new-year-bengaluru-security-road-closures.jpg

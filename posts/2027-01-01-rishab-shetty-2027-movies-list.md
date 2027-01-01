@@ -2,6 +2,7 @@
 title: Rishab Shetty 2027 Movies: ‘ಕಾಂತಾರ 2’ ಈ ವರ್ಷ ಬರುತ್ತಾ? ಹನುಮಂತನಿಂದ ಶಿವಾಜಿವರೆಗೆ ರಿಷಬ್ ಶೆಟ್ಟಿ ಕೈಯಲ್ಲಿರುವ 4 ಚಿತ್ರಗಳು — ಯಾವುದು ಯಾವ ಹಂತದಲ್ಲಿದೆ?
 date: 2027-01-01T05:32:33.904Z
 category: entertainment
+featured_until: 2027-01-01
 image: /images/2027-01-01-rishab-shetty-2027-movies-list-poster.jpg
 home_image: /images/2027-01-01-rishab-shetty-2027-movies-list.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Narendra Modi / Wikimedia Commons (CC BY 3.0)

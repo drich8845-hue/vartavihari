@@ -2,6 +2,7 @@
 title: AI Tools Ban: ChatGPT ಬಳಸಿದರೆ ಕಾನೂನುಬಾಹಿರವೇ? ಲೋಕಸಭೆಯಲ್ಲಿ ಸರ್ಕಾರ ಹೇಳಿದ್ದೇನು — ಯಾರಿಗೆ ಎಚ್ಚರಿಕೆ, ನೀವು ಹಾಕಬಾರದ 6 ಮಾಹಿತಿ
 date: 2027-01-01T05:31:10.021Z
 category: tech
+featured_until: 2027-01-01
 image: /images/2027-01-01-ai-tools-ban-government-data-warning-poster.jpg
 home_image: /images/2027-01-01-ai-tools-ban-government-data-warning.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Fabian Irsara firsara / Wikimedia Commons (CC0)
