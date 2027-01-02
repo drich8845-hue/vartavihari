@@ -3,11 +3,10 @@ title: US Iran War: ಮತ್ತೆ ದಾಳಿ! ಪೆಟ್ರೋಲ್, ಗ�
 date: 2027-01-02T05:41:31.673Z
 category: news
 featured_until: 2027-01-04
-image: /images/2027-01-02-us-iran-war-india-impact-poster.jpg
-home_image: /images/2027-01-02-us-iran-war-india-impact.jpg
-image_credit: ಪೋಸ್ಟರ್ (ಸಾಂಕೇತಿಕ ಚಿತ್ರಣ): ವಾರ್ತಾ ವಿಹಾರಿ · ಧ್ವಜಗಳು: Wikimedia Commons (Public domain)
-image_source: https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg
-image_alt: ಪೋಸ್ಟರ್: ಅಮೆರಿಕ ಮತ್ತು ಇರಾನ್ ಧ್ವಜಗಳು, ಮತ್ತೆ ದಾಳಿ, ಭಾರತಕ್ಕೆ ಏನು? ಪೆಟ್ರೋಲ್, ಅಡುಗೆ ಗ್ಯಾಸ್, ರೂಪಾಯಿ, ವಿಮಾನ, ರಸಗೊಬ್ಬರ
+image: /images/2027-01-02-us-iran-war-india-impact-poster-2.jpg
+home_image: /images/2027-01-02-us-iran-war-india-impact-front-2.jpg
+image_ai: true
+image_alt: ಪೋಸ್ಟರ್: ಅಮೆರಿಕ–ಇರಾನ್ ಯುದ್ಧ, ಜಾಗತಿಕ ಸಂಕಷ್ಟ? ಎರಡೂ ದೇಶಗಳ ಧ್ವಜ, ಯುದ್ಧ ವಿಮಾನ, ತೈಲ ಹಡಗು
 summary: ಅಮೆರಿಕ, ಇಸ್ರೇಲ್ ಶನಿವಾರ ನಸುಕಿನಲ್ಲಿ ಇರಾನ್ ಮೇಲೆ ಮತ್ತೆ ದಾಳಿ ನಡೆಸಿವೆ. ಕಳೆದ ಯುದ್ಧದಲ್ಲಿ ಭಾರತಕ್ಕೆ ಏನೆಲ್ಲ ಆಯಿತು, ಈಗ ನಿಮ್ಮ ಜೇಬಿಗೆ ಏನಾಗಬಹುದು ಎಂಬ ವಿವರ.
 tags:
   - US Iran War
