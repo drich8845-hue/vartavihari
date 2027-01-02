@@ -2,7 +2,7 @@
 title: Saphala Ekadashi 2027: ಹೊಸ ವರ್ಷದ ಮೊದಲ ಏಕಾದಶಿ ಜನವರಿ 3ಕ್ಕೆ! ಬೆಂಗಳೂರಿನಲ್ಲಿ ಪಾರಣೆ ಸಮಯ ಎಷ್ಟು? — ತಿಥಿ, ಆಚರಣೆ, ಲುಂಪಕನ ಕಥೆ
 date: 2026-12-26T05:22:36.682Z
 category: astrology
-featured_until: 2027-01-01
+featured_until: 2027-01-03
 image: /images/2026-12-26-saphala-ekadashi-january-3-2027-poster.jpg
 home_image: /images/2026-12-26-saphala-ekadashi-january-3-2027.jpg
 image_credit: ಪೋಸ್ಟರ್: ವಾರ್ತಾ ವಿಹಾರಿ · ಮೂಲ ಚಿತ್ರ: Quietsong / Wikimedia Commons (CC BY-SA 3.0)
