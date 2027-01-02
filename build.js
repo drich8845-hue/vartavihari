@@ -495,16 +495,21 @@ function homePage(posts) {
   if (pinnedLead) shown.add(pinnedLead);
 
   const headlines = take(todaysSorted, 6);
-  // The #1 headline's photo sits inside the bar, so it is the first picture visitors see.
-  // That slot is tall on computers and would cut off a poster's text: home_image is the plain photo to show there.
+  // The #1 headline is the primary story: its whole 16:9 poster (never cropped) beside its title,
+  // then the other headlines in a numbered list below (owner's request, 2027-01-02).
   const tbTop = headlines[0];
-  const tbPhoto = tbTop && tbTop.image ? `<a class="tb-photo" href="${tbTop.url}" aria-hidden="true" tabindex="-1">${cover({ ...tbTop, image: tbTop.home_image || tbTop.image }, "r-16x9 eager")}</a>` : "";
+  const primary = tbTop
+    ? `<article class="tb-primary">
+    ${tbTop.image ? `<a class="tb-poster" href="${tbTop.url}" aria-hidden="true" tabindex="-1">${cover(tbTop, "r-16x9 eager")}</a>` : ""}
+    <div class="tb-primary-text">${kicker(tbTop)}<h2><a class="tb-link" href="${tbTop.url}">${esc(tbTop.title)}</a></h2>${tbTop.summary ? `<p class="tb-dek">${esc(tbTop.summary)}</p>` : ""}</div>
+  </article>`
+    : "";
+  const others = headlines.slice(1);
   const headlineBar = headlines.length
-    ? `<section class="today-bar${tbPhoto ? " has-photo" : ""}" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
-  ${tbPhoto}<div class="tb-main">
+    ? `<section class="today-bar" data-day="${topDay}" aria-label="ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು">
   <div class="tb-head"><span class="tb-label"><span class="pulse"></span><span class="tb-text">ಇಂದಿನ ಮುಖ್ಯಾಂಶಗಳು</span></span><span class="tb-date">${knDate(topPost.date)}</span></div>
-  <ol class="tb-list">${headlines.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a>${p.summary ? `<p class="tb-sum">${esc(p.summary)}</p>` : ""}</li>`).join("")}</ol>
-  </div>
+  ${primary}
+  ${others.length ? `<ol class="tb-list" start="2">${others.map((p) => `<li>${kicker(p)}<a class="tb-link" href="${p.url}">${esc(p.title)}</a>${p.summary ? `<p class="tb-sum">${esc(p.summary)}</p>` : ""}</li>`).join("")}</ol>` : ""}
 </section>`
     : "";
 
