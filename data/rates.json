@@ -13,40 +13,40 @@
       "now": 147825,
       "prev": 146462
     },
-    "session": "PM",
+    "session": "AM",
     "source": "IBJA",
     "source_url": "https://ibjarates.com/",
-    "fetched_at": "2027-01-01T20:51:39.772Z"
+    "fetched_at": "2027-01-02T06:57:04.925Z"
   },
   "areca": {
     "rows": [
       {
         "name": "ಶಿವಮೊಗ್ಗ — ರಾಶಿ",
-        "date": "2026-12-30",
-        "price": 42599,
-        "prev": 41599
+        "date": "2026-12-31",
+        "price": 42699,
+        "prev": 42599
       },
       {
         "name": "ಚನ್ನಗಿರಿ — ರಾಶಿ",
-        "date": "2026-12-29",
-        "price": 41204,
-        "prev": 41407
+        "date": "2026-12-31",
+        "price": 40976,
+        "prev": 41204
       },
       {
         "name": "ಶಿರಸಿ — ಚಾಲಿ",
-        "date": "2026-12-30",
-        "price": 38574,
-        "prev": 37059
+        "date": "2026-12-31",
+        "price": 38562,
+        "prev": 38574
       },
       {
         "name": "ಪುತ್ತೂರು — ಹಳೆ ಅಡಿಕೆ",
         "date": "2026-12-29",
         "price": 45000,
-        "prev": 44000
+        "prev": null
       }
     ],
     "source": "Agmarknet",
     "source_url": "https://agmarknet.gov.in/",
-    "fetched_at": "2027-01-01T20:51:42.390Z"
+    "fetched_at": "2027-01-02T06:57:07.079Z"
   }
 }
